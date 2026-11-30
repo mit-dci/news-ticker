@@ -1,11 +1,22 @@
 {
-  "generatedAt": "2026-11-30T20:11:53.811Z",
+  "generatedAt": "2026-11-30T22:12:18.155Z",
   "sourceCount": 18,
   "successCount": 18,
-  "filteredOut": 268,
+  "filteredOut": 269,
   "errors": [],
-  "dupsMerged": 8,
+  "dupsMerged": 9,
   "items": [
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "desc": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
+      "date": "2026-11-30T20:38:01.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "coindesk",
       "sourceName": "COINDESK",
@@ -40,6 +51,72 @@
       "termBoost": 3
     },
     {
+      "source": "wsj",
+      "sourceName": "WALL STREET JOURNAL",
+      "title": "Financial Services Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-801854e9?mod=rss_markets_main",
+      "desc": "Find insight on bitcoin ETFs, Metro Bank Holdings and more in the latest Market Talks covering Financial Services.",
+      "date": "2026-11-30T22:03:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Moscow and SPB Set Dec. 1 Start for Spot Crypto Trading",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/moscow-and-spb-set-dec-1-start-for-spot-crypto-trading",
+      "desc": "Both exchanges plan to offer bitcoin, ether and USDT. Investors will get access as brokers connect, and non-qualified residents face a 300,000-ruble annual purchase cap per broker.",
+      "date": "2026-11-30T21:58:08.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Galaxy-Led SKY Deal Closes, Easing stUSDS Squeeze",
+      "link": "https://thedefiant.io/news/defi/galaxy-led-sky-deal-closes-easing-stusds-squeeze",
+      "desc": "Sky.money showed about $19.1 million available for withdrawals Monday afternoon. Rune Christensen said 5.55 million USDS of his pool debt remained.",
+      "date": "2026-11-30T21:04:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Sky’s stUSDS Pool Shows $25.5M Available for Withdrawals",
+      "link": "https://thedefiant.io/news/defi/sky-s-stusds-pool-shows-25-5m-available-for-withdrawals",
+      "desc": "Four large repayments tied to Sky co-founder Rune Christensen totaled about 69.4 million USDS. He said he sold most of his SKY to Galaxy.",
+      "date": "2026-11-30T20:40:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "World Liberty Sells Ether as Dolomite’s USD1 Pool Stays Nearly Dry",
+      "link": "https://thedefiant.io/news/defi/world-liberty-sells-ether-as-dolomite-s-usd1-pool-stays-nearly-dry",
+      "desc": "The treasury repaid nearly 14 million USD1 on Monday, but two wallets withdrew roughly the same amount within 24 seconds. Dolomite’s dashboard showed an annualized USD1 borrowing rate of about 35% that afternoon.",
+      "date": "2026-11-30T20:36:39.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/defi/dolomite-s-105-million-usd1-pool-remains-nearly-dry"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ethereum Sets Dec. 15 Hoodi Test for Glamsterdam",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-sets-dec-15-hoodi-test-for-glamsterdam",
+      "desc": "Core developers agreed on Nov. 26 to keep EIP-8037 unchanged, giving app teams a specification to test against but no mainnet date.",
+      "date": "2026-11-30T20:16:36.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Mercado Bitcoin Restores Order-Book Trading After Hack",
@@ -66,6 +143,16 @@
       "link": "https://thedefiant.io/news/security/sequent-publishes-proof-for-vyper-s-compiler-model",
       "desc": "The proof connects specified results from Vyper’s source model to Ethereum bytecode produced by a compiler model. It does not verify the Python compiler itself.",
       "date": "2026-11-30T19:16:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
+      "link": "https://bitcoinmagazine.com/videos/bitcoin-santa-claus-rally-or-coal-for-christmas",
+      "desc": "▶Bitcoin Magazine Bitcoin: Santa Claus Rally, or Coal for Christmas? Will Santa bring a Bitcoin rally this year? This post Bitcoin: Santa Claus Rally, or Coal for Christmas? first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-11-30T19:15:26.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -146,16 +233,6 @@
       "link": "https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday",
       "desc": "Bitcoin Magazine Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault Halogen Capital lists Malaysia’s first spot bitcoin ETF on Bursa Malaysia Wednesday, a Shariah-certified fund with BitGo custody and a 0.84% fee that opens bitcoin to retail investors as the price closes its worst month since 2022. This post Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-11-30T17:45:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-801854e9?mod=rss_markets_main",
-      "desc": "Find insight on Bitcoin ETFs, Metro Bank Holdings and more in the latest Market Talks covering Financial Services.",
-      "date": "2026-11-30T17:32:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -288,16 +365,6 @@
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
-      "title": "Dolomite’s $105 Million USD1 Pool Remains Nearly Dry",
-      "link": "https://thedefiant.io/news/defi/dolomite-s-105-million-usd1-pool-remains-nearly-dry",
-      "desc": "Even if the largest loan and both World Liberty debts were repaid with fresh tokens, the pool would still be about 15 million USD1 short of covering its two largest lenders’ balances.",
-      "date": "2026-11-30T16:35:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
       "title": "India Names Aspora, Dodo Payments in Stablecoin Probe",
       "link": "https://thedefiant.io/converge/regulation/india-names-aspora-dodo-payments-in-stablecoin-probe",
       "desc": "India’s Enforcement Directorate alleges that about ₹4,000 crore in Aspora remittances bypassed authorized channels. It separately alleges that Dodo Payments handled overseas payments without authorization.",
@@ -416,32 +483,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Galaxy-Led Group to Buy 3.2 Billion SKY Tokens to Help Repay stUSDS Loan",
-      "link": "https://thedefiant.io/news/defi/galaxy-led-group-to-buy-3-2-billion-sky-tokens-to-help-repay-stusds-loan",
-      "desc": "The foundation says about $69 million of the proceeds would go toward the pool’s largest loan. Direct withdrawals were still unavailable Monday morning.",
-      "date": "2026-11-30T14:46:44.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "finextra",
       "sourceName": "FINEXTRA",
       "title": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls",
       "link": "https://www.finextra.com/newsarticle/48833/deutsche-bank-wires-elliptic-blockchain-risk-monitoring-into-crypto-custody-controls?utm_medium=rssfinextra&utm_source=finextrafeed",
       "desc": "Deutsche Bank has chosen cryptocurrency and blockchain surveillance and analytics specialist Elliptic to support on-chain risk management for its digital asset custody service.",
       "date": "2026-11-30T14:38:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Nvidia to Require Fleet Intelligence for Non-US Neoclouds",
-      "link": "https://thedefiant.io/frontier/ai/nvidia-to-require-fleet-intelligence-for-non-us-neoclouds",
-      "desc": "Nvidia says the previously optional software helps operators verify chip locations for audits. New US licensing rules also target remote access.",
-      "date": "2026-11-30T14:26:11.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -462,26 +509,6 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "date": "2026-11-30T14:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Kobeissi Doubts Unpublished Finding Affects Bitcoin or Ethereum Today",
-      "link": "https://thedefiant.io/news/security/kobeissi-doubts-unpublished-finding-affects-bitcoin-or-ethereum-today",
-      "desc": "The applied cryptographer called the finding “very significant” and said he expects Anthropic to publish it this week. The company has not confirmed the release.",
-      "date": "2026-11-30T13:39:06.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Binance Wallet Adds Bitwise’s Leveraged Credit Vault",
-      "link": "https://thedefiant.io/converge/defi/binance-wallet-adds-bitwise-s-leveraged-credit-vault",
-      "desc": "Bitwise says PPLUS borrows to target a net annual yield of 10%+ on tokenized credit. Only eligible non-US persons can invest.",
-      "date": "2026-11-30T13:30:24.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -532,16 +559,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Researcher Claims Classical Attack on a Narrow Form of LWE",
-      "link": "https://thedefiant.io/news/security/researcher-claims-classical-attack-on-a-narrow-form-of-lwe",
-      "desc": "Lukasz Olejnik’s claim covers a restricted case in which the errors can take just three values. His announcement does not show a break of ML-KEM or ML-DSA.",
-      "date": "2026-11-30T12:59:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "DeFi Basics",
@@ -572,16 +589,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Core Scientific Secures $1.125B Bridge for Data Centers",
-      "link": "https://thedefiant.io/frontier/infrastructure/core-scientific-secures-1-125b-bridge-for-data-centers",
-      "desc": "The company drew $925 million at closing to fund data center development as it winds down bitcoin mining and pursues project bonds.",
-      "date": "2026-11-30T12:24:22.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny",
@@ -598,16 +605,6 @@
       "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
       "desc": "A RUSI paper warns that drug dealers, sanctions evaders and spies increasingly rely on the same crypto infrastructure to move money.",
       "date": "2026-11-30T11:34:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "France’s Commercial Paper Market Readies Tokenized Issues",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/france-s-commercial-paper-market-readies-tokenized-issues",
-      "desc": "The Banque de France expects the first live issues in December under a plan announced in 2025 that targets a wider migration by 2028.",
-      "date": "2026-11-30T11:27:54.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -748,16 +745,6 @@
       "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
       "date": "2026-11-29T10:38:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
-      "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
-      "desc": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
-      "date": "2026-11-28T22:09:15.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
