@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T12:16:36.701Z",
+  "generatedAt": "2026-11-30T14:13:08.810Z",
   "sourceCount": 18,
   "successCount": 18,
-  "filteredOut": 296,
+  "filteredOut": 287,
   "errors": [],
-  "dupsMerged": 7,
+  "dupsMerged": 10,
   "items": [
     {
       "source": "block",
@@ -18,9 +18,136 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Kobeissi Doubts Unpublished Finding Affects Bitcoin or Ethereum Today",
+      "link": "https://thedefiant.io/news/security/kobeissi-doubts-unpublished-finding-affects-bitcoin-or-ethereum-today",
+      "desc": "The applied cryptographer called the finding “very significant” and said he expects Anthropic to publish it this week. The company has not confirmed the release.",
+      "date": "2026-11-30T13:39:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Bitcoin Loses $350 Billion in Crypto’s Worst Month Since 2022",
+      "link": "https://www.pymnts.com/cryptocurrency/2026/bitcoin-loses-350-billion-in-cryptos-worst-month-since-2022/",
+      "desc": "Bitcoin has lost more than $350 billion in market value in November, its largest monthly decline since 2022. That’s according to a report by Bloomberg News Monday (Nov. 30), written just after the world’s largest cryptocurrency dipped below $60,000 in early European trading. The price of bitcoin is down more than 23% for the month, the sharpest […] The post Bitcoin Loses $350 Billion in Crypto’s Worst Month Since 2022 appeared first on PYMNTS.com.",
+      "date": "2026-11-30T13:38:31.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/markets/bitcoin-heads-for-its-worst-month-since-june-2022"
+        },
+        {
+          "source": "DECRYPT",
+          "sourceId": "decrypt",
+          "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Binance Wallet Adds Bitwise’s Leveraged Credit Vault",
+      "link": "https://thedefiant.io/converge/defi/binance-wallet-adds-bitwise-s-leveraged-credit-vault",
+      "desc": "Bitwise says PPLUS borrows to target a net annual yield of 10%+ on tokenized credit. Only eligible non-US persons can invest.",
+      "date": "2026-11-30T13:30:24.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+      "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase.",
+      "date": "2026-11-30T13:21:58.000Z",
+      "alsoAt": [
+        {
+          "source": "DECRYPT",
+          "sourceId": "decrypt",
+          "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Paribu receives Turkish capital markets licence to expand beyond crypto",
+      "link": "https://www.finextra.com/pressarticle/111804/paribu-receives-turkish-capital-markets-licence-to-expand-beyond-crypto?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Paribu, Türkiye's leading digital asset platform, has received an operating license from the Capital Markets Board of Türkiye (CMB) for its brokerage subsidiary, Paribu Yatırım Menkul Değerler A.Ş., as announced in the CMB's bulletin of November 27.",
+      "date": "2026-11-30T13:16:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "coindesk",
       "sourceName": "COINDESK",
-      "title": "Live updates: Tech futures rise premarket as bitcoin holds near $59,000",
+      "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+      "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+      "desc": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set.",
+      "date": "2026-11-30T13:11:34.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
+      "link": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+      "desc": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, with $13.5 billion in paper losses.",
+      "date": "2026-11-30T13:09:38.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Researcher Claims Classical Attack on a Narrow Form of LWE",
+      "link": "https://thedefiant.io/news/security/researcher-claims-classical-attack-on-a-narrow-form-of-lwe",
+      "desc": "Lukasz Olejnik’s claim covers a restricted case in which the errors can take just three values. His announcement does not show a break of ML-KEM or ML-DSA.",
+      "date": "2026-11-30T12:59:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "DeFi Basics",
+      "link": "https://www.theblock.co/learn/defi/defi-basics-444901",
+      "desc": "DeFi 101 explains what DeFi is and how decentralized finance replaces intermediaries with smart contracts. It covers DEXs and AMMs, lending and collateral, oracles, flash loans and exploits, governance and yield, cross-chain liquidity, and the key risks for beginners.",
+      "date": "2026-11-30T12:48:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+      "link": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+      "desc": "Your day-ahead look for Nov. 30, 2026",
+      "date": "2026-11-30T12:37:47.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Core Scientific Secures $1.125B Bridge for Data Centers",
+      "link": "https://thedefiant.io/frontier/infrastructure/core-scientific-secures-1-125b-bridge-for-data-centers",
+      "desc": "The company drew $925 million at closing to fund data center development as it winds down bitcoin mining and pursues project bonds.",
+      "date": "2026-11-30T12:24:22.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Live updates: Bitcoin holding near $59,000, eyeing almost a 25% loss for November",
       "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
       "desc": "CoreWeave, Cipher Digital and IREN each rose about 2% ahead of the U.S. open, while Nvidia fell 2%.",
       "date": "2026-11-30T12:10:44.000Z",
@@ -248,16 +375,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Heads for Its Worst Month Since June 2022",
-      "link": "https://thedefiant.io/news/markets/bitcoin-heads-for-its-worst-month-since-june-2022",
-      "desc": "Bitcoin was down 22.7% in November as of Sunday afternoon. Only six completed months in Coinbase Exchange data going back to 2015 had steeper losses.",
-      "date": "2026-11-29T17:47:18.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
@@ -450,46 +567,6 @@
       "link": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
       "desc": "▶Bitcoin Magazine Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso Tommaso Mancuso — President & CIO of 3iQ — joins Spencer Nichols on the Bitcoin Magazine Podcast to explain how Bhutan built one of the world's most unusual Bitcoin stories. This post Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso first appeared on Bitcoin Magazine and is written by Mark Mason.",
       "date": "2026-11-28T15:00:12.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
-      "link": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
-      "desc": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours.",
-      "date": "2026-11-28T14:01:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-      "desc": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
-      "date": "2026-11-28T14:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-      "desc": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
-      "date": "2026-11-28T13:02:18.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "World Liberty Says Binance Closed WLFI Futures Bets",
-      "link": "https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets",
-      "desc": "World Liberty says some traders reported that positions showing a profit before closure settled at a loss. Binance has not publicly confirmed how it priced the exits.",
-      "date": "2026-11-28T12:50:21.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
