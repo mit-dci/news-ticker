@@ -1,11 +1,39 @@
 {
-  "generatedAt": "2026-12-01T12:22:15.127Z",
+  "generatedAt": "2026-12-01T14:14:56.236Z",
   "sourceCount": 18,
   "successCount": 18,
-  "filteredOut": 257,
+  "filteredOut": 247,
   "errors": [],
-  "dupsMerged": 9,
+  "dupsMerged": 12,
   "items": [
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+      "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+      "desc": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules.",
+      "date": "2026-12-01T14:01:03.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Fireblocks Cuts the Cost of Quantum-Safe Bitcoin Transactions",
+      "link": "https://thedefiant.io/news/security/fireblocks-post-quantum-bitcoin-cheaper-transactions",
+      "desc": "The custody firm says its optimization of StarkWare's Quantum-Safe Bitcoin format drops the grinding cost of a transaction to about $3 from about $60, with no change to Bitcoin's consensus rules.",
+      "date": "2026-12-01T14:00:01.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110"
+        }
+      ],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -62,23 +90,230 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "LayerZero developing hash-based prover to add second post-quantum path",
-      "link": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
-      "desc": "This work aims to provide the Zero network with a second path to post-quantum proving under a different set of cryptographic assumptions.",
-      "date": "2026-11-30T09:28:48.000Z",
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Nvidia’s Huang Disputes Chip Diversion in Prepared House Remarks",
+      "link": "https://thedefiant.io/frontier/ai/nvidia-s-huang-disputes-chip-diversion-in-prepared-house-remarks",
+      "desc": "In a statement prepared for a closed-door deposition, Huang wrote that he did not believe Alice Huang was a spy during his interactions with her.",
+      "date": "2026-12-01T14:08:02.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
+      "termBoost": 0
     },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
-      "title": "Rain Buys European E-Money Firm Dipocket to Issue Euro and Pound Cards",
-      "link": "https://thedefiant.io/news/tradfi-and-fintech/rain-acquires-dipocket-euro-pound-cards-europe",
-      "desc": "The stablecoin payments company says the deal lets its partners issue locally denominated cards across the European Economic Area and the UK through one integration.",
-      "date": "2026-12-01T12:00:01.000Z",
+      "title": "Nina Rong Announces Decision to Step Down at BNB Chain",
+      "link": "https://thedefiant.io/news/people/nina-rong-announces-decision-to-step-down-at-bnb-chain",
+      "desc": "Rong oversaw developer support, partnerships and international expansion. She did not give an effective date or name a successor.",
+      "date": "2026-12-01T13:57:33.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Thredd Helps Creditstar Launch First Mastercard in Estonia",
+      "link": "https://www.pymnts.com/credit-cards/2026/thredd-helps-creditstar-launch-first-mastercard-in-estonia/",
+      "desc": "Issuer processing platform Thredd has launched a partnership with European consumer finance and investment FinTech Creditstar Group. The collaboration will see Thredd power Creditstar’s first Mastercard under the Monefit brand in Estonia, the companies said in a news release Tuesday (Dec. 1). Thredd will provide issuer processing and payments infrastructure upholding Creditstar Group’s virtual and physical Mastercard card program. “Creditstar […] The post Thredd Helps Creditstar Launch First Mastercard in Estonia appeared first on PYMNTS.com.",
+      "date": "2026-12-01T13:47:27.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts",
+      "link": "https://bitcoinmagazine.com/news/japan-bitcoin-etfs-nisa-excluded",
+      "desc": "Bitcoin Magazine Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts Japan's government and ruling parties plan to keep crypto ETFs, expected to launch in 2028, out of the country's tax-free NISA investment program, Nikkei reported. This post Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-01T13:45:00.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/converge/regulation/japan-plans-to-keep-crypto-etfs-out-of-nisa-nikkei"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-01T13:33:56.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Putin Calls on Russian Lawmakers to Pass Crypto Tax Rules by New Year",
+      "link": "https://bitcoinmagazine.com/news/putin-crypto-tax-rules-new-year",
+      "desc": "Bitcoin Magazine Putin Calls on Russian Lawmakers to Pass Crypto Tax Rules by New Year Putin asked Russia's government and parliament to pass crypto tax rules in time for the new year, as a tax bill that cleared its first Duma reading in June awaits final votes. This post Putin Calls on Russian Lawmakers to Pass Crypto Tax Rules by New Year first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-01T13:27:39.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/converge/regulation/putin-calls-for-crypto-tax-rules-to-take-effect-jan-1"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Aracore and Bloquo explore Pix-linked stablecoin payments",
+      "link": "https://www.finextra.com/pressarticle/111815/aracore-and-bloquo-explore-pix-linked-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Aracore, the U.S. subsidiary of blockchain and artificial intelligence company BPMG, has signed a Memorandum of Understanding (MOU) with Bloquo, a Brazil-based digital financial infrastructure provider, to explore stablecoin-enabled cross-border payment and settlement solutions.",
+      "date": "2026-12-01T13:27:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
+      "link": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
+      "desc": "The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now).",
+      "date": "2026-12-01T13:21:13.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "EBank and Network International drive diigtal payments",
+      "link": "https://www.finextra.com/pressarticle/111812/ebank-and-network-international-drive-diigtal-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Export Development Bank of Egypt (EBank) and Network International (Network), a leading fintech company in the Middle East and Africa, signed an agreement to further strengthen their longstanding partnership and advance EBank’s payment capabilities.",
+      "date": "2026-12-01T13:21:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
+      "link": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
+      "desc": "The Nvidia CEO will answer questions under oath about alleged chip smuggling to China and his affair with Megaspeed's ex-boss Alice Huang.",
+      "date": "2026-12-01T13:14:14.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "American Bitcoin Keeps Fleet in Up to $460.7M Hut 8 Deal",
+      "link": "https://thedefiant.io/news/cefi/american-bitcoin-keeps-fleet-in-up-to-460-7m-hut-8-deal",
+      "desc": "Hut 8 can require the miner to leave any of four sites and has issued a notice covering about 200 megawatts. Only $25 million is unconditional.",
+      "date": "2026-12-01T13:12:13.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Judge backs six-week deadline to return crypto from Binance hack",
+      "link": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Binance’s lawyers reported progress on asset-return agreements and said tens of thousands of wallet addresses have been served onchain.",
+      "date": "2026-12-01T13:05:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies",
+      "link": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
+      "desc": "Symbiotic has launched Merkle Adapter, a system that allows asset managers to run multi-market investment strategies inside a single vault.",
+      "date": "2026-12-01T13:05:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Moscow Exchange Opens Russia’s First Legal Bitcoin Trading",
+      "link": "https://bitcoinmagazine.com/news/moscow-exchange-bitcoin-trading-opens",
+      "desc": "Bitcoin Magazine Moscow Exchange Opens Russia’s First Legal Bitcoin Trading Moscow Exchange and SPB Exchange opened bitcoin, ether and USDT trading on Tuesday, with Alfa-Capital making Moscow's first bitcoin purchase 18 minutes into the session. This post Moscow Exchange Opens Russia’s First Legal Bitcoin Trading first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-01T13:02:39.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+      "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+      "desc": "The acquisition expands Uphold’s European business serving banks, brokers and fintechs that want to offer tokenized securities and other digital assets.",
+      "date": "2026-12-01T13:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "House Chair Says Nvidia CEO Will Testify Under Oath",
+      "link": "https://thedefiant.io/frontier/ai/house-chair-says-nvidia-ceo-will-testify-under-oath",
+      "desc": "Two House panels will question Jensen Huang behind closed doors about chip exports to China. A Democrat taking part says Huang won’t be sworn in.",
+      "date": "2026-12-01T12:55:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+      "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors.",
+      "date": "2026-12-01T12:47:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
+      "desc": "Anthropic released four cryptography papers, but said the results had no practical consequences for today's security systems.",
+      "date": "2026-12-01T12:34:03.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bitcoin flirts with $60,000 after worst month since June 2022",
+      "link": "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213",
+      "desc": "Bitcoin held near $61,000 on Tuesday following its steepest monthly drop since June 2022 and a record $6.2 billion in ETF outflows.",
+      "date": "2026-12-01T12:33:31.000Z",
+      "alsoAt": [
+        {
+          "source": "DECRYPT",
+          "sourceId": "decrypt",
+          "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
+      "link": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
+      "desc": "A draft bill would give Olivier Janssens’ Destiny development its own courts, broad tax exemptions and looser environmental rules.",
+      "date": "2026-12-01T12:29:12.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
+      "desc": "Your day-ahead look for Dec. 1, 2026",
+      "date": "2026-12-01T12:22:36.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -99,16 +334,6 @@
       "link": "https://thedefiant.io/frontier/ai/nvidia-unveils-nemotron-4-targets-early-2027-for-super",
       "desc": "The 8-billion-parameter Nemotron 3.5 Decision is planned for mid-December. Nvidia’s Model Risk Bench guidance is already on GitHub.",
       "date": "2026-12-01T11:44:57.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Japan Plans to Keep Crypto ETFs Out of NISA: Nikkei",
-      "link": "https://thedefiant.io/converge/regulation/japan-plans-to-keep-crypto-etfs-out-of-nisa-nikkei",
-      "desc": "Japan is targeting 2028 for crypto ETFs, Nikkei reports, but retail investors would have to buy them outside the country’s tax-free investment accounts.",
-      "date": "2026-12-01T11:15:16.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -239,16 +464,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-01T06:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
@@ -365,13 +580,7 @@
       "link": "https://bitcoinmagazine.com/markets/brian-armstrong-bitcoin-bottomed",
       "desc": "Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed Coinbase CEO Brian Armstrong said bitcoin has \"probably seen the bottom\" of its four-year cycle and could reach $400,000 or more by 2030, repeating a call he first made when the price was near $77,000. This post Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-01T02:01:14.000Z",
-      "alsoAt": [
-        {
-          "source": "DECRYPT",
-          "sourceId": "decrypt",
-          "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -405,42 +614,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Sky Halts New stUSDS Borrowing to Preserve Withdrawals",
-      "link": "https://thedefiant.io/news/defi/sky-halts-new-stusds-borrowing-to-preserve-withdrawals",
-      "desc": "Sky cut the pool’s debt ceiling to zero after a Galaxy Digital-led deal funded about $69.4 million in repayments. Existing borrowers can still repay and manage their positions.",
-      "date": "2026-11-30T23:09:58.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Cosmos Hub Validators Halt Chain to Patch Security Flaw",
-      "link": "https://thedefiant.io/news/blockchains/cosmos-hub-validators-halt-chain-to-patch-security-flaw",
-      "desc": "The Hub says the flaw was not exploited and that validators representing 67% of voting power must apply the patch before blocks resume.",
-      "date": "2026-11-30T23:06:08.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
       "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
       "date": "2026-11-30T22:42:35.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Paradigm Discloses 7.3% Stake in Hyperliquid Strategies",
-      "link": "https://thedefiant.io/news/tokens/paradigm-discloses-7-3-stake-in-hyperliquid-strategies",
-      "desc": "Three funds held about 20.1 million shares of the Nasdaq-listed HYPE treasury company, a position worth about $156 million at Monday’s close.",
-      "date": "2026-11-30T22:38:11.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -495,16 +674,6 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
-      "link": "https://bitcoinmagazine.com/videos/bitcoin-santa-claus-rally-or-coal-for-christmas",
-      "desc": "▶Bitcoin Magazine Bitcoin: Santa Claus Rally, or Coal for Christmas? Will Santa bring a Bitcoin rally this year? This post Bitcoin: Santa Claus Rally, or Coal for Christmas? first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-11-30T19:15:26.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
@@ -515,32 +684,12 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook",
-      "link": "https://bitcoinmagazine.com/videos/matt-dines-bitcoin-and-the-dollar-squeeze-bitcoins-2027-outlook",
-      "desc": "▶Bitcoin Magazine Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook Markets are pricing another Fed hike on December 9, and Matt Dines says the reason isn't inflation. This post Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-11-30T18:33:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
       "link": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
       "desc": "\"Democrats will investigate not just retail losses but also the inner financial workings of World Liberty,\" said Jaret Seiberg of TD Cowen.",
       "date": "2026-11-30T18:03:17.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault",
-      "link": "https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday",
-      "desc": "Bitcoin Magazine Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault Halogen Capital lists Malaysia’s first spot bitcoin ETF on Bursa Malaysia Wednesday, a Shariah-certified fund with BitGo custody and a 0.84% fee that opens bitcoin to retail investors as the price closes its worst month since 2022. This post Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-11-30T17:45:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -635,16 +784,6 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Paybis appoints Tony Lees chief product officer",
-      "link": "https://www.finextra.com/pressarticle/111806/paybis-appoints-tony-lees-chief-product-officer?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Building on its licensing leadership, Paybis has strengthened its product leadership with the appointment of Tony Lees as Chief Product Officer, to accelerate the creation of market-leading financial infrastructure – from unique consumer and business cards to stablecoin infrastructure and earn programmes.",
-      "date": "2026-11-30T15:18:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
@@ -688,16 +827,6 @@
           "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes"
         }
       ],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Paribu receives Turkish capital markets licence to expand beyond crypto",
-      "link": "https://www.finextra.com/pressarticle/111804/paribu-receives-turkish-capital-markets-licence-to-expand-beyond-crypto?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Paribu, Türkiye's leading digital asset platform, has received an operating license from the Capital Markets Board of Türkiye (CMB) for its brokerage subsidiary, Paribu Yatırım Menkul Değerler A.Ş., as announced in the CMB's bulletin of November 27.",
-      "date": "2026-11-30T13:16:00.000Z",
-      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -781,16 +910,6 @@
       "termBoost": 0
     },
     {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
-      "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
-      "desc": "Your look at what’s coming in the week starting Nov. 30.",
-      "date": "2026-11-30T09:59:46.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "French Senate advances 2027 budget with higher proposed crypto fines",
@@ -811,16 +930,6 @@
       "termBoost": 0
     },
     {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger",
-      "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
-      "desc": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
-      "date": "2026-11-30T05:13:26.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
@@ -837,26 +946,6 @@
       "link": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history.",
       "date": "2026-11-30T03:00:46.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-      "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
-      "desc": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
-      "date": "2026-11-29T22:37:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
-      "link": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
-      "desc": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.",
-      "date": "2026-11-29T21:21:22.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
