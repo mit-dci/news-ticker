@@ -1,11 +1,22 @@
 {
-  "generatedAt": "2026-11-30T22:12:18.155Z",
+  "generatedAt": "2026-12-01T00:42:32.292Z",
   "sourceCount": 18,
   "successCount": 18,
-  "filteredOut": 269,
+  "filteredOut": 266,
   "errors": [],
-  "dupsMerged": 9,
+  "dupsMerged": 10,
   "items": [
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+      "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+      "desc": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.",
+      "date": "2026-11-30T23:26:02.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "coindesk",
       "sourceName": "COINDESK",
@@ -29,17 +40,6 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Coinbase Security Chief Plays Down Quantum Claims",
-      "link": "https://thedefiant.io/news/security/coinbase-security-chief-plays-down-quantum-claims",
-      "desc": "Jeff Lunglhofer said an unconfirmed Anthropic result could affect plans for quantum-resistant cryptography but poses no immediate threat to blockchains.",
-      "date": "2026-11-30T15:53:05.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "LayerZero developing hash-based prover to add second post-quantum path",
@@ -49,6 +49,118 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+      "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain.",
+      "date": "2026-11-30T23:54:05.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/blockchains/cosmos-hub-validators-halt-chain-to-patch-security-flaw"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "U.S. Senate committee advances CFTC nominees to final vote",
+      "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+      "desc": "The Commodity Futures Trading Commission is closer to shedding the unusual status as a single-member commission, with a confirmation vote pending on two additions.",
+      "date": "2026-11-30T23:14:31.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Sky Halts New stUSDS Borrowing to Preserve Withdrawals",
+      "link": "https://thedefiant.io/news/defi/sky-halts-new-stusds-borrowing-to-preserve-withdrawals",
+      "desc": "Sky cut the pool’s debt ceiling to zero after a Galaxy Digital-led deal funded about $69.4 million in repayments. Existing borrowers can still repay and manage their positions.",
+      "date": "2026-11-30T23:09:58.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-11-30T22:54:35.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+      "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
+      "date": "2026-11-30T22:42:35.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Paradigm Discloses 7.3% Stake in Hyperliquid Strategies",
+      "link": "https://thedefiant.io/news/tokens/paradigm-discloses-7-3-stake-in-hyperliquid-strategies",
+      "desc": "Three funds held about 20.1 million shares of the Nasdaq-listed HYPE treasury company, a position worth about $156 million at Monday’s close.",
+      "date": "2026-11-30T22:38:11.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Mercado Bitcoin restores more trading services after $49M hack",
+      "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
+      "date": "2026-11-30T22:37:43.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/hacks/mercado-bitcoin-restores-order-book-trading-after-hack"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+      "link": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+      "desc": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
+      "date": "2026-11-30T22:19:34.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Fluid Details Pricing Flaw That Prompted DEX v1 Pause",
+      "link": "https://thedefiant.io/news/security/fluid-details-pricing-flaw-that-prompted-dex-v1-pause",
+      "desc": "Smart Debt swaps on Fluid’s DEX v1 remain paused. Fluid expects them to resume in about four days if the proposal passes and the fix is installed after the timelock.",
+      "date": "2026-11-30T22:18:49.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+      "link": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by Sky co-founder Rune Christensen’s company to the stUSDS lending pool.",
+      "date": "2026-11-30T22:16:24.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "wsj",
@@ -67,6 +179,16 @@
       "link": "https://thedefiant.io/converge/tradfi-and-fintech/moscow-and-spb-set-dec-1-start-for-spot-crypto-trading",
       "desc": "Both exchanges plan to offer bitcoin, ether and USDT. Investors will get access as brokers connect, and non-qualified residents face a 300,000-ruble annual purchase cap per broker.",
       "date": "2026-11-30T21:58:08.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom",
+      "link": "https://bitcoinmagazine.com/videos/472-billion-aum-standard-chartereds-kendrick-the-case-for-a-bitcoin-bottom",
+      "desc": "▶Bitcoin Magazine $472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom Is Bitcoin finally near a floor? This post $472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-11-30T21:30:24.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -97,13 +219,7 @@
       "link": "https://thedefiant.io/news/defi/world-liberty-sells-ether-as-dolomite-s-usd1-pool-stays-nearly-dry",
       "desc": "The treasury repaid nearly 14 million USD1 on Monday, but two wallets withdrew roughly the same amount within 24 seconds. Dolomite’s dashboard showed an annualized USD1 borrowing rate of about 35% that afternoon.",
       "date": "2026-11-30T20:36:39.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/defi/dolomite-s-105-million-usd1-pool-remains-nearly-dry"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -113,16 +229,6 @@
       "link": "https://thedefiant.io/news/blockchains/ethereum-sets-dec-15-hoodi-test-for-glamsterdam",
       "desc": "Core developers agreed on Nov. 26 to keep EIP-8037 unchanged, giving app teams a specification to test against but no mainnet date.",
       "date": "2026-11-30T20:16:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Mercado Bitcoin Restores Order-Book Trading After Hack",
-      "link": "https://thedefiant.io/news/hacks/mercado-bitcoin-restores-order-book-trading-after-hack",
-      "desc": "Crypto deposits and withdrawals remain suspended even as the Brazilian exchange prepares to reopen more markets by Dec. 4.",
-      "date": "2026-11-30T19:40:16.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -193,16 +299,6 @@
       "link": "https://thedefiant.io/news/defi/lido-foundations-seek-35m-in-shift-beyond-staking",
       "desc": "The 2027 proposal would put $10.1 million toward lending and a stablecoin. The foundations estimate DAO revenue would cover the baseline at about $1,738 per ETH.",
       "date": "2026-11-30T18:48:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Upgrade Turns to Euronet to Process Revolving Credit",
-      "link": "https://www.pymnts.com/partnerships/2026/upgrade-turns-to-euronet-to-process-revolving-credit/",
-      "desc": "Payment infrastructure company Euronet has launched a partnership with credit and banking FinTech Upgrade. The collaboration will involve Upgrade using Euronet’s credit issuing platform, CoreCard, to process its OneCard revolving credit card program, the companies announced in a news release Monday (Nov. 30). “OneCard is designed to give customers more control over how they pay, with more ways to pay […] The post Upgrade Turns to Euronet to Process Revolving Credit appeared first on PYMNTS.com.",
-      "date": "2026-11-30T18:37:31.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -323,52 +419,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Russia Sets Crypto Curbs for 'Unfriendly' Nonresidents",
-      "link": "https://thedefiant.io/converge/regulation/russia-sets-crypto-curbs-for-unfriendly-nonresidents",
-      "desc": "The six-month curbs start Dec. 1, when Moscow Exchange plans to begin crypto trading. The central bank made an exception for purchases up to the amount of wages earned in Russia and deposited in qualifying accounts.",
-      "date": "2026-11-30T16:40:44.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ghana Cuts Bank and Wallet Limits After Cyberattacks",
-      "link": "https://thedefiant.io/frontier/ai/ghana-cuts-bank-and-wallet-limits-after-cyberattacks",
-      "desc": "Ghana’s central bank said branches would stay open longer for larger transactions. The governor cited a rise in what he called 'agent swarm' attacks.",
-      "date": "2026-11-30T16:40:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
       "link": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
       "desc": "Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.",
       "date": "2026-11-30T16:36:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "LayerZero Sets 10 Trading Venues for Zero’s Debut",
-      "link": "https://thedefiant.io/news/blockchains/layerzero-sets-10-trading-venues-for-zero-s-debut",
-      "desc": "The first ATLAS venues are due around 6 p.m. ET on Nov. 30. Based says access will start by invitation, and Tether says USDT is available on Zero from day one.",
-      "date": "2026-11-30T16:35:55.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "India Names Aspora, Dodo Payments in Stablecoin Probe",
-      "link": "https://thedefiant.io/converge/regulation/india-names-aspora-dodo-payments-in-stablecoin-probe",
-      "desc": "India’s Enforcement Directorate alleges that about ₹4,000 crore in Aspora remittances bypassed authorized channels. It separately alleges that Dodo Payments handled overseas payments without authorization.",
-      "date": "2026-11-30T16:32:01.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -419,26 +475,6 @@
       "link": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
       "desc": "DeFi Development added about 4,308 SOL, lifting holdings to 2.63 million as CHAD preferred trades near par.",
       "date": "2026-11-30T15:50:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "CME Targets Dec. 15 Launch for NBA Team Index Futures",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/cme-targets-dec-15-launch-for-nba-team-index-futures",
-      "desc": "The cash-settled contracts would track play-by-play performance for all 30 teams. The launch is pending regulatory review.",
-      "date": "2026-11-30T15:49:57.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Microsoft Keeps Agent Framework Repository Offline",
-      "link": "https://thedefiant.io/frontier/ai/microsoft-keeps-agent-framework-repository-offline",
-      "desc": "Microsoft says two unauthorized Python releases contained credential-stealing code. It advises anyone who installed either version to rebuild affected environments and rotate credentials.",
-      "date": "2026-11-30T15:25:22.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -499,16 +535,6 @@
       "link": "https://bitcoinmagazine.com/news/strive-asst-adds-48-bitcoin-for-3-million",
       "desc": "Bitcoin Magazine Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC Strive bought 48 bitcoin for about $3 million last week, lifting its holdings to 43,452 BTC—most of which sits underwater after bitcoin’s worst month since 2022. This post Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-11-30T14:23:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-11-30T14:00:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
