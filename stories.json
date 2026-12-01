@@ -1,30 +1,24 @@
 {
-  "generatedAt": "2026-12-01T16:16:59.584Z",
+  "generatedAt": "2026-12-01T18:19:04.192Z",
   "sourceCount": 18,
   "successCount": 18,
-  "filteredOut": 251,
+  "filteredOut": 252,
   "errors": [],
-  "dupsMerged": 13,
+  "dupsMerged": 15,
   "items": [
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-      "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
-      "desc": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules.",
-      "date": "2026-12-01T14:01:03.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Fireblocks Cuts the Cost of Quantum-Safe Bitcoin Transactions",
-      "link": "https://thedefiant.io/news/security/fireblocks-post-quantum-bitcoin-cheaper-transactions",
-      "desc": "The custody firm says its optimization of StarkWare's Quantum-Safe Bitcoin format drops the grinding cost of a transaction to about $3 from about $60, with no change to Bitcoin's consensus rules.",
-      "date": "2026-12-01T14:00:01.000Z",
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Fireblocks Cuts Cost of Quantum-Safe Bitcoin Transactions to About $3",
+      "link": "https://bitcoinmagazine.com/news/fireblocks-post-quantum-bitcoin",
+      "desc": "Bitcoin Magazine Fireblocks Cuts Cost of Quantum-Safe Bitcoin Transactions to About $3 Fireblocks released open-source research it says makes quantum-resistant bitcoin transactions about 20 times cheaper, with no change to Bitcoin's consensus rules, using MARA's Slipstream to get them mined. This post Fireblocks Cuts Cost of Quantum-Safe Bitcoin Transactions to About $3 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-01T16:25:00.000Z",
       "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/security/fireblocks-post-quantum-bitcoin-cheaper-transactions"
+        },
         {
           "source": "THE BLOCK",
           "sourceId": "block",
@@ -35,12 +29,12 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Cryptographers Urge Quantum-Safe Shift Despite Claude Finding",
-      "link": "https://thedefiant.io/news/security/cryptographers-urge-quantum-safe-shift-despite-claude-finding",
-      "desc": "An independent review found Anthropic’s quantum method too costly to break ML-KEM or ML-DSA at their current settings and urged developers to build in ways to swap algorithms.",
-      "date": "2026-12-01T03:27:52.000Z",
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+      "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+      "desc": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules.",
+      "date": "2026-12-01T14:01:03.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -77,6 +71,116 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "XRP Ledger Lending Loses Its Dec. 11 Launch Window",
+      "link": "https://thedefiant.io/news/defi/xrp-ledger-lending-loses-its-dec-11-launch-window",
+      "desc": "Ripple said it was pulling its validator votes after a software review found problems in the lending protocol. The vault upgrade also lost its Dec. 9 window.",
+      "date": "2026-12-01T18:03:57.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Robinhood Stock Tokens Get an In-Kind Route via Alpaca",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/robinhood-stock-tokens-get-an-in-kind-route-via-alpaca",
+      "desc": "Eligible market makers can exchange shares for supported Stock Tokens and back without first selling for cash. Retail investors cannot use the service.",
+      "date": "2026-12-01T17:52:45.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+      "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset.",
+      "date": "2026-12-01T17:19:37.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Google DeepMind Releases CellGemma for Drug Screening",
+      "link": "https://thedefiant.io/frontier/ai/google-deepmind-releases-cellgemma-for-drug-screening",
+      "desc": "Google says researchers can run the open-weights model on a single modern workstation GPU. Its cancer experiment used lab-grown cells, not patients.",
+      "date": "2026-12-01T17:13:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+      "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.",
+      "date": "2026-12-01T17:09:16.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "52 Week Lows; Last Bidder Standing",
+      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
+      "desc": "52-Week Lows Crypto’s total market capitalization has hit a 52-week low, now at $2.19 trillion, down from $3.18 trillion a year ago, representing a 31% drawdown. Bitcoin, the largest asset in the class, now accounts for $1.2 trillion. This sell-off comes after crypto briefly recovered over the summer period, during which total market capitalization rose […]",
+      "date": "2026-12-01T16:54:44.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "ft",
+      "sourceName": "FINANCIAL TIMES",
+      "title": "Bitcoin investor’s Caribbean enclave to gain sweeping powers",
+      "link": "https://www.ft.com/content/c2e6d3dc-eaae-48ca-96be-a48c2f72c07f?syn-25a6b1a6=1",
+      "desc": "Nevis government has offered the ‘Destiny’ development project its own court system and exemption from tax and environmental laws",
+      "date": "2026-12-01T16:35:07.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
+      "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
+      "desc": "Fidelity confirmed it registered a Delaware trust for Fidelity Hyperliquid Fund on Nov. 19 but declined to say if a spot HYPE ETF is coming.",
+      "date": "2026-12-01T16:29:19.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Inside The Community Racing to Port GTA 6 to PC",
+      "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
+      "desc": "Welcome to Whiplash: the 100,000-member server racing to get GTA 6 running on PC, where the memes never stop.",
+      "date": "2026-12-01T16:23:36.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Waymo Picks AMD Chips for Its Robotaxi Driving System",
+      "link": "https://thedefiant.io/frontier/ai/waymo-picks-amd-chips-for-its-robotaxi-driving-system",
+      "desc": "Under a multiyear deal, AMD’s embedded processors will help Waymo’s vehicles interpret sensor data, plan their path and control the car.",
+      "date": "2026-12-01T16:21:08.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+      "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
+      "desc": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said.",
+      "date": "2026-12-01T16:17:59.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -165,7 +269,13 @@
       "link": "https://thedefiant.io/news/defi/world-liberty-closes-wlfi-backed-loan-on-dolomite",
       "desc": "World Liberty withdrew 4.99 billion WLFI after an internal transfer cleared the loan. Another company account on Dolomite ended the transaction owing USD1.",
       "date": "2026-12-01T15:11:50.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -195,16 +305,6 @@
       "link": "https://thedefiant.io/news/people/nina-rong-announces-decision-to-step-down-at-bnb-chain",
       "desc": "Rong oversaw developer support, partnerships and international expansion. She did not give an effective date or name a successor.",
       "date": "2026-12-01T13:57:33.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Thredd Helps Creditstar Launch First Mastercard in Estonia",
-      "link": "https://www.pymnts.com/credit-cards/2026/thredd-helps-creditstar-launch-first-mastercard-in-estonia/",
-      "desc": "Issuer processing platform Thredd has launched a partnership with European consumer finance and investment FinTech Creditstar Group. The collaboration will see Thredd power Creditstar’s first Mastercard under the Monefit brand in Estonia, the companies said in a news release Tuesday (Dec. 1). Thredd will provide issuer processing and payments infrastructure upholding Creditstar Group’s virtual and physical Mastercard card program. “Creditstar […] The post Thredd Helps Creditstar Launch First Mastercard in Estonia appeared first on PYMNTS.com.",
-      "date": "2026-12-01T13:47:27.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -519,36 +619,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aave Raises EtherFi’s WETH Cap, but Liquidity Lags",
-      "link": "https://thedefiant.io/news/defi/aave-raises-etherfi-s-weth-cap-but-liquidity-lags",
-      "desc": "The shared pool could cover about 31% of the EtherFi market’s unused borrowing room at a Dec. 1 reading.",
-      "date": "2026-12-01T06:41:55.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Liquid Hack Funds Enter Mixers; 290 BTC Remains Unspent",
-      "link": "https://thedefiant.io/news/hacks/liquid-hack-funds-enter-mixers-290-btc-remains-unspent",
-      "desc": "SideSwap says 288.5 BTC entered Wasabi-style coinjoins. Bitcoin records show a separate 290.03 BTC remains unspent and can be traced directly to the September hack.",
-      "date": "2026-12-01T06:41:41.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Google Says Gemini 4 Helped Solve a 69-Year-Old Math Problem",
-      "link": "https://thedefiant.io/frontier/ai/google-says-gemini-4-helped-solve-a-69-year-old-math-problem",
-      "desc": "The researchers say eight shrunken copies can cover any convex 3D solid, down from a proven upper bound of 14. They released a machine-checkable proof alongside the preprint.",
-      "date": "2026-12-01T06:30:39.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "House Democrats seek broader prediction market ban for top officials",
@@ -565,26 +635,6 @@
       "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
       "desc": "Nearly 99% of voting ZEC backed reducing block times from 25 seconds to 20, while Foundry said it could reconsider its opposition once developers make progress on reducing discarded blocks.",
       "date": "2026-12-01T05:41:39.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Nearly 210 Million ZRO Staked on Zero, LayerZero CEO Says",
-      "link": "https://thedefiant.io/news/tokens/nearly-210-million-zro-staked-on-zero-layerzero-ceo-says",
-      "desc": "The reported stake is equal to about 52% of CoinGecko’s circulating-supply estimate, but that doesn’t mean the lockup took that many tokens off the market.",
-      "date": "2026-12-01T05:12:04.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "ft",
-      "sourceName": "FINANCIAL TIMES",
-      "title": "Bitcoin investor’s Caribbean enclave to gain sweeping powers",
-      "link": "https://www.ft.com/content/c2e6d3dc-eaae-48ca-96be-a48c2f72c07f?syn-25a6b1a6=1",
-      "desc": "Nevis government has offered the ‘Destiny’ development project its own court system and exemption from tax and environmental laws",
-      "date": "2026-12-01T05:00:28.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -699,16 +749,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
-      "link": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
-      "desc": "\"Democrats will investigate not just retail losses but also the inner financial workings of World Liberty,\" said Jaret Seiberg of TD Cowen.",
-      "date": "2026-11-30T18:03:17.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
@@ -739,16 +779,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool",
-      "link": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
-      "desc": "Settlement is expected this week, and the acquired tokens start unlocking in September 2027.",
-      "date": "2026-11-30T16:30:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
@@ -775,36 +805,6 @@
       "link": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
       "desc": "Shareholders may increasingly expect companies to take a more proactive approach to preempting or averting direct challenges from shareholders, write lawyers Karen Ubell and Leonard Wood.",
       "date": "2026-11-30T15:53:47.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
-      "link": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
-      "desc": "DeFi Development added about 4,308 SOL, lifting holdings to 2.63 million as CHAD preferred trades near par.",
-      "date": "2026-11-30T15:50:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-      "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
-      "desc": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors.",
-      "date": "2026-11-30T15:25:16.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
-      "link": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
-      "desc": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America.",
-      "date": "2026-11-30T15:08:11.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -901,26 +901,6 @@
       "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The Latin American crypto exchange said customer funds and wallets were unaffected.",
       "date": "2026-11-30T04:44:54.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
-      "link": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history.",
-      "date": "2026-11-30T03:00:46.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-      "desc": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
-      "date": "2026-11-29T17:01:02.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
