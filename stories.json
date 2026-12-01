@@ -1,12 +1,10 @@
 {
-  "generatedAt": "2026-12-01T04:18:47.033Z",
+  "generatedAt": "2026-12-01T06:27:35.012Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 238,
-  "errors": [
-    "FINEXTRA: FINEXTRA: HTTP 403"
-  ],
-  "dupsMerged": 11,
+  "successCount": 18,
+  "filteredOut": 259,
+  "errors": [],
+  "dupsMerged": 10,
   "items": [
     {
       "source": "defiant",
@@ -73,6 +71,86 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "House Democrats seek broader prediction market ban for top officials",
+      "link": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
+      "desc": "It would also require officials to disclose all prediction market trades and certify that they did not engage in prohibited trades.",
+      "date": "2026-12-01T06:21:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-01T06:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+      "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
+      "desc": "Nearly 99% of voting ZEC backed reducing block times from 25 seconds to 20, while Foundry said it could reconsider its opposition once developers make progress on reducing discarded blocks.",
+      "date": "2026-12-01T05:41:39.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Nearly 210 Million ZRO Staked on Zero, LayerZero CEO Says",
+      "link": "https://thedefiant.io/news/tokens/nearly-210-million-zro-staked-on-zero-layerzero-ceo-says",
+      "desc": "The reported stake is equal to about 52% of CoinGecko’s circulating-supply estimate, but that doesn’t mean the lockup took that many tokens off the market.",
+      "date": "2026-12-01T05:12:04.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+      "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+      "desc": "Analysts cited macroeconomic conditions and expectations of a December Fed rate hike as key reasons.",
+      "date": "2026-12-01T05:08:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "ft",
+      "sourceName": "FINANCIAL TIMES",
+      "title": "Bitcoin investor’s Caribbean enclave to gain sweeping powers",
+      "link": "https://www.ft.com/content/c2e6d3dc-eaae-48ca-96be-a48c2f72c07f?syn-25a6b1a6=1",
+      "desc": "Nevis government has offered the ‘Destiny’ development project its own court system and exemption from tax and environmental laws",
+      "date": "2026-12-01T05:00:28.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+      "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Crypto exchanges have been moving an increasing portion of their digital assets to cold storage since 2020, but there are still billions in crypto exposed in hot wallets today.",
+      "date": "2026-12-01T04:30:35.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147",
+      "desc": "In today's newsletter, Bitcoin and Ethereum appear safe from Anthropic's forthcoming result, cryptographer says; TD Cowen expects Democrats to probe World Liberty Financial; and more.",
+      "date": "2026-12-01T04:30:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -163,17 +241,11 @@
     {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
-      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+      "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
       "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain.",
       "date": "2026-11-30T23:54:05.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/blockchains/cosmos-hub-validators-halt-chain-to-patch-security-flaw"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -197,12 +269,12 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-11-30T22:54:35.000Z",
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Cosmos Hub Validators Halt Chain to Patch Security Flaw",
+      "link": "https://thedefiant.io/news/blockchains/cosmos-hub-validators-halt-chain-to-patch-security-flaw",
+      "desc": "The Hub says the flaw was not exploited and that validators representing 67% of voting power must apply the patch before blocks resume.",
+      "date": "2026-11-30T23:06:08.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -269,16 +341,6 @@
       "link": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by Sky co-founder Rune Christensen’s company to the stUSDS lending pool.",
       "date": "2026-11-30T22:16:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-801854e9?mod=rss_markets_main",
-      "desc": "Find insight on bitcoin ETFs, Metro Bank Holdings and more in the latest Market Talks covering Financial Services.",
-      "date": "2026-11-30T22:03:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -403,16 +465,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Lido Foundations Seek $35M in Shift Beyond Staking",
-      "link": "https://thedefiant.io/news/defi/lido-foundations-seek-35m-in-shift-beyond-staking",
-      "desc": "The 2027 proposal would put $10.1 million toward lending and a stablecoin. The foundations estimate DAO revenue would cover the baseline at about $1,738 per ETH.",
-      "date": "2026-11-30T18:48:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook",
@@ -509,6 +561,16 @@
       "termBoost": 0
     },
     {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "UAE-based fintech Ziina raises $52m",
+      "link": "https://www.finextra.com/newsarticle/48835/uae-based-fintech-ziina-raises-52m?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "UAE-based fintech Ziina has raised $52 million in Series B funding co-led by Altos Ventures and Spice Expeditions.",
+      "date": "2026-11-30T16:03:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
@@ -539,12 +601,32 @@
       "termBoost": 0
     },
     {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Paybis appoints Tony Lees chief product officer",
+      "link": "https://www.finextra.com/pressarticle/111806/paybis-appoints-tony-lees-chief-product-officer?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Building on its licensing leadership, Paybis has strengthened its product leadership with the appointment of Tony Lees as Chief Product Officer, to accelerate the creation of market-leading financial infrastructure – from unique consumer and business cards to stablecoin infrastructure and earn programmes.",
+      "date": "2026-11-30T15:18:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
       "link": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
       "desc": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America.",
       "date": "2026-11-30T15:08:11.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls",
+      "link": "https://www.finextra.com/newsarticle/48833/deutsche-bank-wires-elliptic-blockchain-risk-monitoring-into-crypto-custody-controls?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Deutsche Bank has chosen cryptocurrency and blockchain surveillance and analytics specialist Elliptic to support on-chain risk management for its digital asset custody service.",
+      "date": "2026-11-30T14:38:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -562,6 +644,16 @@
           "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes"
         }
       ],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Paribu receives Turkish capital markets licence to expand beyond crypto",
+      "link": "https://www.finextra.com/pressarticle/111804/paribu-receives-turkish-capital-markets-licence-to-expand-beyond-crypto?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Paribu, Türkiye's leading digital asset platform, has received an operating license from the Capital Markets Board of Türkiye (CMB) for its brokerage subsidiary, Paribu Yatırım Menkul Değerler A.Ş., as announced in the CMB's bulletin of November 27.",
+      "date": "2026-11-30T13:16:00.000Z",
+      "alsoAt": [],
       "termBoost": 0
     },
     {
