@@ -1,10 +1,12 @@
 {
-  "generatedAt": "2026-12-02T02:21:30.337Z",
+  "generatedAt": "2026-12-02T04:18:23.848Z",
   "sourceCount": 18,
-  "successCount": 18,
-  "filteredOut": 244,
-  "errors": [],
-  "dupsMerged": 12,
+  "successCount": 17,
+  "filteredOut": 229,
+  "errors": [
+    "DECRYPT: DECRYPT: HTTP 500"
+  ],
+  "dupsMerged": 10,
   "items": [
     {
       "source": "pymnts",
@@ -46,28 +48,6 @@
       "termBoost": 3
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-      "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
-      "desc": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules.",
-      "date": "2026-12-01T14:01:03.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-      "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
-      "desc": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.",
-      "date": "2026-11-30T23:26:02.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
@@ -88,6 +68,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Rubio Says Possible Nvidia Chip Diversion Merits Probe",
+      "link": "https://thedefiant.io/frontier/regulation/rubio-says-possible-nvidia-chip-diversion-merits-probe",
+      "desc": "Bloomberg reported that the US Justice Department subpoenaed the chipmaker as a witness in criminal investigations into suspected smuggling.",
+      "date": "2026-12-02T02:51:59.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "House Chair Cites Huang’s ‘Willful Blindness’ on Chips",
+      "link": "https://thedefiant.io/frontier/ai/house-chair-cites-huang-s-willful-blindness-on-chips",
+      "desc": "Rep. Brian Mast said Nvidia’s CEO repeatedly told lawmakers he didn’t know or couldn’t recall. Huang is set to testify publicly Thursday.",
+      "date": "2026-12-02T02:26:24.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -198,9 +198,9 @@
     {
       "source": "pymnts",
       "sourceName": "PYMNTS",
-      "title": "Tokenized Deposits Give FinTechs a New Opening in Core Banking",
+      "title": "Smaller Banks Gain a Plug-In Path to Tokenized Deposits",
       "link": "https://www.pymnts.com/blockchain/2026/tokenized-deposits-give-fintechs-a-new-opening-in-core-banking/",
-      "desc": "A smaller bank can add tokenized deposits without replacing its core, but it still has to account for every dollar that moves on the blockchain. Corporate treasurers are driving early demand for tokenized deposits, The Clearing House CEO David Watson told PYMNTS Intelligence, as documented in this November tracker. Some multinationals manage cash across dozens […] The post Tokenized Deposits Give FinTechs a New Opening in Core Banking appeared first on PYMNTS.com.",
+      "desc": "A smaller bank can add tokenized deposits without replacing its core, but it still has to account for every dollar that moves on the blockchain. Corporate treasurers are driving early demand for tokenized deposits, The Clearing House CEO David Watson told PYMNTS Intelligence, as documented in this November tracker. Some multinationals manage cash across dozens […] The post Smaller Banks Gain a Plug-In Path to Tokenized Deposits appeared first on PYMNTS.com.",
       "date": "2026-12-01T21:27:06.000Z",
       "alsoAt": [],
       "termBoost": 0
@@ -246,16 +246,6 @@
       "termBoost": 0
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
-      "link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
-      "desc": "In his first congressional appearance since being ousted and reinstated, the Nvidia CEO testified under oath that he never knowingly gave Alice Huang sensitive information.",
-      "date": "2026-12-01T20:57:25.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%",
@@ -282,16 +272,6 @@
       "link": "https://thedefiant.io/converge/tradfi-and-fintech/hut-8-gets-option-to-reclaim-sites-in-up-to-461m-deal",
       "desc": "American Bitcoin keeps its machines and can hire other hosts, but only $25 million is unconditional. Its shares rose 42% in afternoon trading.",
       "date": "2026-12-01T20:38:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
-      "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
-      "desc": "José David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance kept him on for more than a year after U.S. authorities flagged his account.",
-      "date": "2026-12-01T20:36:03.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -526,16 +506,6 @@
       "termBoost": 0
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Inside The Community Racing to Port GTA 6 to PC",
-      "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
-      "desc": "Welcome to Whiplash: the 100,000-member server racing to get GTA 6 running on PC, where the memes never stop.",
-      "date": "2026-12-01T16:23:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Waymo Picks AMD Chips for Its Robotaxi Driving System",
@@ -616,26 +586,6 @@
       "termBoost": 0
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
-      "link": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
-      "desc": "The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now).",
-      "date": "2026-12-01T13:21:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
-      "link": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
-      "desc": "The Nvidia CEO will answer questions under oath about alleged chip smuggling to China and his affair with Megaspeed's ex-boss Alice Huang.",
-      "date": "2026-12-01T13:14:14.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Judge backs six-week deadline to return crypto from Binance hack",
@@ -698,13 +648,7 @@
       "link": "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213",
       "desc": "Bitcoin held near $61,000 on Tuesday following its steepest monthly drop since June 2022 and a record $6.2 billion in ETF outflows.",
       "date": "2026-12-01T12:33:31.000Z",
-      "alsoAt": [
-        {
-          "source": "DECRYPT",
-          "sourceId": "decrypt",
-          "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -724,16 +668,6 @@
       "link": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
       "desc": "Your day-ahead look for Dec. 1, 2026",
       "date": "2026-12-01T12:22:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-      "link": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
-      "desc": "More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return.",
-      "date": "2026-12-01T11:50:50.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -824,16 +758,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147",
-      "desc": "In today's newsletter, Bitcoin and Ethereum appear safe from Anthropic's forthcoming result, cryptographer says; TD Cowen expects Democrats to probe World Liberty Financial; and more.",
-      "date": "2026-12-01T04:30:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
@@ -874,16 +798,6 @@
       "termBoost": 0
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
-      "link": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
-      "desc": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
-      "date": "2026-11-30T22:19:34.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
@@ -904,52 +818,12 @@
       "termBoost": 0
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
-      "link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
-      "desc": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.",
-      "date": "2026-11-30T18:48:50.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
-      "link": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
-      "desc": "Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes.",
-      "date": "2026-11-30T17:11:58.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
       "link": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
       "desc": "About $69 million will repay founder Rune Christensen’s stUSDS debt, which helped freeze withdrawals, while $34 million clears a separate Sky Foundation loan.",
       "date": "2026-11-30T16:47:12.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
-      "link": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
-      "desc": "Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.",
-      "date": "2026-11-30T16:36:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
-      "link": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
-      "desc": "A new build called ReVIctory has vibe coders saying a playable GTA 6 on PC is close, despite Take-Two's takedown spree.",
-      "date": "2026-11-30T16:07:17.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -980,22 +854,6 @@
       "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase.",
       "date": "2026-11-30T13:21:58.000Z",
-      "alsoAt": [
-        {
-          "source": "DECRYPT",
-          "sourceId": "decrypt",
-          "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
-      "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
-      "desc": "A RUSI paper warns that drug dealers, sanctions evaders and spies increasingly rely on the same crypto infrastructure to move money.",
-      "date": "2026-11-30T11:34:13.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
