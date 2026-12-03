@@ -1,13 +1,22 @@
 {
-  "generatedAt": "2026-12-03T20:14:19.121Z",
+  "generatedAt": "2026-12-03T22:13:35.970Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 210,
-  "errors": [
-    "FINEXTRA: FINEXTRA: HTTP 403"
-  ],
-  "dupsMerged": 11,
+  "successCount": 18,
+  "filteredOut": 239,
+  "errors": [],
+  "dupsMerged": 14,
   "items": [
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+      "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.",
+      "date": "2026-12-03T21:09:19.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
@@ -27,6 +36,11 @@
       "desc": "Bitcoin Magazine Coinbase CEO Brian Armstrong Declares ‘Code Red’ on Post-Quantum Protections Coinbase CEO Brian Armstrong told staff the exchange is calling a \"Code Red\" to speed up its post-quantum work, while saying there is no immediate threat to bitcoin or customer funds. This post Coinbase CEO Brian Armstrong Declares ‘Code Red’ on Post-Quantum Protections first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-03T19:09:51.000Z",
       "alsoAt": [
+        {
+          "source": "DECRYPT",
+          "sourceId": "decrypt",
+          "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum"
+        },
         {
           "source": "THE DEFIANT",
           "sourceId": "defiant",
@@ -120,17 +134,6 @@
       "termBoost": 3
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears",
-      "link": "https://bitcoinmagazine.com/news/dormant-2009-bitcoin-wallets-move-800-btc",
-      "desc": "Bitcoin Magazine Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears Sixteen bitcoin addresses holding 50 BTC block rewards mined in late 2009 and early 2010 moved their coins into newer address types overnight, hours after U.S. agencies urged a faster move to post-quantum cryptography. This post Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-03T14:15:00.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Crypto teams set timelines for quantum defenses after NSA warning",
@@ -219,26 +222,45 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
-      "desc": "The NSA urged U.S. national security systems to speed up the move to post-quantum cryptography and CNSA 2.0, days after Anthropic's lattice research.",
-      "date": "2026-12-02T19:55:30.000Z",
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Scotland launches project to accelerate quantum innovation in financial services",
+      "link": "https://www.finextra.com/newsarticle/48848/scotland-launches-project-to-accelerate-quantum-innovation-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "FinTech Scotland is backing a new project to accelerate readiness for, and innovation in, quantum technologies in the financial services sector.",
+      "date": "2026-12-03T00:01:00.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-      "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner.",
-      "date": "2026-12-02T09:51:47.000Z",
+      "source": "wsj",
+      "sourceName": "WALL STREET JOURNAL",
+      "title": "Jensen Huang Faces Tough Questions",
+      "link": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
+      "desc": "Plus, crypto gets slammed while cybersecurity plays rally.",
+      "date": "2026-12-03T21:28:00.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
+      "link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+      "desc": "JPMorgan said short covering and signs of easing ETF outflows could help bitcoin and gold recover in the near term.",
+      "date": "2026-12-03T20:46:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Veltri Secures New Investment at $45 Million Valuation, Accelerating Global Expansion",
+      "link": "https://thedefiant.io/news/tradfi-and-fintech/veltri-new-investment-45-million-valuation-global-expansion",
+      "desc": "Veltri, a Panama-based financial technology company focused on digital assets, international payments and global financial infrastructure, announces a new investment at a US$45 million valuation to accelerate its expansion into Latin America and Central America.",
+      "date": "2026-12-03T20:40:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -271,12 +293,12 @@
       "termBoost": 0
     },
     {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "Bitcoin Drops on NSA Encryption Warning",
-      "link": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
-      "desc": "Bitcoin fell 12% to its lowest level in over two years after a government agency sounded the alarm on the underlying encryption technology behind the flagship cryptocurrency.",
-      "date": "2026-12-03T18:55:00.000Z",
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Rain expands to Europe via Dipocket acquisition",
+      "link": "https://www.finextra.com/newsarticle/48854/rain-expands-to-europe-via-dipocket-acquisition?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed.",
+      "date": "2026-12-03T18:32:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -307,6 +329,16 @@
       "link": "https://thedefiant.io/frontier/ai/nvidia-s-huang-tells-warren-he-doesn-t-recall-agency-questions",
       "desc": "Testifying under oath, the Nvidia CEO said he did not recall federal officials questioning him about chip smuggling and did not know whether they had questioned anyone else at Nvidia.",
       "date": "2026-12-03T18:22:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Visa Africa Fintech Accelerator startups raise over $150m",
+      "link": "https://www.finextra.com/newsarticle/48852/visa-africa-fintech-accelerator-startups-raise-over-150m?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Visa has brought together startups from the sixth cohort of its African fintech accelerator programme, revealing that the 125 firms that have taken part over the last three years have raised more than $150 between them since participating.",
+      "date": "2026-12-03T18:05:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -368,22 +400,6 @@
       "desc": "A senator pressed Jensen Huang on the gift during a chip export hearing. A House lawmaker said the administration sought the money before it opened the door to H200 sales in China.",
       "date": "2026-12-03T17:29:51.000Z",
       "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "Basic Materials Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-1a98249c?mod=rss_markets_main",
-      "desc": "Find insight on BHP Group, Lundin Mining, palm oil prices and more in the latest Market Talks covering Basic Materials.",
-      "date": "2026-12-03T17:28:00.000Z",
-      "alsoAt": [
-        {
-          "source": "WALL STREET JOURNAL",
-          "sourceId": "wsj",
-          "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main"
-        }
-      ],
       "termBoost": 0
     },
     {
@@ -533,7 +549,13 @@
       "link": "https://thedefiant.io/frontier/regulation/huang-says-he-believes-computers-with-nvidia-chips-are-being-smuggled",
       "desc": "Under oath, the Nvidia CEO said he never shared confidential information with Alice Huang and that Nvidia would keep investigating possible chip diversion involving Megaspeed.",
       "date": "2026-12-03T15:42:40.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -557,22 +579,22 @@
       "termBoost": 0
     },
     {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Stripe launches managed stablecoin card programme",
+      "link": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Stripe has introduced a managed stablecoin card programme designed to give businesses a faster, simpler way to offer branded virtual cards linked to their customers’ balance.",
+      "date": "2026-12-03T15:25:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "MiniMax Launches M4 via API, With Weights to Follow",
       "link": "https://thedefiant.io/frontier/ai/minimax-launches-m4-via-api-with-weights-to-follow",
       "desc": "The new flagship costs $3.10 per million output tokens. MiniMax says it redesigned the model to run on chips with less high-bandwidth memory.",
       "date": "2026-12-03T15:24:38.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Before You Sell Bitcoin, Consider More Than the Price",
-      "link": "https://bitcoinmagazine.com/markets/before-you-sell-bitcoin-consider-more",
-      "desc": "Bitcoin Magazine Before You Sell Bitcoin, Consider More Than the Price SALT Lending CRO Hunter Albright explains why taxes are only one of the costs Bitcoin holders take on when they sell. This post Before You Sell Bitcoin, Consider More Than the Price first appeared on Bitcoin Magazine and is written by Josh Plischke.",
-      "date": "2026-12-03T15:18:10.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -619,32 +641,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Four Aave Loans Face Liquidation Near $1,400 Ether",
-      "link": "https://thedefiant.io/news/defi/four-aave-loans-face-liquidation-near-1-400-ether",
-      "desc": "Ether’s selloff put four large Aave loans in focus. One of those borrowers also has a SparkLend loan that would become eligible for liquidation at a higher price.",
-      "date": "2026-12-03T14:57:59.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
       "link": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
       "desc": "Crypto equities fell sharply as bitcoin touched its realized price for the first time since March 2023 amid cryptography concerns.",
       "date": "2026-12-03T14:49:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million",
-      "link": "https://bitcoinmagazine.com/news/gomining-buys-texas-bitcoin-mine",
-      "desc": "Bitcoin Magazine GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million GoMining bought the 17 MW Caprock bitcoin mining site in Reeves County, Texas, for $7 million, its first company-owned facility and the first step in a plan to own 300 MW of U.S. capacity. This post GoMining Buys First Company-Owned Bitcoin Mine in Texas for $7 Million first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-03T14:45:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -705,6 +707,16 @@
       "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
       "desc": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
       "date": "2026-12-03T13:52:44.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "OpenTrade names Dan Appleton CFO",
+      "link": "https://www.finextra.com/pressarticle/111854/opentrade-names-dan-appleton-cfo?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "OpenTrade, the stablecoin yield infrastructure platform, has appointed Dan Appleton as Chief Financial Officer effective immediately.",
+      "date": "2026-12-03T13:52:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -839,6 +851,22 @@
       "termBoost": 0
     },
     {
+      "source": "wsj",
+      "sourceName": "WALL STREET JOURNAL",
+      "title": "Financial Services Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main",
+      "desc": "Find insight on Bitcoin, Chainlink, Bank of Montreal and more in the latest Market Talks covering financial services.",
+      "date": "2026-12-02T21:57:00.000Z",
+      "alsoAt": [
+        {
+          "source": "WALL STREET JOURNAL",
+          "sourceId": "wsj",
+          "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-1a98249c?mod=rss_markets_main"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
@@ -969,16 +997,6 @@
       "termBoost": 0
     },
     {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-      "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-      "desc": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators should ask before backing stablecoin payments growth.",
-      "date": "2026-12-02T16:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
@@ -1029,36 +1047,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-      "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
-      "date": "2026-12-02T08:32:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
-      "link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
-      "desc": "In his first congressional appearance since being ousted and reinstated, the Nvidia CEO testified under oath that he never knowingly gave Alice Huang sensitive information.",
-      "date": "2026-12-01T20:57:25.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
-      "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
-      "desc": "José David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance kept him on for more than a year after U.S. authorities flagged his account.",
-      "date": "2026-12-01T20:36:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bcannounce",
       "sourceName": "BTC CORE ANN",
       "title": "Bitcoin Core 30.5 released",
@@ -1075,6 +1063,11 @@
           "source": "BTC CORE ANN",
           "sourceId": "bcannounce",
           "url": "https://bitcoincore.org/en/2026/11/20/release-31.3/"
+        },
+        {
+          "source": "COINDESK",
+          "sourceId": "coindesk",
+          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
         },
         {
           "source": "BITCOIN CORE",
