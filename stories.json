@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:15:44.628Z",
+  "generatedAt": "2026-12-03T12:22:47.118Z",
   "sourceCount": 18,
   "successCount": 18,
   "filteredOut": 248,
@@ -9,7 +9,51 @@
     {
       "source": "coindesk",
       "sourceName": "COINDESK",
-      "title": "Four 'Satoshi-era' wallets move 50 BTC each after NSA quantum alert",
+      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+      "link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+      "desc": "Zcash developers say their new quantum-resistant signature system can approve transactions on a hardware wallet in just 24 seconds, compared with nearly 11 minutes for an existing alternative. They aim to bring it to the network within weeks, as U.S. officials urge faster preparations for future quantum threats.",
+      "date": "2026-12-03T12:10:56.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
+      "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Whale Alert flagged 13 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.",
+      "date": "2026-12-03T11:23:21.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+      "desc": "Elon Musk says Bitcoin remains safe \"for now\" after U.S. officials and tech giants urge faster post-quantum upgrades.",
+      "date": "2026-12-03T10:45:13.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+      "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+      "desc": "Prominent industry participants such as Hunter Beast and Bit Paynet said they sold some of their BTC holdings.",
+      "date": "2026-12-03T10:27:34.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
       "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
       "desc": "Four Satoshi-era wallets moved 200 BTC into modern SegWit addresses on Thursday, shifting the coins out of early formats vulnerable to quantum computing right after an NSA warning on quantum-resistant tech.",
       "date": "2026-12-03T08:56:27.000Z",
@@ -79,12 +123,118 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Rain Buys European E-Money Firm Dipocket to Issue Euro and Pound Cards",
+      "link": "https://thedefiant.io/news/tradfi-and-fintech/rain-acquires-dipocket-euro-pound-cards-europe",
+      "desc": "The stablecoin payments company says the deal lets its partners issue locally denominated cards across the European Economic Area and the UK through one integration.",
+      "date": "2026-12-03T12:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+      "desc": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow.",
+      "date": "2026-12-03T11:48:26.000Z",
+      "alsoAt": [
+        {
+          "source": "WALL STREET JOURNAL",
+          "sourceId": "wsj",
+          "url": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin Falls Below Its Onchain Breakeven Level",
+      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-its-onchain-breakeven-level",
+      "desc": "Glassnode said the selloff marked the first test of Bitcoin’s realized price since March 2023.",
+      "date": "2026-12-03T11:44:05.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "wsj",
       "sourceName": "WALL STREET JOURNAL",
-      "title": "Bitcoin Sinks to Two-Year Low as Cryptography Fears Grow",
-      "link": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
-      "desc": "Bitcoin sank to its lowest price since September 2024 after the U.S. government warned of weaknesses in present-day encryption systems.",
-      "date": "2026-12-03T10:03:00.000Z",
+      "title": "A Budget Crisis Looms. Babies to the Rescue?",
+      "link": "https://www.wsj.com/finance/investing/a-budget-crisis-looms-babies-to-the-rescue-dd99c4ef?mod=rss_markets_main",
+      "desc": "Plus, the bitcoin blues are back",
+      "date": "2026-12-03T11:38:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "South Korea delays crypto income tax for fourth time",
+      "link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+      "desc": "Investors have two more tax-free years and a new rule letting them carry annual net losses forward for three years once the 22% levy takes effect in 2029.",
+      "date": "2026-12-03T11:18:48.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report",
+      "link": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
+      "desc": "He also cited the South Korean government's proposal to cap major shareholders' stake in crypto exchanges as another reason for his departure.",
+      "date": "2026-12-03T11:03:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Circle, Coinbase and Strategy Fall Before the US Open",
+      "link": "https://thedefiant.io/converge/markets/circle-coinbase-and-strategy-fall-before-the-us-open",
+      "desc": "Strategy fell nearly 16% before the US open. A federal warning urged faster security upgrades but did not report a break of Bitcoin’s transaction safeguards.",
+      "date": "2026-12-03T11:03:13.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Amazon Books 120 New Glenn Launches From Blue Origin",
+      "link": "https://thedefiant.io/frontier/technology/amazon-books-120-new-glenn-launches-from-blue-origin",
+      "desc": "Flights for the next generation of Amazon Leo are set to begin in 2029, on top of existing bookings for the first wave of satellites.",
+      "date": "2026-12-03T10:54:40.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Curve Pool’s crvUSD Price Hits 0.98 USDC After 30 Days Below Par",
+      "link": "https://thedefiant.io/news/defi/curve-pool-s-crvusd-price-hits-0-98-usdc-after-30-days-below-par",
+      "desc": "In Curve’s Ethereum crvUSD/USDC pool, the stablecoin’s daily close averaged 0.9974 USDC over the previous 30 days. Thursday’s deeper discount started to reverse within a minute.",
+      "date": "2026-12-03T10:51:46.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "ft",
+      "sourceName": "FINANCIAL TIMES",
+      "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+      "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+      "desc": "Circle and other US digital asset firms down in pre-market trading",
+      "date": "2026-12-03T10:39:51.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin Hits $52,000 on Bitstamp, Sets 2026 Low on Coinbase",
+      "link": "https://thedefiant.io/news/markets/bitcoin-hits-52-000-on-bitstamp-sets-2026-low-on-coinbase",
+      "desc": "The Coinbase low of $52,033.31 was 8.1% below the price bitcoin touched at 1 a.m. ET and broke November’s trough.",
+      "date": "2026-12-03T10:21:57.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -256,37 +406,6 @@
       "termBoost": 0
     },
     {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "B2C2 Secures New York BitLicense to Unlock Crypto Trading for Banks",
-      "link": "https://www.pymnts.com/cryptocurrency/2026/b2c2-secures-new-york-bitlicense-to-unlock-crypto-trading-for-banks/",
-      "desc": "Digital asset firm B2C2 secured a virtual currency license, or BitLicense, in New York in November, according to the New York State Department of Financial Services’ (NYDFS) list of regulated entities. B2C2’s BitLicense opens the company’s services such as over-the-counter crypto trading to banks, hedge funds and other financial institutions in New York, CoinDesk reported […] The post B2C2 Secures New York BitLicense to Unlock Crypto Trading for Banks appeared first on PYMNTS.com.",
-      "date": "2026-12-03T00:52:03.000Z",
-      "alsoAt": [
-        {
-          "source": "COINDESK",
-          "sourceId": "coindesk",
-          "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street"
-        },
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Stripe Powers Branded Stablecoin Cards for Businesses",
-      "link": "https://www.pymnts.com/cryptocurrency/2026/stripe-powers-branded-stablecoin-cards-for-businesses/",
-      "desc": "Stripe has introduced a managed stablecoin card program that enables businesses to offer branded virtual cards linked to their customers’ stablecoin balances, the company said in a Wednesday (Dec. 2) blog post. With this solution, the business designs the customer experience, while Stripe manages the card program. The business earns all the collected interchange revenue […] The post Stripe Powers Branded Stablecoin Cards for Businesses appeared first on PYMNTS.com.",
-      "date": "2026-12-03T00:34:58.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Stacks Says 4.1 Hard Fork Cleared Its Community Vote",
@@ -377,66 +496,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "NVIDIA Says Vera Rubin Ships Over 1,000 Racks a Month",
-      "link": "https://thedefiant.io/frontier/technology/nvidia-says-vera-rubin-ships-over-1-000-racks-a-month",
-      "desc": "The company says Foxconn’s Houston-built pods, expected in early 2027, could go live in as little as 14 days at prepared sites.",
-      "date": "2026-12-02T20:55:43.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Coinbase Files Market-Maker Plan for 15-Minute Crypto Bets",
-      "link": "https://thedefiant.io/news/cefi/coinbase-files-market-maker-plan-for-15-minute-crypto-bets",
-      "desc": "The proposed Dec. 10 program would cover contracts on nine assets. The filing does not set a launch date for the Coinbase app.",
-      "date": "2026-12-02T20:40:10.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Fidelity Confirms Delaware Filing for Hyperliquid Trust",
-      "link": "https://thedefiant.io/converge/markets/fidelity-confirms-delaware-filing-for-hyperliquid-trust",
-      "desc": "The state filing sets up a trust, not a tradable fund. 21shares, Bitwise and Grayscale already offer US-listed products that hold HYPE.",
-      "date": "2026-12-02T20:37:46.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "OCC Lists Fireblocks’ Digital Asset Filing as Pending",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/occ-lists-fireblocks-digital-asset-filing-as-pending",
-      "desc": "The US regulator received the application on Nov. 3 under the name Fireblocks Financial Services, N.A.",
-      "date": "2026-12-02T20:35:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Zoox Extends Robotaxi Rides to Nearly All of San Francisco",
-      "link": "https://thedefiant.io/frontier/technology/zoox-extends-robotaxi-rides-to-nearly-all-of-san-francisco",
-      "desc": "The Amazon-owned company says its larger fleet now runs until 2 a.m. daily. Point-to-point rides are still free and require an invitation from the waitlist.",
-      "date": "2026-12-02T20:34:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "OpenSea Plans Pokémon and Sports Card Pack Openings",
-      "link": "https://thedefiant.io/news/nfts-and-web3/opensea-plans-pok-mon-and-sports-card-pack-openings",
-      "desc": "The Collector Crypt integration would show buyers the odds before they pay and let them list the card they draw on OpenSea.",
-      "date": "2026-12-02T20:34:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Why Coinbase took its stablecoin rewards case to the Fed",
@@ -474,6 +533,22 @@
       "desc": "The legislation marks the fourth postponement of South Korea’s planned 22% crypto tax and introduces a three-year loss carryforward provision for investors.",
       "date": "2026-12-02T19:13:27.000Z",
       "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+      "link": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+      "desc": "The crypto trading firm secured New York approval seven months after receiving a MiCA license from Luxembourg to operate across the European Union.",
+      "date": "2026-12-02T18:00:00.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -803,36 +878,6 @@
       "termBoost": 0
     },
     {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
-      "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
-      "desc": "Variational has opened registration for its upcoming VAR token airdrop amid growing interest in decentralized exchanges.",
-      "date": "2026-12-02T08:14:35.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
-      "link": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
-      "desc": "USD1's depegging coincided with a sharp decline in WLFI token following concerns surrounding a large WLFI-backed loan on Dolomite.",
-      "date": "2026-12-02T07:05:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-      "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-      "desc": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.",
-      "date": "2026-12-02T07:03:17.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
@@ -893,36 +938,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-      "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate.",
-      "date": "2026-12-01T19:26:48.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-      "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset.",
-      "date": "2026-12-01T17:19:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "ft",
-      "sourceName": "FINANCIAL TIMES",
-      "title": "Bitcoin investor’s Caribbean enclave to gain sweeping powers",
-      "link": "https://www.ft.com/content/c2e6d3dc-eaae-48ca-96be-a48c2f72c07f?syn-25a6b1a6=1",
-      "desc": "Nevis government has offered the ‘Destiny’ development project its own court system and exemption from tax and environmental laws",
-      "date": "2026-12-01T16:35:07.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Inside The Community Racing to Port GTA 6 to PC",
@@ -949,16 +964,6 @@
       "link": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
       "desc": "The Nvidia CEO will answer questions under oath about alleged chip smuggling to China and his affair with Megaspeed's ex-boss Alice Huang.",
       "date": "2026-12-01T13:14:14.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-      "link": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
-      "desc": "More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return.",
-      "date": "2026-12-01T11:50:50.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
