@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T00:39:58.073Z",
+  "generatedAt": "2026-12-03T02:22:24.357Z",
   "sourceCount": 18,
   "successCount": 18,
-  "filteredOut": 249,
+  "filteredOut": 247,
   "errors": [],
-  "dupsMerged": 11,
+  "dupsMerged": 12,
   "items": [
     {
       "source": "finextra",
@@ -49,6 +49,57 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Lutnick Agrees to Public Senate Hearing on Nvidia Chips",
+      "link": "https://thedefiant.io/frontier/ai/lutnick-agrees-to-public-senate-hearing-on-nvidia-chips",
+      "desc": "The Dec. 17 appearance replaces a closed-door interview. Axios reported that the full Senate Banking Committee will hear from the commerce secretary, but the questioning format is still unsettled.",
+      "date": "2026-12-03T01:00:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "US Private Data Center Construction Hits Record $105.2 Billion Pace",
+      "link": "https://thedefiant.io/frontier/ai/us-private-data-center-construction-hits-record-105-2-billion-pace",
+      "desc": "In October, private construction spending nearly doubled year over year for data centers but fell 10.1% for general offices.",
+      "date": "2026-12-03T00:57:19.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "B2C2 Secures New York BitLicense to Unlock Crypto Trading for Banks",
+      "link": "https://www.pymnts.com/cryptocurrency/2026/b2c2-secures-new-york-bitlicense-to-unlock-crypto-trading-for-banks/",
+      "desc": "Digital asset firm B2C2 secured a virtual currency license, or BitLicense, in New York in November, according to the New York State Department of Financial Services’ (NYDFS) list of regulated entities. B2C2’s BitLicense opens the company’s services such as over-the-counter crypto trading to banks, hedge funds and other financial institutions in New York, CoinDesk reported […] The post B2C2 Secures New York BitLicense to Unlock Crypto Trading for Banks appeared first on PYMNTS.com.",
+      "date": "2026-12-03T00:52:03.000Z",
+      "alsoAt": [
+        {
+          "source": "WALL STREET JOURNAL",
+          "sourceId": "wsj",
+          "url": "https://www.wsj.com/business/u-k-based-crypto-market-maker-wins-new-york-license-in-24-7-trading-push-8109305e?mod=rss_markets_main"
+        },
+        {
+          "source": "COINDESK",
+          "sourceId": "coindesk",
+          "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street"
+        },
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011"
+        },
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/converge/regulation/new-york-grants-crypto-market-maker-b2c2-a-bitlicense"
+        }
+      ],
+      "termBoost": 0
     },
     {
       "source": "pymnts",
@@ -358,32 +409,6 @@
       "desc": "The legislation marks the fourth postponement of South Korea’s planned 22% crypto tax and introduces a three-year loss carryforward provision for investors.",
       "date": "2026-12-02T19:13:27.000Z",
       "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "U.K.-Based Crypto Market Maker Wins New York License in 24/7 Trading Push",
-      "link": "https://www.wsj.com/business/u-k-based-crypto-market-maker-wins-new-york-license-in-24-7-trading-push-8109305e?mod=rss_markets_main",
-      "desc": "B2C2 has secured a license to operate in New York, as it looks to take on its U.S. rivals to become a liquidity-provider of choice in the new world of round-the-clock trading.",
-      "date": "2026-12-02T18:33:00.000Z",
-      "alsoAt": [
-        {
-          "source": "COINDESK",
-          "sourceId": "coindesk",
-          "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street"
-        },
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011"
-        },
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/converge/regulation/new-york-grants-crypto-market-maker-b2c2-a-bitlicense"
-        }
-      ],
       "termBoost": 0
     },
     {
@@ -925,16 +950,6 @@
       "link": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
       "desc": "The Nvidia CEO will answer questions under oath about alleged chip smuggling to China and his affair with Megaspeed's ex-boss Alice Huang.",
       "date": "2026-12-01T13:14:14.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Judge backs six-week deadline to return crypto from Binance hack",
-      "link": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Binance’s lawyers reported progress on asset-return agreements and said tens of thousands of wallet addresses have been served onchain.",
-      "date": "2026-12-01T13:05:43.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
