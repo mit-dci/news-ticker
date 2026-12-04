@@ -1,11 +1,50 @@
 {
-  "generatedAt": "2026-12-04T02:17:48.539Z",
+  "generatedAt": "2026-12-04T04:11:45.240Z",
   "sourceCount": 18,
-  "successCount": 18,
-  "filteredOut": 243,
-  "errors": [],
-  "dupsMerged": 12,
+  "successCount": 17,
+  "filteredOut": 219,
+  "errors": [
+    "FINEXTRA: FINEXTRA: HTTP 403"
+  ],
+  "dupsMerged": 13,
   "items": [
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
+      "link": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+      "desc": "Bitcoin Magazine Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals Nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and plan to draft proposals by the end of January 2027. This post Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-04T02:39:51.000Z",
+      "alsoAt": [
+        {
+          "source": "BTC CORE ANN",
+          "sourceId": "bcannounce",
+          "url": "https://bitcoincore.org/en/2026/11/20/release-30.5/"
+        },
+        {
+          "source": "BTC CORE ANN",
+          "sourceId": "bcannounce",
+          "url": "https://bitcoincore.org/en/2026/11/20/release-31.3/"
+        },
+        {
+          "source": "COINDESK",
+          "sourceId": "coindesk",
+          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
+        },
+        {
+          "source": "BITCOIN CORE",
+          "sourceId": "bitcoincore",
+          "url": "https://bitcoincore.org/en/2026/11/20/release-30.5/"
+        },
+        {
+          "source": "BITCOIN CORE",
+          "sourceId": "bitcoincore",
+          "url": "https://bitcoincore.org/en/2026/11/20/release-31.3/"
+        }
+      ],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -73,17 +112,6 @@
       "termBoost": 3
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Hedgeye CIO John McNamara: Bitcoin Market Bracing for Quantum Impact",
-      "link": "https://bitcoinmagazine.com/videos/hedgeye-cio-john-mcnamara-bitcoin-market-bracing-for-quantum-impact",
-      "desc": "▶Bitcoin Magazine Hedgeye CIO John McNamara: Bitcoin Market Bracing for Quantum Impact Bitcoin fell more than 10% overnight to its lowest level since August 2024. This post Hedgeye CIO John McNamara: Bitcoin Market Bracing for Quantum Impact first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-12-03T19:00:13.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Sui Says It’s Speeding Up Post-Quantum Plans After NSA Advisory",
@@ -130,17 +158,6 @@
           "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655"
         }
       ],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade",
-      "link": "https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin",
-      "desc": "Bitcoin Magazine Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade Cloudflare pulled its post-quantum deadline forward two years as Michael Saylor said no practical attack on bitcoin's cryptography has been shown, while bitcoin's own fix remains in draft. This post Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-03T16:50:49.000Z",
-      "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -228,17 +245,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.",
       "date": "2026-12-03T08:21:03.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Scotland launches project to accelerate quantum innovation in financial services",
-      "link": "https://www.finextra.com/newsarticle/48848/scotland-launches-project-to-accelerate-quantum-innovation-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "FinTech Scotland is backing a new project to accelerate readiness for, and innovation in, quantum technologies in the financial services sector.",
-      "date": "2026-12-03T00:01:00.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -344,16 +350,6 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Rain expands to Europe via Dipocket acquisition",
-      "link": "https://www.finextra.com/newsarticle/48854/rain-expands-to-europe-via-dipocket-acquisition?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed.",
-      "date": "2026-12-03T18:32:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Google’s MedGemma 2 Adds Tool Use for Clinical Apps",
@@ -380,16 +376,6 @@
       "link": "https://thedefiant.io/frontier/ai/nvidia-s-huang-tells-warren-he-doesn-t-recall-agency-questions",
       "desc": "Testifying under oath, the Nvidia CEO said he did not recall federal officials questioning him about chip smuggling and did not know whether they had questioned anyone else at Nvidia.",
       "date": "2026-12-03T18:22:21.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Visa Africa Fintech Accelerator startups raise over $150m",
-      "link": "https://www.finextra.com/newsarticle/48852/visa-africa-fintech-accelerator-startups-raise-over-150m?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Visa has brought together startups from the sixth cohort of its African fintech accelerator programme, revealing that the 125 firms that have taken part over the last three years have raised more than $150 between them since participating.",
-      "date": "2026-12-03T18:05:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -630,16 +616,6 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Stripe launches managed stablecoin card programme",
-      "link": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Stripe has introduced a managed stablecoin card programme designed to give businesses a faster, simpler way to offer branded virtual cards linked to their customers’ balance.",
-      "date": "2026-12-03T15:25:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
@@ -726,16 +702,6 @@
       "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
       "desc": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
       "date": "2026-12-03T13:52:44.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "OpenTrade names Dan Appleton CFO",
-      "link": "https://www.finextra.com/pressarticle/111854/opentrade-names-dan-appleton-cfo?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "OpenTrade, the stablecoin yield infrastructure platform, has appointed Dan Appleton as Chief Financial Officer effective immediately.",
-      "date": "2026-12-03T13:52:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -1013,37 +979,6 @@
       "desc": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.",
       "date": "2026-12-02T13:30:00.000Z",
       "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bcannounce",
-      "sourceName": "BTC CORE ANN",
-      "title": "Bitcoin Core 30.5 released",
-      "link": "https://bitcoincore.org/en/2026/11/20/release-30.5/",
-      "desc": "Bitcoin Core version 30.5 is now available for download. See the release notes for more information about the bug fixes in this release. If you have any questions, please stop by the #bitcoin IRC chatroom (IRC, web) and we’ll do our best to help you.",
-      "date": "2026-11-20T05:00:00.000Z",
-      "alsoAt": [
-        {
-          "source": "BITCOIN CORE",
-          "sourceId": "bitcoincore",
-          "url": "https://bitcoincore.org/en/2026/11/20/release-30.5/"
-        },
-        {
-          "source": "BTC CORE ANN",
-          "sourceId": "bcannounce",
-          "url": "https://bitcoincore.org/en/2026/11/20/release-31.3/"
-        },
-        {
-          "source": "COINDESK",
-          "sourceId": "coindesk",
-          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
-        },
-        {
-          "source": "BITCOIN CORE",
-          "sourceId": "bitcoincore",
-          "url": "https://bitcoincore.org/en/2026/11/20/release-31.3/"
-        }
-      ],
       "termBoost": 0
     },
     {
