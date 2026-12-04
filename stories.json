@@ -1,11 +1,22 @@
 {
-  "generatedAt": "2026-12-04T10:11:47.352Z",
+  "generatedAt": "2026-12-04T12:16:38.692Z",
   "sourceCount": 18,
   "successCount": 18,
   "filteredOut": 240,
   "errors": [],
-  "dupsMerged": 14,
+  "dupsMerged": 15,
   "items": [
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
+      "desc": "Ark added Coinbase and Circle shares while trimming Cloudflare after post-quantum warnings rattled crypto and tech markets.",
+      "date": "2026-12-04T10:52:21.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "coindesk",
       "sourceName": "COINDESK",
@@ -100,6 +111,11 @@
           "source": "COINDESK",
           "sourceId": "coindesk",
           "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
+        },
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         },
         {
           "source": "BITCOIN CORE",
@@ -249,17 +265,6 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
-      "desc": "Elon Musk says Bitcoin remains safe \"for now\" after U.S. officials and tech giants urge faster post-quantum upgrades.",
-      "date": "2026-12-03T10:45:13.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
@@ -277,17 +282,6 @@
       "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
       "desc": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.",
       "date": "2026-12-03T10:12:22.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
-      "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-      "desc": "Four Satoshi-era wallets moved 200 BTC into modern SegWit addresses on Thursday, shifting the coins out of early formats vulnerable to quantum computing right after an NSA warning on quantum-resistant tech.",
-      "date": "2026-12-03T08:56:27.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -313,6 +307,42 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+      "desc": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
+      "date": "2026-12-04T11:31:59.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/markets/us-bitcoin-etfs-shed-715-6-million-most-since-may"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+      "link": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+      "desc": "Bitcoin fell to $51,000 on Thursday, its lowest level in over two years, taking shares of publicly traded crypto companies with it.",
+      "date": "2026-12-04T11:01:10.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+      "link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+      "desc": "His exit follows a $103 million SKY sale that repaid two loans owed by his company, including one to the foundation itself.",
+      "date": "2026-12-04T10:45:01.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "wsj",
@@ -403,27 +433,11 @@
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
-      "title": "US Bitcoin ETFs Shed $715.6 Million, Most Since May",
-      "link": "https://thedefiant.io/news/markets/us-bitcoin-etfs-shed-715-6-million-most-since-may",
-      "desc": "BlackRock and Fidelity led the withdrawals a day after the funds broke a 10-session outflow streak.",
-      "date": "2026-12-04T06:44:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
       "title": "3,700 Bitcoin From Early Mining Rewards Move to SegWit",
       "link": "https://thedefiant.io/news/blockchains/3-700-bitcoin-from-early-mining-rewards-move-to-segwit",
       "desc": "The roughly $195 million transfer went to an address Arkham did not label as an exchange. The coins had moved before, unlike a separate batch of 1,350 BTC spent this week.",
       "date": "2026-12-04T06:41:44.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/blockchains/about-1-300-early-bitcoin-move-after-nearly-17-years"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -654,6 +668,22 @@
       "desc": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities.",
       "date": "2026-12-03T17:50:49.000Z",
       "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "About 1,300 Early Bitcoin Move After Nearly 17 Years",
+      "link": "https://thedefiant.io/news/blockchains/about-1-300-early-bitcoin-move-after-nearly-17-years",
+      "desc": "Kairos Research traced the old mining rewards to fresh addresses and saw no transfers to exchanges in its initial review, even as bitcoin fell about 10%.",
+      "date": "2026-12-03T17:43:10.000Z",
+      "alsoAt": [
+        {
+          "source": "COINDESK",
+          "sourceId": "coindesk",
+          "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -907,16 +937,6 @@
       "termBoost": 0
     },
     {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "A Budget Crisis Looms. Babies to the Rescue?",
-      "link": "https://www.wsj.com/finance/investing/a-budget-crisis-looms-babies-to-the-rescue-dd99c4ef?mod=rss_markets_main",
-      "desc": "Plus, the bitcoin blues are back",
-      "date": "2026-12-03T11:38:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "South Korea delays crypto income tax for fourth time",
@@ -957,16 +977,6 @@
       "termBoost": 0
     },
     {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
-      "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
-      "desc": "Tim Teter's closed-door testimony clashed with the CEO's on Megaspeed and a woman accused of being a Chinese intelligence asset, lawmakers said.",
-      "date": "2026-12-03T04:32:15.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
@@ -983,13 +993,7 @@
       "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main",
       "desc": "Find insight on Bitcoin, Chainlink, Bank of Montreal and more in the latest Market Talks covering financial services.",
       "date": "2026-12-02T21:57:00.000Z",
-      "alsoAt": [
-        {
-          "source": "WALL STREET JOURNAL",
-          "sourceId": "wsj",
-          "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-1a98249c?mod=rss_markets_main"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -1029,16 +1033,6 @@
       "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
       "date": "2026-12-02T19:54:42.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "South Korean parliament passes bill delaying crypto tax until 2029",
-      "link": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The legislation marks the fourth postponement of South Korea’s planned 22% crypto tax and introduces a three-year loss carryforward provision for investors.",
-      "date": "2026-12-02T19:13:27.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
