@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T18:14:02.919Z",
+  "generatedAt": "2026-12-04T20:11:51.798Z",
   "sourceCount": 18,
   "successCount": 18,
-  "filteredOut": 233,
+  "filteredOut": 235,
   "errors": [],
   "dupsMerged": 15,
   "items": [
@@ -13,6 +13,28 @@
       "link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
       "desc": "This week’s newsletter relays a joint statement from nine developers prioritizing post-quantum signatures for Bitcoin, describes a STARK proof of the UTXO set, summarizes a census of outputs whose keys or scripts are already onchain, and examines an attack that links addresses to nodes through wallet rebroadcast. Also included are our regular sections summarizing proposals and discussion about changing Bitcoin’s consensus rules, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software.",
       "date": "2026-12-04T00:00:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+      "desc": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
+      "date": "2026-12-04T19:15:59.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan",
+      "link": "https://bitcoinmagazine.com/videos/cryptographer-adam-back-speaks-on-bitcoins-post-quantum-plan",
+      "desc": "▶Bitcoin Magazine Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan Bitcoin isn't behind on quantum, says Adam Back: \"So it means that Bitcoin is actually kind of at the forefront. This post Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-04T18:22:08.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -140,17 +162,6 @@
       "link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
       "desc": "Your day-ahead look for Dec. 4, 2026",
       "date": "2026-12-04T12:17:26.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
-      "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-      "desc": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September.",
-      "date": "2026-12-04T11:00:12.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -294,17 +305,6 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-      "desc": "Starknet would continue to run its apps, with STRK serving as the only token across both layers.",
-      "date": "2026-12-03T16:30:00.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Crypto teams set timelines for quantum defenses after NSA warning",
@@ -349,12 +349,22 @@
       "termBoost": 3
     },
     {
-      "source": "ft",
-      "sourceName": "FINANCIAL TIMES",
-      "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
-      "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-      "desc": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
-      "date": "2026-12-04T18:11:59.000Z",
+      "source": "wsj",
+      "sourceName": "WALL STREET JOURNAL",
+      "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+      "desc": "The flagship cryptocurrency fell to its lowest level since January 2024, amid growing concerns over the security of the cryptography underpinning digital assets.",
+      "date": "2026-12-04T18:52:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+      "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+      "desc": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
+      "date": "2026-12-04T18:44:59.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -421,16 +431,6 @@
       "link": "https://thedefiant.io/news/blockchains/starkware-targets-mid-january-for-starknet-layer-1-testnet",
       "desc": "The proposed base chain would hold assets and settle transactions from Starknet’s Layer 2. StarkWare is targeting the first quarter of 2027 for mainnet, with governance votes still ahead.",
       "date": "2026-12-04T17:04:52.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "Bitcoin Continues Slide on Mounting Encryption-Security Concerns",
-      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
-      "desc": "Bitcoin touched a 28-month low on growing concerns over the security of the cryptography underpinning digital assets.",
-      "date": "2026-12-04T17:03:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -635,16 +635,6 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal",
-      "link": "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin",
-      "desc": "Bitcoin Magazine Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal Metaplanet revised its capital policy to allow staged sales of about 15% of its bitcoin and withdrew its target of holding 100,000 BTC by the end of 2026. This post Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-04T13:02:01.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
@@ -714,10 +704,30 @@
     {
       "source": "coindesk",
       "sourceName": "COINDESK",
+      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+      "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+      "desc": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September.",
+      "date": "2026-12-04T11:00:12.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
       "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
       "link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
       "desc": "His exit follows a $103 million SKY sale that repaid two loans owed by his company, including one to the foundation itself.",
       "date": "2026-12-04T10:45:01.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "wsj",
+      "sourceName": "WALL STREET JOURNAL",
+      "title": "Stock Market Today: Nvidia Shares Lead Renewed Slide in Tech Shares",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
+      "desc": "Bitcoin slips below $50,000; Bonds rally after weak jobs report",
+      "date": "2026-12-04T10:21:45.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -748,16 +758,6 @@
       "link": "https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses",
       "desc": "Coins acquired in the past two years accounted for almost all of Thursday’s losses, the analytics provider said.",
       "date": "2026-12-04T08:31:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
-      "link": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
-      "desc": "Bitcoin Magazine Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin Three Netherlands Bitcoin friendly spots I sought out in Amsterdam, from a cookie bar to a back clinic. This post Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond.",
-      "date": "2026-12-04T08:20:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -973,16 +973,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor",
-      "link": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
-      "desc": "Sky co-founder Rune Christensen resigned from the Sky Frontier Foundation board but will remain an advisor.",
-      "date": "2026-12-03T16:14:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
@@ -1079,16 +1069,6 @@
       "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
       "desc": "Prosecutors say the men pistol-whipped and tased a cash-for-crypto dealer, then raided his home. One is a fugitive believed to be in the UK.",
       "date": "2026-12-03T09:20:35.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-      "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are “less likely than not” but not zero.",
-      "date": "2026-12-03T05:46:06.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
