@@ -1,13 +1,39 @@
 {
-  "generatedAt": "2026-12-04T04:11:45.240Z",
+  "generatedAt": "2026-12-04T06:19:43.679Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 219,
-  "errors": [
-    "FINEXTRA: FINEXTRA: HTTP 403"
-  ],
-  "dupsMerged": 13,
+  "successCount": 18,
+  "filteredOut": 243,
+  "errors": [],
+  "dupsMerged": 14,
   "items": [
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+      "desc": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
+      "date": "2026-12-04T06:00:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+      "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+      "desc": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
+      "date": "2026-12-04T04:53:55.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/blockchains/ripple-makes-quantum-safety-for-xrp-a-2027-priority"
+        }
+      ],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
@@ -42,17 +68,6 @@
           "url": "https://bitcoincore.org/en/2026/11/20/release-31.3/"
         }
       ],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ripple Makes Quantum Safety for XRP a 2027 Priority",
-      "link": "https://thedefiant.io/news/blockchains/ripple-makes-quantum-safety-for-xrp-a-2027-priority",
-      "desc": "Ripple’s April roadmap targeted a full switch to post-quantum signatures by 2028. The CEO gave no new mainnet date or instructions for holders to change keys.",
-      "date": "2026-12-04T00:31:24.000Z",
-      "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -250,12 +265,23 @@
       "termBoost": 3
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
-      "link": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
-      "desc": "Bitcoin Magazine Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash Elon Musk told Tesla shareholders on Thursday that bitcoin's long-term future is good, calling it \"extremely good engineered scarcity\" on a day the price fell about 15%. This post Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-03T23:10:11.000Z",
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Scotland launches project to accelerate quantum innovation in financial services",
+      "link": "https://www.finextra.com/newsarticle/48848/scotland-launches-project-to-accelerate-quantum-innovation-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "FinTech Scotland is backing a new project to accelerate readiness for, and innovation in, quantum technologies in the financial services sector.",
+      "date": "2026-12-03T00:01:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Could someone steal your bitcoin without your keys? The math behind the NSA warning",
+      "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+      "desc": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or accessing a wallet.",
+      "date": "2026-12-04T06:05:43.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -265,7 +291,47 @@
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-03T22:21:25.000Z",
+      "date": "2026-12-04T06:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "ft",
+      "sourceName": "FINANCIAL TIMES",
+      "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+      "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "desc": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+      "date": "2026-12-04T05:00:23.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+      "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
+      "date": "2026-12-04T04:52:59.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+      "desc": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
+      "date": "2026-12-04T04:16:22.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
+      "link": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
+      "desc": "Bitcoin Magazine Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash Elon Musk told Tesla shareholders on Thursday that bitcoin's long-term future is good, calling it \"extremely good engineered scarcity\" on a day the price fell about 15%. This post Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-03T23:10:11.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -350,6 +416,16 @@
       "termBoost": 0
     },
     {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Rain expands to Europe via Dipocket acquisition",
+      "link": "https://www.finextra.com/newsarticle/48854/rain-expands-to-europe-via-dipocket-acquisition?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed.",
+      "date": "2026-12-03T18:32:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Google’s MedGemma 2 Adds Tool Use for Clinical Apps",
@@ -376,6 +452,16 @@
       "link": "https://thedefiant.io/frontier/ai/nvidia-s-huang-tells-warren-he-doesn-t-recall-agency-questions",
       "desc": "Testifying under oath, the Nvidia CEO said he did not recall federal officials questioning him about chip smuggling and did not know whether they had questioned anyone else at Nvidia.",
       "date": "2026-12-03T18:22:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Visa Africa Fintech Accelerator startups raise over $150m",
+      "link": "https://www.finextra.com/newsarticle/48852/visa-africa-fintech-accelerator-startups-raise-over-150m?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Visa has brought together startups from the sixth cohort of its African fintech accelerator programme, revealing that the 125 firms that have taken part over the last three years have raised more than $150 between them since participating.",
+      "date": "2026-12-03T18:05:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -606,12 +692,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Superstate Launches APRIME Credit Fund on Solana",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/superstate-launches-aprime-credit-fund-on-solana",
-      "desc": "The private fund holds mostly investment-grade notes from Apollo’s AMAPS program and sets a $100,000 minimum for qualified purchasers.",
-      "date": "2026-12-03T15:25:09.000Z",
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Stripe launches managed stablecoin card programme",
+      "link": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Stripe has introduced a managed stablecoin card programme designed to give businesses a faster, simpler way to offer branded virtual cards linked to their customers’ balance.",
+      "date": "2026-12-03T15:25:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -706,6 +792,16 @@
       "termBoost": 0
     },
     {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "OpenTrade names Dan Appleton CFO",
+      "link": "https://www.finextra.com/pressarticle/111854/opentrade-names-dan-appleton-cfo?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "OpenTrade, the stablecoin yield infrastructure platform, has appointed Dan Appleton as Chief Financial Officer effective immediately.",
+      "date": "2026-12-03T13:52:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
@@ -782,16 +878,6 @@
       "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are “less likely than not” but not zero.",
       "date": "2026-12-03T05:46:06.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
-      "desc": "In today's newsletter, CryptoQuant warns of $50,000 bitcoin; OCC plans to examine World Liberty's USD1; and more.",
-      "date": "2026-12-03T05:40:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -902,16 +988,6 @@
       "termBoost": 0
     },
     {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
-      "link": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
-      "desc": "The crypto trading firm secured New York approval seven months after receiving a MiCA license from Luxembourg to operate across the European Union.",
-      "date": "2026-12-02T18:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Frozen USD1 from Binance hack returned to exchange",
@@ -942,16 +1018,6 @@
       "termBoost": 0
     },
     {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-      "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-      "desc": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
-      "date": "2026-12-02T16:54:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
@@ -968,16 +1034,6 @@
       "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford.",
       "date": "2026-12-02T15:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
-      "link": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.",
-      "date": "2026-12-02T13:30:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
