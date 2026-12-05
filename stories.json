@@ -1,11 +1,22 @@
 {
-  "generatedAt": "2026-12-05T18:11:58.416Z",
+  "generatedAt": "2026-12-05T20:09:57.439Z",
   "sourceCount": 18,
   "successCount": 18,
-  "filteredOut": 244,
+  "filteredOut": 247,
   "errors": [],
-  "dupsMerged": 19,
+  "dupsMerged": 17,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Cloudflare Moves Its Post-Quantum Target Up to 2027",
+      "link": "https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027",
+      "desc": "CEO Matthew Prince expects Cloudflare’s post-quantum certificate authority to go live in March 2027. The new certificates are meant to help browsers verify a website’s identity.",
+      "date": "2026-12-05T20:01:26.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "decrypt",
       "sourceName": "DECRYPT",
@@ -68,17 +79,6 @@
       "link": "https://thedefiant.io/news/security/binance-plans-cold-wallet-move-to-cut-quantum-risk",
       "desc": "The exchange says customers don’t need to move funds. It also pledged at least $10 million for research, tools and trials to help blockchains upgrade.",
       "date": "2026-12-05T08:38:18.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "OKX Offers $10 Million or More for Proposed Quantum Fund",
-      "link": "https://thedefiant.io/news/security/okx-offers-10-million-or-more-for-proposed-quantum-fund",
-      "desc": "Founder and CEO Star Xu asked Coinbase, Kraken and Binance to help create a fund for Bitcoin, Ethereum and other developers to build quantum-resistant upgrades.",
-      "date": "2026-12-05T03:12:07.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -277,6 +277,26 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin’s Realized Losses Hit Record $5B, Glassnode Says",
+      "link": "https://thedefiant.io/news/markets/bitcoin-s-realized-losses-hit-record-5b-glassnode-says",
+      "desc": "The blockchain analytics firm again put Thursday’s losses at about $4 billion, bringing its two-day tally to roughly $9 billion.",
+      "date": "2026-12-05T19:54:52.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+      "desc": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
+      "date": "2026-12-05T19:26:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
@@ -383,13 +403,7 @@
       "link": "https://thedefiant.io/news/defi/llamarisk-seeks-to-halt-new-weth-loans-on-aave-v3-s-ethereum-core",
       "desc": "Aave V3’s Ethereum Core market showed just $18.6 million in WETH available for withdrawals. The proposed cap would block new loans without forcing existing borrowers to repay.",
       "date": "2026-12-05T15:31:27.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/defi/liquidators-receive-about-40-287-weth-from-two-aave-loans"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -592,16 +606,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Tether’s USDT Retakes No. 2 From Ether in Crypto Selloff",
-      "link": "https://thedefiant.io/news/markets/tether-s-usdt-retakes-no-2-from-ether-in-crypto-selloff",
-      "desc": "The two assets traded places repeatedly on Friday as ether’s price fell nearly 15% in about a day and USDT’s estimated supply edged lower.",
-      "date": "2026-12-05T01:53:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
@@ -628,16 +632,6 @@
       "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
       "desc": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
       "date": "2026-12-04T23:08:22.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
-      "date": "2026-12-04T22:46:06.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -864,6 +858,22 @@
       "termBoost": 0
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+      "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+      "desc": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows.",
+      "date": "2026-12-04T12:27:35.000Z",
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
@@ -920,18 +930,7 @@
       "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
       "date": "2026-12-04T07:52:32.000Z",
-      "alsoAt": [
-        {
-          "source": "DECRYPT",
-          "sourceId": "decrypt",
-          "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target"
-        },
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -961,26 +960,6 @@
       "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Jensen Huang defended Nvidia’s export compliance and acknowledged chip smuggling as a senator sought subpoenas for its board members.",
       "date": "2026-12-03T20:19:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-      "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
-      "desc": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.",
-      "date": "2026-12-03T19:38:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Rain expands to Europe via Dipocket acquisition",
-      "link": "https://www.finextra.com/newsarticle/48854/rain-expands-to-europe-via-dipocket-acquisition?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed.",
-      "date": "2026-12-03T18:32:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
