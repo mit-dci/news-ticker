@@ -1,11 +1,33 @@
 {
-  "generatedAt": "2026-12-05T14:10:22.571Z",
+  "generatedAt": "2026-12-05T16:11:17.474Z",
   "sourceCount": 18,
   "successCount": 18,
-  "filteredOut": 240,
+  "filteredOut": 241,
   "errors": [],
-  "dupsMerged": 17,
+  "dupsMerged": 19,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "NEAR Users Can Switch to Post-Quantum Keys in Place",
+      "link": "https://thedefiant.io/news/blockchains/near-users-can-switch-to-post-quantum-keys-in-place",
+      "desc": "Support went live on mainnet in July. Users can keep their address and assets, but adding a new key does not disable the old one.",
+      "date": "2026-12-05T16:06:22.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
+      "date": "2026-12-05T14:23:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "decrypt",
       "sourceName": "DECRYPT",
@@ -68,17 +90,6 @@
       "link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
       "desc": "This week’s newsletter relays a joint statement from nine developers prioritizing post-quantum signatures for Bitcoin, describes a STARK proof of the UTXO set, summarizes a census of outputs whose keys or scripts are already onchain, and examines an attack that links addresses to nodes through wallet rebroadcast. Also included are our regular sections summarizing proposals and discussion about changing Bitcoin’s consensus rules, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software.",
       "date": "2026-12-04T00:00:00.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Quantinuum Files for Resale of Up to 127 Million Shares",
-      "link": "https://thedefiant.io/frontier/technology/quantinuum-files-for-resale-of-up-to-127-million-shares",
-      "desc": "Honeywell and the US Commerce Department could sell shares over time under the filing. The quantum computing company would receive none of the proceeds.",
-      "date": "2026-12-04T22:56:18.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -216,6 +227,23 @@
       "termBoost": 3
     },
     {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
+      "date": "2026-12-04T10:54:21.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176"
+        }
+      ],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
@@ -295,6 +323,63 @@
     {
       "source": "coindesk",
       "sourceName": "COINDESK",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "desc": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
+      "date": "2026-12-05T16:10:48.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin Falls Below $41,000 on Coinbase and Bitstamp",
+      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-and-bitstamp",
+      "desc": "Coinbase and Bitstamp both registered fresh lows at 8:09 a.m. ET Saturday. At its trough, bitcoin was 49% below its Nov. 4 close on Coinbase.",
+      "date": "2026-12-05T15:42:38.000Z",
+      "alsoAt": [
+        {
+          "source": "COINDESK",
+          "sourceId": "coindesk",
+          "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff"
+        },
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-42-000-before-rebounding-to-45-000"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "LlamaRisk Seeks to Halt New WETH Loans on Aave V3’s Ethereum Core",
+      "link": "https://thedefiant.io/news/defi/llamarisk-seeks-to-halt-new-weth-loans-on-aave-v3-s-ethereum-core",
+      "desc": "Aave V3’s Ethereum Core market showed just $18.6 million in WETH available for withdrawals. The proposed cap would block new loans without forcing existing borrowers to repay.",
+      "date": "2026-12-05T15:31:27.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/defi/liquidators-receive-about-40-287-weth-from-two-aave-loans"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-05T14:31:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
       "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
       "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
       "desc": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
@@ -362,28 +447,6 @@
         }
       ],
       "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-      "desc": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
-      "date": "2026-12-03T21:42:27.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176"
-        }
-      ],
-      "priorityTerm": true,
-      "termBoost": 3
     },
     {
       "source": "defiant",
@@ -526,16 +589,6 @@
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
-      "title": "Liquidators Receive About 40,287 WETH From Two Aave Loans",
-      "link": "https://thedefiant.io/news/defi/liquidators-receive-about-40-287-weth-from-two-aave-loans",
-      "desc": "The two wallets still had about 140,088 wrapped ether pledged on Aave and owed a combined 158.2 million USDT after the latest wave.",
-      "date": "2026-12-05T01:30:21.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
       "title": "House Releases Nvidia Chip Testimony as Filing Slips",
       "link": "https://thedefiant.io/frontier/ai/house-releases-nvidia-chip-testimony-as-filing-slips",
       "desc": "Nvidia cited weaknesses in its financial reporting controls and said it aims to file its quarterly report within a five-day extension.",
@@ -575,6 +628,11 @@
           "source": "COINTELEGRAPH",
           "sourceId": "cointelegraph",
           "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "COINDESK",
+          "sourceId": "coindesk",
+          "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
         }
       ],
       "termBoost": 0
@@ -586,26 +644,6 @@
       "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
       "desc": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
       "date": "2026-12-04T23:08:22.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Kraken Parent Gets Conditional US Trust Charter Nod",
-      "link": "https://thedefiant.io/converge/cefi/kraken-parent-gets-conditional-us-trust-charter-nod",
-      "desc": "Kraken Prime plans to offer federally supervised crypto custody alongside its Wyoming option once the proposed trust bank clears the OCC’s remaining requirements.",
-      "date": "2026-12-04T22:52:44.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "California to Tax Some Software Subscriptions Starting Jan. 1",
-      "link": "https://thedefiant.io/frontier/regulation/california-to-tax-some-software-subscriptions-starting-jan-1",
-      "desc": "The tax covers paid access to standard cloud software, including chatbot plans that fit that definition. The rate varies by location.",
-      "date": "2026-12-04T22:50:19.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -626,16 +664,6 @@
       "link": "https://www.wsj.com/opinion/bitcoin-crypto-stockpile-donald-trump-nsa-4ae93b20?mod=rss_markets_main",
       "desc": "The risk to encryption shows the folly of a Bitcoin stockpile.",
       "date": "2026-12-04T22:38:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-04T22:28:34.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -868,22 +896,6 @@
     {
       "source": "coindesk",
       "sourceName": "COINDESK",
-      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-      "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-      "desc": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September.",
-      "date": "2026-12-04T11:00:12.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-42-000-before-rebounding-to-45-000"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
       "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
       "link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
       "desc": "His exit follows a $103 million SKY sale that repaid two loans owed by his company, including one to the foundation itself.",
@@ -929,16 +941,6 @@
       "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
       "date": "2026-12-04T04:52:59.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-      "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-      "desc": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
-      "date": "2026-12-04T04:16:22.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -993,16 +995,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Who gets paid when stablecoins reach Jamaica?",
-      "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to the exchange rate and the fee to cash out.",
-      "date": "2026-12-03T17:21:49.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "ft",
       "sourceName": "FINANCIAL TIMES",
       "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
@@ -1019,16 +1011,6 @@
       "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
       "desc": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
       "date": "2026-12-03T16:31:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Stripe launches managed stablecoin card programme",
-      "link": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Stripe has introduced a managed stablecoin card programme designed to give businesses a faster, simpler way to offer branded virtual cards linked to their customers’ balance.",
-      "date": "2026-12-03T15:25:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
