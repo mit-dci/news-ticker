@@ -1,11 +1,22 @@
 {
-  "generatedAt": "2026-12-05T12:14:41.675Z",
+  "generatedAt": "2026-12-05T14:10:22.571Z",
   "sourceCount": 18,
   "successCount": 18,
-  "filteredOut": 241,
+  "filteredOut": 240,
   "errors": [],
-  "dupsMerged": 15,
+  "dupsMerged": 17,
   "items": [
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+      "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+      "desc": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
+      "date": "2026-12-05T14:01:04.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -68,17 +79,6 @@
       "link": "https://thedefiant.io/frontier/technology/quantinuum-files-for-resale-of-up-to-127-million-shares",
       "desc": "Honeywell and the US Commerce Department could sell shares over time under the filing. The quantum computing company would receive none of the proceeds.",
       "date": "2026-12-04T22:56:18.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Stellar Moves Up Its Post-Quantum Signature Roadmap",
-      "link": "https://thedefiant.io/news/security/stellar-moves-up-its-post-quantum-signature-roadmap",
-      "desc": "November’s Bell upgrade brought new signature checks to smart contracts. Under the next phase, standard Stellar accounts could add new signing keys without moving funds.",
-      "date": "2026-12-04T22:31:24.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -293,6 +293,26 @@
       "termBoost": 3
     },
     {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+      "desc": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
+      "date": "2026-12-05T13:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Aave V3 and V4 Saw Under $1 in New Bad Debt: Report",
+      "link": "https://thedefiant.io/news/defi/aave-v3-and-v4-saw-under-1-in-new-bad-debt-report",
+      "desc": "Aave’s risk adviser found that one market maker bought the collateral from the biggest liquidations on Ethereum, and that the trades moved at the pace of its stablecoin refills.",
+      "date": "2026-12-05T12:53:51.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Arkham Doubts Satoshi Moved 50 BTC Mined in 2009",
@@ -329,7 +349,18 @@
       "link": "https://thedefiant.io/news/markets/ether-hits-lowest-since-january-2023-on-coinbase",
       "desc": "Ether fell to $1,313.14, about $164 below Thursday’s low. In one liquidation on Aave, a borrower lost about 35,000 wrapped ether.",
       "date": "2026-12-05T10:02:28.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-hits-lowest-since-january-2024"
+        },
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/markets/ether-hits-lowest-coinbase-price-since-january-2023"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -952,16 +983,6 @@
       "termBoost": 0
     },
     {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-      "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-      "desc": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
-      "date": "2026-12-03T18:27:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "finextra",
       "sourceName": "FINEXTRA",
       "title": "Visa Africa Fintech Accelerator startups raise over $150m",
@@ -1008,26 +1029,6 @@
       "link": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme?utm_medium=rssfinextra&utm_source=finextrafeed",
       "desc": "Stripe has introduced a managed stablecoin card programme designed to give businesses a faster, simpler way to offer branded virtual cards linked to their customers’ balance.",
       "date": "2026-12-03T15:25:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-      "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-      "desc": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network.",
-      "date": "2026-12-03T14:01:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-      "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
-      "desc": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
-      "date": "2026-12-03T13:52:44.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
