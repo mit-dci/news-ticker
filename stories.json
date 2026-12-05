@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-04T22:09:34.773Z",
+  "generatedAt": "2026-12-05T00:28:16.461Z",
   "sourceCount": 18,
-  "successCount": 18,
-  "filteredOut": 236,
-  "errors": [],
+  "successCount": 17,
+  "filteredOut": 216,
+  "errors": [
+    "FINEXTRA: FINEXTRA: HTTP 403"
+  ],
   "dupsMerged": 15,
   "items": [
     {
@@ -13,6 +15,39 @@
       "link": "https://bitcoinops.org/en/newsletters/2026/12/04/",
       "desc": "This week’s newsletter relays a joint statement from nine developers prioritizing post-quantum signatures for Bitcoin, describes a STARK proof of the UTXO set, summarizes a census of outputs whose keys or scripts are already onchain, and examines an attack that links addresses to nodes through wallet rebroadcast. Also included are our regular sections summarizing proposals and discussion about changing Bitcoin’s consensus rules, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software.",
       "date": "2026-12-04T00:00:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Quantinuum Files for Resale of Up to 127 Million Shares",
+      "link": "https://thedefiant.io/frontier/technology/quantinuum-files-for-resale-of-up-to-127-million-shares",
+      "desc": "Honeywell and the US Commerce Department could sell shares over time under the filing. The quantum computing company would receive none of the proceeds.",
+      "date": "2026-12-04T22:56:18.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Stellar Moves Up Its Post-Quantum Signature Roadmap",
+      "link": "https://thedefiant.io/news/security/stellar-moves-up-its-post-quantum-signature-roadmap",
+      "desc": "November’s Bell upgrade brought new signature checks to smart contracts. Under the next phase, standard Stellar accounts could add new signing keys without moving funds.",
+      "date": "2026-12-04T22:31:24.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
+      "link": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
+      "desc": "▶Bitcoin Magazine UTXO Management Just Locked Bitcoin in a Post-Quantum Vault UTXO Management locked Bitcoin in a post-quantum vault on mainnet and got it back out. This post UTXO Management Just Locked Bitcoin in a Post-Quantum Vault first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-04T22:00:06.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -103,7 +138,7 @@
     {
       "source": "coindesk",
       "sourceName": "COINDESK",
-      "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
       "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
       "desc": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
       "date": "2026-12-04T16:40:07.000Z",
@@ -151,34 +186,12 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "NIST Backs Post-Quantum Standards, Urges Faster Shift",
-      "link": "https://thedefiant.io/frontier/technology/nist-backs-post-quantum-standards-urges-faster-shift",
-      "desc": "After reviewing Anthropic’s research, the standards agency urged organizations to upgrade critical systems first and said it would issue a more aggressive timetable for deprecating quantum-vulnerable cryptography.",
-      "date": "2026-12-04T14:01:17.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
       "desc": "Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems.",
       "date": "2026-12-04T13:59:19.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken",
-      "link": "https://bitcoinmagazine.com/news/td-cowen-quantum-risk-bitcoin-not-broken",
-      "desc": "Bitcoin Magazine TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken TD Cowen analyst Lance Vitanza said there is no public evidence bitcoin's cryptography has been broken, calling quantum risk an urgent migration and governance challenge rather than a binary failure. This post TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-04T13:45:00.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -316,15 +329,120 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Alibaba Releases Its First Open-Weight Qwen4 Model",
+      "link": "https://thedefiant.io/frontier/ai/alibaba-releases-its-first-open-weight-qwen4-model",
+      "desc": "The Apache 2.0 release scored 25 on Artificial Analysis’s Intelligence Index and averaged $0.55 per task in the firm’s benchmark.",
+      "date": "2026-12-04T23:28:54.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Analysts Dismiss Crypto Meltdown Threat to US Treasury Bills",
+      "link": "https://www.pymnts.com/cryptocurrency/2026/analysts-dismiss-crypto-meltdown-threat-to-us-treasury-bills/",
+      "desc": "This week’s sell-off of cryptocurrencies is unlikely to affect the Treasury market, Reuters reported Friday (Dec. 4). There have been concerns that the selloff could slow the growth of stablecoins, which would in turn reduce the demand for the U.S. Treasury bills that stablecoin issuers often use for the reserves backing their tokens, according to […] The post Analysts Dismiss Crypto Meltdown Threat to US Treasury Bills appeared first on PYMNTS.com.",
+      "date": "2026-12-04T23:23:31.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "FinCEN Delays US Transfer Restrictions on MEXC to Jan. 9",
+      "link": "https://thedefiant.io/news/cefi/fincen-delays-us-transfer-restrictions-on-mexc-to-jan-9",
+      "desc": "The order’s terms are unchanged. MEXC says its services are operating normally and it will keep working with the agency with help from US counsel.",
+      "date": "2026-12-04T23:19:27.000Z",
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+      "desc": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
+      "date": "2026-12-04T23:08:22.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Kraken Parent Gets Conditional US Trust Charter Nod",
+      "link": "https://thedefiant.io/converge/cefi/kraken-parent-gets-conditional-us-trust-charter-nod",
+      "desc": "Kraken Prime plans to offer federally supervised crypto custody alongside its Wyoming option once the proposed trust bank clears the OCC’s remaining requirements.",
+      "date": "2026-12-04T22:52:44.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+      "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+      "desc": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
+      "date": "2026-12-04T22:50:41.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "California to Tax Some Software Subscriptions Starting Jan. 1",
+      "link": "https://thedefiant.io/frontier/regulation/california-to-tax-some-software-subscriptions-starting-jan-1",
+      "desc": "The tax covers paid access to standard cloud software, including chatbot plans that fit that definition. The rate varies by location.",
+      "date": "2026-12-04T22:50:19.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
-      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
-      "link": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.",
-      "date": "2026-12-03T13:46:01.000Z",
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
+      "date": "2026-12-04T22:46:06.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
+      "termBoost": 0
+    },
+    {
+      "source": "wsj",
+      "sourceName": "WALL STREET JOURNAL",
+      "title": "Opinion | A Lesson in Digital Fool’s Gold",
+      "link": "https://www.wsj.com/opinion/bitcoin-crypto-stockpile-donald-trump-nsa-4ae93b20?mod=rss_markets_main",
+      "desc": "The risk to encryption shows the folly of a Bitcoin stockpile.",
+      "date": "2026-12-04T22:38:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-04T22:28:34.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Nvidia Delays 10-Q, Discloses Material Control Weaknesses",
+      "link": "https://thedefiant.io/frontier/technology/nvidia-delays-10-q-discloses-material-control-weaknesses",
+      "desc": "The chipmaker expects to file by Dec. 9 and says it is reviewing whether certain shipments in Taiwan complied with US export rules.",
+      "date": "2026-12-04T22:14:54.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "decrypt",
@@ -344,16 +462,6 @@
       "link": "https://thedefiant.io/converge/tradfi-and-fintech/okx-seeks-us-national-trust-bank-charter-for-crypto-custody",
       "desc": "The proposed New York bank would offer institutions staking and off-exchange settlement alongside custody. The application is pending.",
       "date": "2026-12-04T22:07:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
-      "date": "2026-12-04T21:48:33.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -388,22 +496,22 @@
       "termBoost": 0
     },
     {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
+      "link": "https://bitcoinmagazine.com/videos/analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to-20k",
+      "desc": "▶Bitcoin Magazine Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K Bitcoin just hit its lowest level since August 2024. This post Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-04T20:50:33.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
       "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
       "date": "2026-12-04T20:39:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
-      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
-      "desc": "The flagship cryptocurrency fell to its lowest level since January 2024, amid growing concerns over the security of the cryptography underpinning digital assets.",
-      "date": "2026-12-04T18:52:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -564,16 +672,6 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "TransferGo joins call for Europe to commit long-term support to Ukraine",
-      "link": "https://www.finextra.com/pressarticle/111869/transfergo-joins-call-for-europe-to-commit-long-term-support-to-ukraine?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "TransferGo, the international fintech company founded in Lithuania, has joined former Lithuanian and Estonian presidents Dalia Grybauskaitė and Toomas Hendrik Ilves, as well as more than 100 prominent European leaders from business, academia, media and public life, in urging the bloc to make long-term financial and political commitments to support Ukraine.",
-      "date": "2026-12-04T15:39:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance",
@@ -594,92 +692,12 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Thunes to buy Januar for cross-border stablecoin and fiat interoperability",
-      "link": "https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Cross-border money movement company Thunes has agreed to buy European digital asset and payment infrastructure provider Januar. Financial terms were not disclosed.",
-      "date": "2026-12-04T14:45:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aave’s Savings App Is Open on iOS and Android",
-      "link": "https://thedefiant.io/news/defi/aave-s-savings-app-is-open-on-ios-and-android",
-      "desc": "Aave ended its mobile waitlist on Nov. 25, giving eligible users a way to earn from its lending markets without setting up a separate crypto wallet.",
-      "date": "2026-12-04T14:43:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "ECB to reuse European Payments Council standards for digital euro",
-      "link": "https://www.finextra.com/newsarticle/48856/ecb-to-reuse-european-payments-council-standards-for-digital-euro?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "The European Central Bank and the European Payments Council have signed a Memorandum of Understanding to support the development of the digital euro by reusing existing QR-code and verification of payee (VoP) standards.",
-      "date": "2026-12-04T14:31:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "OCC clears banks to invest in fintech-focused VCs",
-      "link": "https://www.finextra.com/newsarticle/48855/occ-clears-banks-to-invest-in-fintech-focused-vcs?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "The Office of the Comptroller of the Currency has given banks the authority to invest in fintech-focused venture capital funds.",
-      "date": "2026-12-04T14:17:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Token Terminal to Buy Artemis’s Crypto Data Business",
-      "link": "https://thedefiant.io/news/infrastructure/token-terminal-to-buy-artemis-s-crypto-data-business",
-      "desc": "Artemis’s crypto data customers will move to Token Terminal, while Artemis stays independent and focuses on investing tools.",
-      "date": "2026-12-04T13:39:54.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
       "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
       "desc": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.",
       "date": "2026-12-04T13:32:32.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Bitcoin Security Consortium Says No Public Attack Threatens Bitcoin’s Curve",
-      "link": "https://bitcoinmagazine.com/news/bitcoin-security-consortium-valsorda",
-      "desc": "Bitcoin Magazine Bitcoin Security Consortium Says No Public Attack Threatens Bitcoin’s Curve The Bitcoin Security Consortium said no public result shows a practical attack on secp256k1, even as cryptographer Filippo Valsorda read the NSA's advisory as a warning that 256-bit curves may be broken. This post Bitcoin Security Consortium Says No Public Attack Threatens Bitcoin’s Curve first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-04T13:30:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-04T13:27:41.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Onyze and CSC Group team on digital assets in Luxembourg",
-      "link": "https://www.finextra.com/pressarticle/111867/onyze-and-csc-group-team-on-digital-assets-in-luxembourg?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Onyze and Luxembourg-based CSC Group have agreed to work together to support private banks and fund managers in creating and distributing digital asset products and services in Luxembourg.",
-      "date": "2026-12-04T13:22:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -704,30 +722,13 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Scotland launches project to accelerate quantum innovation in financial services",
-      "link": "https://www.finextra.com/newsarticle/48848/scotland-launches-project-to-accelerate-quantum-innovation-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "FinTech Scotland is backing a new project to accelerate readiness for, and innovation in, quantum technologies in the financial services sector.",
-      "date": "2026-12-03T00:01:00.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
       "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
       "desc": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
       "date": "2026-12-04T11:31:59.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/markets/us-bitcoin-etfs-shed-715-6-million-most-since-may"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -771,32 +772,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Kioxia Submits Confidential Draft for US Stock Listing",
-      "link": "https://thedefiant.io/frontier/technology/kioxia-submits-confidential-draft-for-us-stock-listing",
-      "desc": "The Japanese chipmaker plans to offer depositary shares backed by its Tokyo-listed stock and use some or all of the proceeds for buybacks.",
-      "date": "2026-12-04T10:01:54.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Hardware wallet implants may share a source, Mark Karpelès says",
       "link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said.",
       "date": "2026-12-04T09:40:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Glassnode Reports Record $4B in Bitcoin Realized Losses",
-      "link": "https://thedefiant.io/news/markets/glassnode-reports-record-4b-in-bitcoin-realized-losses",
-      "desc": "Coins acquired in the past two years accounted for almost all of Thursday’s losses, the analytics provider said.",
-      "date": "2026-12-04T08:31:37.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -819,16 +800,6 @@
           "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
         }
       ],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "3,700 Bitcoin From Early Mining Rewards Move to SegWit",
-      "link": "https://thedefiant.io/news/blockchains/3-700-bitcoin-from-early-mining-rewards-move-to-segwit",
-      "desc": "The roughly $195 million transfer went to an address Arkham did not label as an exchange. The coins had moved before, unlike a separate batch of 1,350 BTC spent this week.",
-      "date": "2026-12-04T06:41:44.000Z",
-      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -892,16 +863,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
-      "link": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
-      "desc": "The CFTC is stepping in to regulate prediction markets, once again, to protect bettors from dishonest marketing.",
-      "date": "2026-12-03T20:12:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
@@ -912,32 +873,12 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Rain expands to Europe via Dipocket acquisition",
-      "link": "https://www.finextra.com/newsarticle/48854/rain-expands-to-europe-via-dipocket-acquisition?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed.",
-      "date": "2026-12-03T18:32:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
       "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
       "desc": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
       "date": "2026-12-03T18:27:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Visa Africa Fintech Accelerator startups raise over $150m",
-      "link": "https://www.finextra.com/newsarticle/48852/visa-africa-fintech-accelerator-startups-raise-over-150m?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Visa has brought together startups from the sixth cohort of its African fintech accelerator programme, revealing that the 125 firms that have taken part over the last three years have raised more than $150 between them since participating.",
-      "date": "2026-12-03T18:05:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -1002,26 +943,6 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Stripe launches managed stablecoin card programme",
-      "link": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Stripe has introduced a managed stablecoin card programme designed to give businesses a faster, simpler way to offer branded virtual cards linked to their customers’ balance.",
-      "date": "2026-12-03T15:25:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-      "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-      "desc": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders.",
-      "date": "2026-12-03T14:32:11.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Sky co-founder resigns as foundation director after liquidity crunch",
@@ -1042,32 +963,12 @@
       "termBoost": 0
     },
     {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Sequoia backs new crypto trading tech platform Twilight",
-      "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-      "desc": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
-      "date": "2026-12-03T14:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
       "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
       "desc": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
       "date": "2026-12-03T13:52:44.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-      "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-      "desc": "CEO Marc Boiron says Polygon Labs can earn revenue on transfers and currency conversions regardless of the underlying blockchain.",
-      "date": "2026-12-03T13:45:02.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
