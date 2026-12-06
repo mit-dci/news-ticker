@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-06T04:12:18.962Z",
+  "generatedAt": "2026-12-06T06:17:37.281Z",
   "sourceCount": 18,
-  "successCount": 18,
-  "filteredOut": 255,
-  "errors": [],
+  "successCount": 17,
+  "filteredOut": 232,
+  "errors": [
+    "FINEXTRA: FINEXTRA: HTTP 403"
+  ],
   "dupsMerged": 16,
   "items": [
     {
@@ -302,17 +304,6 @@
       "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
       "desc": "Bitcoin’s volatility premium over gold has surged to its widest level since April 2025 as traders price in an unproven quantum risk.",
       "date": "2026-12-04T06:48:07.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-      "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-      "desc": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or accessing a wallet.",
-      "date": "2026-12-04T06:05:43.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -719,62 +710,12 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "TransferGo joins call for Europe to commit long-term support to Ukraine",
-      "link": "https://www.finextra.com/pressarticle/111869/transfergo-joins-call-for-europe-to-commit-long-term-support-to-ukraine?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "TransferGo, the international fintech company founded in Lithuania, has joined former Lithuanian and Estonian presidents Dalia Grybauskaitė and Toomas Hendrik Ilves, as well as more than 100 prominent European leaders from business, academia, media and public life, in urging the bloc to make long-term financial and political commitments to support Ukraine.",
-      "date": "2026-12-04T15:39:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Thunes to buy Januar for cross-border stablecoin and fiat interoperability",
-      "link": "https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Cross-border money movement company Thunes has agreed to buy European digital asset and payment infrastructure provider Januar. Financial terms were not disclosed.",
-      "date": "2026-12-04T14:45:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "ECB to reuse European Payments Council standards for digital euro",
-      "link": "https://www.finextra.com/newsarticle/48856/ecb-to-reuse-european-payments-council-standards-for-digital-euro?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "The European Central Bank and the European Payments Council have signed a Memorandum of Understanding to support the development of the digital euro by reusing existing QR-code and verification of payee (VoP) standards.",
-      "date": "2026-12-04T14:31:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "OCC clears banks to invest in fintech-focused VCs",
-      "link": "https://www.finextra.com/newsarticle/48855/occ-clears-banks-to-invest-in-fintech-focused-vcs?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "The Office of the Comptroller of the Currency has given banks the authority to invest in fintech-focused venture capital funds.",
-      "date": "2026-12-04T14:17:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "coindesk",
       "sourceName": "COINDESK",
       "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
       "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
       "desc": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.",
       "date": "2026-12-04T13:32:32.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Onyze and CSC Group team on digital assets in Luxembourg",
-      "link": "https://www.finextra.com/pressarticle/111867/onyze-and-csc-group-team-on-digital-assets-in-luxembourg?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Onyze and Luxembourg-based CSC Group have agreed to work together to support private banks and fund managers in creating and distributing digital asset products and services in Luxembourg.",
-      "date": "2026-12-04T13:22:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -871,16 +812,6 @@
       "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
       "date": "2026-12-04T07:52:32.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-      "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
-      "date": "2026-12-04T04:52:59.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
