@@ -1,11 +1,22 @@
 {
-  "generatedAt": "2026-12-06T10:10:03.008Z",
+  "generatedAt": "2026-12-06T12:14:21.689Z",
   "sourceCount": 18,
   "successCount": 18,
-  "filteredOut": 261,
+  "filteredOut": 266,
   "errors": [],
-  "dupsMerged": 16,
+  "dupsMerged": 14,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
+      "link": "https://thedefiant.io/news/blockchains/bittensor-s-post-quantum-wallets-are-live-ahead-of-chain-upgrade",
+      "desc": "TAO holders can opt into three signing schemes for native transactions. OpenTensor’s Dec. 5 post gave no date for the network-wide migration.",
+      "date": "2026-12-06T10:16:06.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -93,6 +104,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
+      "link": "https://thedefiant.io/news/hacks/blockaid-estimates-dory-exploit-on-arbitrum-at-2-31-million",
+      "desc": "Blockaid says the attacker took DORY from about 2,250 wallets and minted another 1 million tokens through Dory’s rewards distributor.",
+      "date": "2026-12-06T12:07:12.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Regulations went into effect last December to address concerns about children’s health.",
+      "date": "2026-12-06T10:40:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "bitcoinmag",
@@ -204,6 +235,17 @@
     {
       "source": "block",
       "sourceName": "THE BLOCK",
+      "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+      "desc": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers.",
+      "date": "2026-12-04T16:28:51.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
       "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
       "desc": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment.",
@@ -263,23 +305,6 @@
       "desc": "Your day-ahead look for Dec. 4, 2026",
       "date": "2026-12-04T12:17:26.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
-      "date": "2026-12-04T10:54:21.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176"
-        }
-      ],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -358,9 +383,9 @@
       "date": "2026-12-05T15:42:38.000Z",
       "alsoAt": [
         {
-          "source": "COINDESK",
-          "sourceId": "coindesk",
-          "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff"
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-hits-lowest-since-january-2024"
         }
       ],
       "termBoost": 0
@@ -446,11 +471,6 @@
         {
           "source": "THE DEFIANT",
           "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-hits-lowest-since-january-2024"
-        },
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
           "url": "https://thedefiant.io/news/markets/ether-hits-lowest-coinbase-price-since-january-2023"
         }
       ],
@@ -463,26 +483,6 @@
       "link": "https://thedefiant.io/news/defi/aave-founder-reports-511-million-in-collateral-seized",
       "desc": "Stani Kulechov said liquidators repaid $488 million in debt across 14 networks. His tally did not say whether the liquidations left Aave with bad debt.",
       "date": "2026-12-05T09:36:07.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "NFTStrategy Exploit Drains Three Vaults, 344 Chimpers Frozen",
-      "link": "https://thedefiant.io/news/hacks/nftstrategy-exploit-drains-three-vaults-344-chimpers-frozen",
-      "desc": "Ethereum records show a net loss of 362 Chimpers, 35 Quirkies and 13 Sweeps. The freeze blocked transfers without returning the NFTs to the strategy.",
-      "date": "2026-12-05T08:23:08.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Jumps Back Above $44,000 After Binance Multiyear Low",
-      "link": "https://thedefiant.io/news/markets/bitcoin-jumps-back-above-44-000-after-binance-multiyear-low",
-      "desc": "Bitcoin fell below $42,000 on Coinbase shortly after 6 p.m. ET Friday, then recovered to about $44,500 by midnight in New York.",
-      "date": "2026-12-05T08:16:57.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -778,46 +778,6 @@
           "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
-      "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-      "desc": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
-      "date": "2026-12-04T11:31:59.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-      "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-      "desc": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
-      "date": "2026-12-04T11:20:46.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-      "link": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-      "desc": "Bitcoin fell to $51,000 on Thursday, its lowest level in over two years, taking shares of publicly traded crypto companies with it.",
-      "date": "2026-12-04T11:01:10.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-      "link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
-      "desc": "His exit follows a $103 million SKY sale that repaid two loans owed by his company, including one to the foundation itself.",
-      "date": "2026-12-04T10:45:01.000Z",
-      "alsoAt": [],
       "termBoost": 0
     },
     {
