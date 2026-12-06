@@ -1,11 +1,44 @@
 {
-  "generatedAt": "2026-12-06T16:11:06.133Z",
+  "generatedAt": "2026-12-06T18:12:06.878Z",
   "sourceCount": 18,
   "successCount": 18,
-  "filteredOut": 279,
+  "filteredOut": 289,
   "errors": [],
-  "dupsMerged": 13,
+  "dupsMerged": 11,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "TON Core Targets Two Weeks for Post-Quantum Wallet Keys",
+      "link": "https://thedefiant.io/news/security/ton-core-targets-two-weeks-for-post-quantum-wallet-keys",
+      "desc": "The opt-in rollout would let users register backup keys on TON’s live network without switching the blockchain to new cryptography.",
+      "date": "2026-12-06T17:12:43.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Buterin Says Faster Post-Quantum Consensus Plan Is in the Works",
+      "link": "https://thedefiant.io/news/security/buterin-says-faster-post-quantum-consensus-plan-is-in-the-works",
+      "desc": "Buterin questioned the security of Ethereum’s validator signatures, citing unconfirmed reports. The Foundation’s BN254 warning calls for no action on funds held in ordinary wallets.",
+      "date": "2026-12-06T17:01:51.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "desc": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
+      "date": "2026-12-06T16:31:23.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
@@ -29,6 +62,17 @@
       "termBoost": 3
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "desc": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+      "date": "2026-12-06T15:18:20.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Ethereum Foundation Urges Tornado Cash Withdrawals",
@@ -37,9 +81,9 @@
       "date": "2026-12-06T14:22:15.000Z",
       "alsoAt": [
         {
-          "source": "DECRYPT",
-          "sourceId": "decrypt",
-          "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
         }
       ],
       "priorityTerm": true,
@@ -57,34 +101,12 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Cloudflare Moves Its Post-Quantum Target Up to 2027",
-      "link": "https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027",
-      "desc": "CEO Matthew Prince expects Cloudflare’s post-quantum certificate authority to go live in March 2027. The new certificates are meant to help browsers verify a website’s identity.",
-      "date": "2026-12-05T20:01:26.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
       "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
       "desc": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
       "date": "2026-12-05T17:01:02.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "NEAR Users Can Switch to Post-Quantum Keys in Place",
-      "link": "https://thedefiant.io/news/blockchains/near-users-can-switch-to-post-quantum-keys-in-place",
-      "desc": "Support went live on mainnet in July. Users can keep their address and assets, but adding a new key does not disable the old one.",
-      "date": "2026-12-05T16:06:22.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -110,6 +132,72 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Glassnode’s Bitcoin Holder Breakdown Assigns About 30% of Dec. 5 Realized Losses to Long-Term Cohort",
+      "link": "https://thedefiant.io/news/markets/glassnode-s-bitcoin-holder-breakdown-assigns-about-30-of-dec-5-realized-losses-to-long-term-coho",
+      "desc": "Glassnode’s address-based breakdown assigned $2.12 billion in Dec. 5 losses to the long-term group. The $7.08 billion total is separate from the series that set the prior two days’ records.",
+      "date": "2026-12-06T17:31:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Fidelity Files for US Spot Hyperliquid and NEAR Funds",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/fidelity-files-for-us-spot-hyperliquid-and-near-funds",
+      "desc": "The proposed Nasdaq funds would hold HYPE and NEAR directly and seek staking rewards. Neither registration is effective, and neither fund has launched.",
+      "date": "2026-12-06T17:21:15.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Stargate’s Official STG-to-ZRO Redemption Ends Dec. 15",
+      "link": "https://thedefiant.io/news/defi/stargate-s-official-stg-to-zro-redemption-ends-dec-15",
+      "desc": "Holders can redeem each STG for 0.08634 ZRO through Stargate’s program before the cutoff. Liquidity providers should also exit the bridge’s V1 pools before Dec. 15.",
+      "date": "2026-12-06T17:19:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Fields Model’s Yi-Chia Chen Wins First ARC-AGI Grand Prize",
+      "link": "https://thedefiant.io/frontier/ai/fields-model-s-yi-chia-chen-wins-first-arc-agi-grand-prize",
+      "desc": "The system scored 91.25% on a hidden set of grid puzzles, clearing the 85% target in an offline evaluation.",
+      "date": "2026-12-06T17:18:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Sky Proposal Would Limit Foundation SKY Sales and Votes",
+      "link": "https://thedefiant.io/news/defi/sky-proposal-would-limit-foundation-sky-sales-and-votes",
+      "desc": "The two foundations would have five business days to disclose covered SKY transactions. The package would also raise capital requirements for some Prime Agent investments through April.",
+      "date": "2026-12-06T17:12:10.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Radiant Says DOE Cleared Its Kaleidos Reactor for Startup",
+      "link": "https://thedefiant.io/frontier/technology/radiant-says-doe-cleared-its-kaleidos-reactor-for-startup",
+      "desc": "The Idaho lab test will use the design Radiant plans to sell. The company says fuel loading and a sustained full-power run are still ahead.",
+      "date": "2026-12-06T17:06:38.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -267,50 +355,6 @@
       "termBoost": 3
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-      "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
-      "desc": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curve with the same underlying digital signature algorithm.",
-      "date": "2026-12-04T16:57:10.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-      "desc": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
-      "date": "2026-12-04T16:40:07.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
-      "desc": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers.",
-      "date": "2026-12-04T16:28:51.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
-      "desc": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment.",
-      "date": "2026-12-04T16:16:47.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Morpho Sees $118 Million in cbBTC Seized in a Day",
@@ -321,42 +365,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin’s Realized Losses Hit Record $5B, Glassnode Says",
-      "link": "https://thedefiant.io/news/markets/bitcoin-s-realized-losses-hit-record-5b-glassnode-says",
-      "desc": "The blockchain analytics firm again put Thursday’s losses at about $4 billion, bringing its two-day tally to roughly $9 billion.",
-      "date": "2026-12-05T19:54:52.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
       "desc": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
       "date": "2026-12-05T19:26:21.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin and Ether Rebound as Crypto Longs Take a Hit",
-      "link": "https://thedefiant.io/news/markets/bitcoin-and-ether-rebound-as-crypto-longs-take-a-hit",
-      "desc": "Bitcoin and ether recovered from Saturday morning lows, but the crypto market was still worth $1.62 trillion, down about 15% in 24 hours.",
-      "date": "2026-12-05T17:04:34.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Threshold Plan Would Fund tBTC Security, Change Signing",
-      "link": "https://thedefiant.io/news/defi/threshold-plan-would-fund-tbtc-security-change-signing",
-      "desc": "Alongside the operating budget, the proposal calls for grants of up to 10 million T a month. New wallets would keep the same Bitcoin address types.",
-      "date": "2026-12-05T16:49:13.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -377,54 +391,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Iran Orders Halt to Online Rial Withdrawals at 8 Crypto Exchanges",
-      "link": "https://thedefiant.io/news/regulation/iran-orders-halt-to-online-rial-withdrawals-at-8-crypto-exchanges",
-      "desc": "The three-day order runs until noon Tuesday, Tehran time. AbanTether, one of the exchanges named in local reporting, said rial withdrawals would remain available but could be delayed.",
-      "date": "2026-12-05T16:25:46.000Z",
-      "alsoAt": [
-        {
-          "source": "COINDESK",
-          "sourceId": "coindesk",
-          "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Falls Below $41,000 on Coinbase and Bitstamp",
-      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-and-bitstamp",
-      "desc": "Coinbase and Bitstamp both registered fresh lows at 8:09 a.m. ET Saturday. At its trough, bitcoin was 49% below its Nov. 4 close on Coinbase.",
-      "date": "2026-12-05T15:42:38.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-41-000-on-coinbase-hits-lowest-since-january-2024"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "LlamaRisk Seeks to Halt New WETH Loans on Aave V3’s Ethereum Core",
-      "link": "https://thedefiant.io/news/defi/llamarisk-seeks-to-halt-new-weth-loans-on-aave-v3-s-ethereum-core",
-      "desc": "Aave V3’s Ethereum Core market showed just $18.6 million in WETH available for withdrawals. The proposed cap would block new loans without forcing existing borrowers to repay.",
-      "date": "2026-12-05T15:31:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ether Hits Lowest Coinbase Price Since January 2023",
-      "link": "https://thedefiant.io/news/markets/ether-hits-lowest-coinbase-price-since-january-2023",
-      "desc": "Ether broke $1,300 and hit $1,242.22 on Coinbase Saturday morning. Bitcoin also fell below its Friday low on the exchange.",
-      "date": "2026-12-05T13:27:56.000Z",
+      "source": "coindesk",
+      "sourceName": "COINDESK",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "desc": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
+      "date": "2026-12-05T16:10:48.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -435,16 +407,6 @@
       "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
       "desc": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
       "date": "2026-12-05T13:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aave V3 and V4 Saw Under $1 in New Bad Debt: Report",
-      "link": "https://thedefiant.io/news/defi/aave-v3-and-v4-saw-under-1-in-new-bad-debt-report",
-      "desc": "Aave’s risk adviser found that one market maker bought the collateral from the biggest liquidations on Ethereum, and that the trades moved at the pace of its stablecoin refills.",
-      "date": "2026-12-05T12:53:51.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -551,16 +513,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-      "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-      "desc": "Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid.",
-      "date": "2026-12-04T21:46:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
@@ -607,52 +559,6 @@
       "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
       "desc": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
       "date": "2026-12-04T18:44:59.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-      "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-      "desc": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
-      "date": "2026-12-04T17:36:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-      "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
-      "date": "2026-12-04T17:18:57.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-      "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-      "desc": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
-      "date": "2026-12-04T17:11:04.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "CFTC moves to cement sports betting oversight with public interest rule",
-      "link": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
-      "desc": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming.",
-      "date": "2026-12-04T16:49:11.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
