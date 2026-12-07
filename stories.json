@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2026-12-07T10:12:08.578Z",
+  "generatedAt": "2026-12-07T12:16:15.079Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 278,
+  "filteredOut": 268,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 7,
+  "dupsMerged": 9,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Binance Moves 340,526 BTC to Limit Quantum Exposure",
+      "link": "https://thedefiant.io/news/security/binance-moves-340-526-btc-to-limit-quantum-exposure",
+      "desc": "Eight large transfers went to addresses Binance identified as its own. The exchange said the shift was a precaution and customers did not need to act.",
+      "date": "2026-12-07T10:17:30.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -70,7 +81,13 @@
       "link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
       "desc": "Bitcoin Magazine Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 The bitcoin price held above $46,000 Sunday morning, about 13% above Saturday's low near $40,880, after a short squeeze pushed it near $47,250 and quantum panic cooled. This post Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-06T16:09:43.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -95,6 +112,96 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "NAVI Oracle Switch Will Raise vSUI and haSUI Debt Values",
+      "link": "https://thedefiant.io/news/defi/navi-oracle-switch-will-raise-vsui-and-hasui-debt-values",
+      "desc": "The Sui lender urged borrowers to keep their health factors above 1.10 through the switch, scheduled for 11 p.m. ET on Dec. 13.",
+      "date": "2026-12-07T12:05:25.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "IOTA Pauses EVM and Cross-Chain Messaging After USDT Incident",
+      "link": "https://thedefiant.io/news/hacks/iota-pauses-evm-and-cross-chain-messaging-after-usdt-incident",
+      "desc": "IOTA put the impact at about $300,000 and said no user funds held on its base chain or on IOTA EVM were affected.",
+      "date": "2026-12-07T12:02:40.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Lloyds Lets Clients Explore Tokenization Via Digital Wallet",
+      "link": "https://www.pymnts.com/news/banking/2026/lloyds-lets-clients-explore-tokenization-via-digital-wallet/",
+      "desc": "British bank Lloyds has debuted a digital asset wallet for its corporate and institutional clients. The new offering is designed to give these customers access to tokenized deposits and digital assets via their relationship with the bank, Lloyds announced Monday (Dec. 7). This makes Lloyds the first bank in the U.K. to introduce a private […] The post Lloyds Lets Clients Explore Tokenization Via Digital Wallet appeared first on PYMNTS.com.",
+      "date": "2026-12-07T11:43:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+      "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+      "desc": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.",
+      "date": "2026-12-07T11:40:49.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+      "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+      "desc": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk.",
+      "date": "2026-12-07T11:28:35.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "wsj",
+      "sourceName": "WALL STREET JOURNAL",
+      "title": "Nonstop Stock Trading Is Hazardous to Your Wealth",
+      "link": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
+      "desc": "Plus, bitcoin’s wild ride.",
+      "date": "2026-12-07T11:22:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Chainflip Lays Out Restart Plan After $12.6M Vault Hack",
+      "link": "https://thedefiant.io/news/hacks/chainflip-lays-out-restart-plan-after-12-6m-vault-hack",
+      "desc": "The cross-chain exchange has patched its validator software but plans to bring back swaps without Boost, Stablecoin Strategies or Lending.",
+      "date": "2026-12-07T10:38:36.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+      "link": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+      "desc": "Seturion aims to build a pan-European blockchain-based platform designed to support settlement against onchain money and central bank money.",
+      "date": "2026-12-07T10:32:16.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
+      "link": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+      "desc": "Lloyds has launched a blockchain wallet for corporate clients to use tokenized deposits and trade tokenized money market funds.",
+      "date": "2026-12-07T10:21:59.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -133,7 +240,13 @@
       "link": "https://thedefiant.io/converge/cefi/smarter-web-sells-805-bitcoin-to-repay-coinbase-loan",
       "desc": "The London-listed company reported 2,100 BTC and more than £8 million in cash after the sale. It plans to rely on its listed shares instead of bitcoin-backed debt.",
       "date": "2026-12-07T08:24:11.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -360,16 +473,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Radiant Says DOE Cleared Its Kaleidos Reactor for Startup",
-      "link": "https://thedefiant.io/frontier/technology/radiant-says-doe-cleared-its-kaleidos-reactor-for-startup",
-      "desc": "The Idaho lab test will use the design Radiant plans to sell. The company says fuel loading and a sustained full-power run are still ahead.",
-      "date": "2026-12-06T17:06:38.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Here’s what happened in crypto today",
@@ -423,16 +526,6 @@
           "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
-      "date": "2026-12-05T10:23:00.000Z",
-      "alsoAt": [],
       "termBoost": 0
     },
     {
