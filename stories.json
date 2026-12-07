@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-07T06:27:43.460Z",
+  "generatedAt": "2026-12-07T08:17:45.666Z",
   "sourceCount": 18,
-  "successCount": 16,
-  "filteredOut": 254,
+  "successCount": 17,
+  "filteredOut": 280,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429",
-    "DECRYPT: DECRYPT: HTTP 500"
+    "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 7,
   "items": [
@@ -87,6 +86,48 @@
       "termBoost": 3
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "desc": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+      "date": "2026-12-06T16:01:03.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "desc": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+      "date": "2026-12-06T15:18:20.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Aztec Labs Publishes Code for Its Oxide Privacy Bridge",
+      "link": "https://thedefiant.io/news/security/aztec-labs-publishes-code-for-its-oxide-privacy-bridge",
+      "desc": "Already live on zk.money, Oxide requires a second check before funds can leave the bridge. It does not replace Aztec’s reliance on BN254 proofs.",
+      "date": "2026-12-07T08:12:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "UK Regulators Set Out 18-Point Tokenization Roadmap",
+      "link": "https://thedefiant.io/converge/regulation/uk-regulators-set-out-18-point-tokenization-roadmap",
+      "desc": "The FCA and Bank of England aim to move digital securities beyond a capped sandbox. The Bank is targeting 2028 for a service that would settle those trades in central bank money.",
+      "date": "2026-12-07T06:52:35.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
@@ -107,12 +148,34 @@
       "termBoost": 0
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "desc": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+      "date": "2026-12-05T17:01:02.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Binance announces post-quantum upgrade for blockchain security",
       "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
       "date": "2026-12-05T14:23:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+      "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+      "desc": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
+      "date": "2026-12-05T14:01:04.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -284,26 +347,6 @@
       "link": "https://thedefiant.io/frontier/technology/radiant-says-doe-cleared-its-kaleidos-reactor-for-startup",
       "desc": "The Idaho lab test will use the design Radiant plans to sell. The company says fuel loading and a sustained full-power run are still ahead.",
       "date": "2026-12-06T17:06:38.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Blanche Says DOJ Has No Evidence of Nvidia or Huang Crimes",
-      "link": "https://thedefiant.io/frontier/ai/blanche-says-doj-has-no-evidence-of-nvidia-or-huang-crimes",
-      "desc": "The US attorney general said export investigations were still underway and described the chipmaker as a cooperative partner.",
-      "date": "2026-12-06T15:50:54.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Binance-Listed Cold Wallets Receive Over 273,500 BTC",
-      "link": "https://thedefiant.io/news/security/binance-listed-cold-wallets-receive-over-273-500-btc",
-      "desc": "Bitcoin records match six large transfers to addresses the exchange named for its security upgrade. Binance says customers don’t need to move their funds.",
-      "date": "2026-12-06T15:47:49.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
