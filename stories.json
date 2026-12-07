@@ -1,11 +1,25 @@
 {
-  "generatedAt": "2026-12-07T02:17:14.834Z",
+  "generatedAt": "2026-12-07T04:15:17.685Z",
   "sourceCount": 18,
-  "successCount": 18,
-  "filteredOut": 300,
-  "errors": [],
+  "successCount": 16,
+  "filteredOut": 254,
+  "errors": [
+    "COINDESK: COINDESK: HTTP 429",
+    "DECRYPT: DECRYPT: HTTP 500"
+  ],
   "dupsMerged": 8,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security",
+      "link": "https://thedefiant.io/news/security/buterin-says-ethereum-is-fast-tracking-hash-based-security",
+      "desc": "The Ethereum Foundation already backs a 2027 quantum-resistance goal, but neither that goal nor Buterin’s remarks set a date for a network upgrade.",
+      "date": "2026-12-07T02:17:59.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -62,45 +76,12 @@
       "termBoost": 3
     },
     {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-      "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-      "desc": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
-      "date": "2026-12-06T16:31:23.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
       "link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
       "desc": "Bitcoin Magazine Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 The bitcoin price held above $46,000 Sunday morning, about 13% above Saturday's low near $40,880, after a short squeeze pushed it near $47,250 and quantum panic cooled. This post Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-06T16:09:43.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-      "desc": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
-      "date": "2026-12-06T16:01:03.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-      "desc": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
-      "date": "2026-12-06T15:18:20.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -123,34 +104,12 @@
       "termBoost": 3
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-      "desc": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
-      "date": "2026-12-05T17:01:02.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Binance announces post-quantum upgrade for blockchain security",
       "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
       "date": "2026-12-05T14:23:00.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-      "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-      "desc": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
-      "date": "2026-12-05T14:01:04.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -346,16 +305,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aave USDC Borrow Rate Rises After 350 Million Exit",
-      "link": "https://thedefiant.io/news/defi/aave-usdc-borrow-rate-rises-after-350-million-exit",
-      "desc": "The pool had 422 million USDC left to lend or return to depositors after the withdrawal, about 45% less than a block earlier.",
-      "date": "2026-12-06T14:18:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "France’s DeFi liability proposal could leave platforms paying",
@@ -402,36 +351,6 @@
       "termBoost": 0
     },
     {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-      "desc": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
-      "date": "2026-12-05T16:10:48.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-      "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-      "desc": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
-      "date": "2026-12-05T14:28:51.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "coindesk",
-      "sourceName": "COINDESK",
-      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-      "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-      "desc": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
-      "date": "2026-12-05T13:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
@@ -448,16 +367,6 @@
       "link": "https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1",
       "desc": "Addition of Africa-focused fintech to FTSE 100 proves the UK doesn’t always lose when companies vote with their feet",
       "date": "2026-12-05T05:01:06.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
-      "link": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
-      "desc": "Bitcoin Magazine Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second buy in two days, lifting its stack to about 44,035 BTC and past Metaplanet. This post Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-05T02:30:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
