@@ -1,13 +1,46 @@
 {
-  "generatedAt": "2026-12-07T18:13:47.366Z",
+  "generatedAt": "2026-12-07T20:10:58.251Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 253,
+  "filteredOut": 251,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 11,
+  "dupsMerged": 10,
   "items": [
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+      "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
+      "date": "2026-12-07T19:56:18.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Wuille Proposes a Quantum Fallback for New Bitcoin Outputs",
+      "link": "https://thedefiant.io/news/security/wuille-proposes-a-quantum-fallback-for-new-bitcoin-outputs",
+      "desc": "Wallets would need to support the proposed format, and holders would have to move existing coins to give them an emergency spending path.",
+      "date": "2026-12-07T19:02:50.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying",
+      "link": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum",
+      "desc": "Bitcoin Magazine Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying Binance moved about 340,525 BTC, close to $15 billion, into eight new hashed SegWit addresses that hide their public keys, helping cut Galaxy Research's count of quantum-exposed bitcoin below 7 million coins, while founder Changpeng Zhao said he bought bitcoin near-daily through the crash with no leverage until he ran out of stablecoins. This post Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-07T18:37:32.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
@@ -49,17 +82,6 @@
           "url": "https://thedefiant.io/news/security/blackrock-coinbase-back-push-for-quantum-resistant-bitcoin-signatures"
         }
       ],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Binance Moves 340,526 BTC to Limit Quantum Exposure",
-      "link": "https://thedefiant.io/news/security/binance-moves-340-526-btc-to-limit-quantum-exposure",
-      "desc": "Eight large transfers went to addresses Binance identified as its own. The exchange said the shift was a precaution and customers did not need to act.",
-      "date": "2026-12-07T10:17:30.000Z",
-      "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -112,6 +134,86 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Tornado Cash Sees $44 Million Net Outflow After Warning",
+      "link": "https://thedefiant.io/news/security/tornado-cash-sees-44-million-net-outflow-after-warning",
+      "desc": "Net withdrawals were equivalent to nearly a tenth of what the Ethereum pools held before the Ethereum Foundation’s warning. The pool contracts can’t be upgraded.",
+      "date": "2026-12-07T20:10:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Aave Launches Gated GHO Stability Module on Avalanche",
+      "link": "https://thedefiant.io/news/defi/aave-launches-gated-gho-stability-module-on-avalanche",
+      "desc": "Approved wallets can swap GHO for Aave V4 deposit receipts without withdrawing USAT. The module launched with a 25 million GHO draw limit.",
+      "date": "2026-12-07T19:38:27.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+      "desc": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.",
+      "date": "2026-12-07T19:33:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Aave V3 Rolls Out Borrowing Speed Limits on Arbitrum",
+      "link": "https://thedefiant.io/news/defi/aave-v3-rolls-out-borrowing-speed-limits-on-arbitrum",
+      "desc": "Six assets now have timed borrowing buffers designed to give Aave’s emergency guardian more time to respond to a sudden liquidity drain.",
+      "date": "2026-12-07T19:33:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "ZKsync Announces Hash-Based Second Proof After BN254 Warning",
+      "link": "https://thedefiant.io/news/security/zksync-announces-hash-based-second-proof-after-bn254-warning",
+      "desc": "ZKsync aims to make Airbender Prime available to chains by year-end and says users don’t need to take action in the meantime.",
+      "date": "2026-12-07T19:23:07.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
+      "link": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
+      "desc": "The chipmaker has lost nearly half its value since October, with a shareholder challenging Huang’s reinstatement as CEO and newly disclosed accounting weaknesses adding to the company’s mounting legal troubles.",
+      "date": "2026-12-07T19:02:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Veltri Introduces Global Crypto Cards With Monthly Yield, Cashback and $1M Spending Limits",
+      "link": "https://thedefiant.io/news/tradfi-and-fintech/veltri-crypto-cards-monthly-yield-cashback-1m-spending-limits",
+      "desc": "Veltri combines crypto-enabled payment cards, monthly yield on eligible balances, cashback rewards and spending limits of up to $1 million in one global financial platform.",
+      "date": "2026-12-07T18:46:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+      "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+      "desc": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash.",
+      "date": "2026-12-07T18:16:03.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -220,13 +322,7 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
       "desc": "Elon Musk said Bitcoin had time to upgrade its cryptography and forecast \"universal epic income\" within five to 10 years.",
       "date": "2026-12-07T15:38:54.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/frontier/technology/tesla-and-spacex-end-merger-talks-without-an-agreement"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -436,52 +532,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "UK Plans Stablecoin Settlement in Securities Sandbox",
-      "link": "https://thedefiant.io/converge/regulation/uk-plans-stablecoin-settlement-in-securities-sandbox",
-      "desc": "The Treasury plans to give firms until 2032 to test and scale tokenized securities and is targeting the first quarter of 2027 for its digital gilt pilot.",
-      "date": "2026-12-07T13:11:50.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "finextra",
       "sourceName": "FINEXTRA",
       "title": "Apex Group and Bank Frick join forces to streamline traditional and digital asset fund services",
       "link": "https://www.finextra.com/pressarticle/111870/apex-group-and-bank-frick-join-forces-to-streamline-traditional-and-digital-asset-fund-services?utm_medium=rssfinextra&utm_source=finextrafeed",
       "desc": "Apex Group Ltd. (“Apex Group”), a global financial services provider with more than $3.5 trillion in assets serviced, and Bank Frick, a pioneer of regulated blockchain banking, have signed a Memorandum of Understanding to build a more connected service model for the investment management industry, with an initial pilot focused on digital asset strategies.",
       "date": "2026-12-07T13:11:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "NAVI Oracle Switch Will Raise vSUI and haSUI Debt Values",
-      "link": "https://thedefiant.io/news/defi/navi-oracle-switch-will-raise-vsui-and-hasui-debt-values",
-      "desc": "The Sui lender urged borrowers to keep their health factors above 1.10 through the switch, scheduled for 11 p.m. ET on Dec. 13.",
-      "date": "2026-12-07T12:05:25.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "IOTA Pauses EVM and Cross-Chain Messaging After USDT Incident",
-      "link": "https://thedefiant.io/news/hacks/iota-pauses-evm-and-cross-chain-messaging-after-usdt-incident",
-      "desc": "IOTA put the impact at about $300,000 and said no user funds held on its base chain or on IOTA EVM were affected.",
-      "date": "2026-12-07T12:02:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Lloyds Lets Clients Explore Tokenization Via Digital Wallet",
-      "link": "https://www.pymnts.com/news/banking/2026/lloyds-lets-clients-explore-tokenization-via-digital-wallet/",
-      "desc": "British bank Lloyds has debuted a digital asset wallet for its corporate and institutional clients. The new offering is designed to give these customers access to tokenized deposits and digital assets via their relationship with the bank, Lloyds announced Monday (Dec. 7). This makes Lloyds the first bank in the U.K. to introduce a private […] The post Lloyds Lets Clients Explore Tokenization Via Digital Wallet appeared first on PYMNTS.com.",
-      "date": "2026-12-07T11:43:43.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -516,16 +572,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Chainflip Lays Out Restart Plan After $12.6M Vault Hack",
-      "link": "https://thedefiant.io/news/hacks/chainflip-lays-out-restart-plan-after-12-6m-vault-hack",
-      "desc": "The cross-chain exchange has patched its validator software but plans to bring back swaps without Boost, Stablecoin Strategies or Lending.",
-      "date": "2026-12-07T10:38:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
@@ -552,16 +598,6 @@
       "link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The FCA will publish guidance on tokenized versions of existing securities in the first quarter of 2027 and plans to consult on tokenized gold in the first half.",
       "date": "2026-12-07T10:08:30.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Two Starknet Teams Register New Code After Rejections",
-      "link": "https://thedefiant.io/news/blockchains/two-starknet-teams-register-new-code-after-rejections",
-      "desc": "Onchain records show that Stork and QubitFun cleared a key step toward deploying on mainnet. It’s still unclear whether other developers need permission to do the same.",
-      "date": "2026-12-07T09:45:54.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -642,16 +678,6 @@
       "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Regulations went into effect last December to address concerns about children’s health.",
       "date": "2026-12-06T10:40:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
-      "desc": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
-      "date": "2026-12-05T19:26:21.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
