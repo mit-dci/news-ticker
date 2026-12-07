@@ -1,13 +1,35 @@
 {
-  "generatedAt": "2026-12-07T16:12:09.411Z",
+  "generatedAt": "2026-12-07T18:13:47.366Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 257,
+  "filteredOut": 253,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 12,
+  "dupsMerged": 11,
   "items": [
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde",
+      "link": "https://bitcoinmagazine.com/print/the-quantum-issue-hourglass-a-radical-post-quantum-compromise-for-the-satoshi-era-horde",
+      "desc": "Bitcoin Magazine The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde From The Quantum Issue: Hourglass, a response to proposals to freeze Satoshi-era bitcoin to prevent quantum-theft. This post The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde first appeared on Bitcoin Magazine and is written by Mike Casey.",
+      "date": "2026-12-07T17:50:19.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+      "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+      "desc": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.",
+      "date": "2026-12-07T17:46:04.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
@@ -16,6 +38,11 @@
       "desc": "Bitcoin Magazine BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures The Bitcoin Security Consortium, whose nine members include BlackRock, Coinbase, Fidelity Digital Assets and Strategy, said Monday it will fund, review and test the post-quantum signature proposals Bitcoin developers pledged to deliver by the end of January, and will ready its members' own systems for a network-wide rollout of whatever reaches consensus. This post BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-07T15:23:36.000Z",
       "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113"
+        },
         {
           "source": "THE DEFIANT",
           "sourceId": "defiant",
@@ -32,17 +59,6 @@
       "link": "https://thedefiant.io/news/security/binance-moves-340-526-btc-to-limit-quantum-exposure",
       "desc": "Eight large transfers went to addresses Binance identified as its own. The exchange said the shift was a precaution and customers did not need to act.",
       "date": "2026-12-07T10:17:30.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Buterin Says Ethereum Is Fast-Tracking Hash-Based Security",
-      "link": "https://thedefiant.io/news/security/buterin-says-ethereum-is-fast-tracking-hash-based-security",
-      "desc": "The Ethereum Foundation already backs a 2027 quantum-resistance goal, but neither that goal nor Buterin’s remarks set a date for a network upgrade.",
-      "date": "2026-12-07T02:17:59.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -100,6 +116,86 @@
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
+      "title": "CBS Details Nvidia’s Confidential Mellanox Pledge to China",
+      "link": "https://thedefiant.io/frontier/ai/cbs-details-nvidia-s-confidential-mellanox-pledge-to-china",
+      "desc": "Beijing publicly required continued supplies of Nvidia GPU accelerators and Mellanox networking gear but withheld two of the seven conditions it attached to the 2020 deal.",
+      "date": "2026-12-07T17:36:52.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Crypto World Scrambles to Address NSA’s Encryption Warning",
+      "link": "https://www.pymnts.com/cybersecurity/2026/crypto-world-scrambles-to-address-nsas-encryption-warning/",
+      "desc": "Last week, the NSA and several tech giants warned of new discoveries that posed a “significant threat” to cryptographic systems. Since then, the cryptocurrency world has been dealing with “fears of a doomsday scenario,” the Wall Street Journal (WSJ) reported Monday (Dec. 7): cyber criminals exploiting those newfound capabilities to steal bitcoin, potentially rendering worthless. […] The post Crypto World Scrambles to Address NSA’s Encryption Warning appeared first on PYMNTS.com.",
+      "date": "2026-12-07T17:25:52.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "wsj",
+      "sourceName": "WALL STREET JOURNAL",
+      "title": "Financial Services Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-9efd1fe4?mod=rss_markets_main",
+      "desc": "Find insight on the bitcoin rout, Swiss Re’s earnings and more in the latest Market Talks covering Financial Services.",
+      "date": "2026-12-07T17:25:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "GitHub’s Copilot Fusion Tops Coding-Agent Benchmark",
+      "link": "https://thedefiant.io/frontier/ai/github-s-copilot-fusion-tops-coding-agent-benchmark",
+      "desc": "At Max effort, GitHub’s model-routing agent averaged $4.13 per task in API costs, about a third of Claude Code running Opus 5.5 at Max.",
+      "date": "2026-12-07T17:23:24.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+      "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends.",
+      "date": "2026-12-07T16:52:29.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Hyperliquid Posts Record Revenue as Bitcoin Slides",
+      "link": "https://thedefiant.io/news/defi/hyperliquid-posts-record-revenue-as-bitcoin-slides",
+      "desc": "DefiLlama counted $32.8 million in Hyperliquid revenue for the week ended Dec. 6, up 84%. The Assistance Fund uses its share of eligible trading fees to buy HYPE automatically.",
+      "date": "2026-12-07T16:39:31.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
+      "link": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+      "desc": "Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BTC once the purchase settles.",
+      "date": "2026-12-07T16:30:15.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Paxos Opens Its Own Bridge for USDG and Tokenized Gold",
+      "link": "https://thedefiant.io/converge/infrastructure/paxos-opens-its-own-bridge-for-usdg-and-tokenized-gold",
+      "desc": "PATH is live across eight blockchains. It burns tokens on one network and requires Paxos to sign off before the same asset can be minted on another.",
+      "date": "2026-12-07T16:28:19.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
       "title": "Google Doubles Standard API Token Prices for Gemini Carbon and Argon",
       "link": "https://thedefiant.io/frontier/ai/google-doubles-standard-api-token-prices-for-gemini-carbon-and-argon",
       "desc": "The launch discounts have expired. Argon requests will switch to Carbon on Dec. 15, and standard paid token prices for two Gemini Flash models will double on Jan. 1.",
@@ -140,6 +236,16 @@
       "link": "https://thedefiant.io/frontier/ai/vidu-releases-s3-video-models-with-limits-on-who-can-use-them",
       "desc": "Developers can run the avatar and editing models offline on their own hardware, but the license excludes the US and other markets without written permission. The proposed vLLM-Omni integration is still under review.",
       "date": "2026-12-07T15:33:28.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "OpenZeppelin partners Bitmine on open source institutional solutions on Ethereum",
+      "link": "https://www.finextra.com/pressarticle/111878/openzeppelin-partners-bitmine-on-open-source-institutional-solutions-on-ethereum?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "OpenZeppelin, the security standard for onchain finance and now a part of S&P Global (NYSE: SPGI), today announced it is partnering with Bitmine Immersion Technologies, Inc. (NYSE: BMNR), the leading Ethereum treasury company, to build and bring to market open source institutional solutions on Ethereum.",
+      "date": "2026-12-07T15:23:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -241,11 +347,6 @@
       "desc": "Bitcoin Magazine Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan The Smarter Web Company (SWC) sold 805 BTC for £27.5 million to repay its Coinbase loan in full, cutting its holdings 28% to 2,100 BTC. This post Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-07T14:30:00.000Z",
       "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/converge/cefi/smarter-web-sells-805-bitcoin-to-repay-coinbase-loan"
-        },
         {
           "source": "THE BLOCK",
           "sourceId": "block",
@@ -351,16 +452,6 @@
       "link": "https://www.finextra.com/pressarticle/111870/apex-group-and-bank-frick-join-forces-to-streamline-traditional-and-digital-asset-fund-services?utm_medium=rssfinextra&utm_source=finextrafeed",
       "desc": "Apex Group Ltd. (“Apex Group”), a global financial services provider with more than $3.5 trillion in assets serviced, and Bank Frick, a pioneer of regulated blockchain banking, have signed a Memorandum of Understanding to build a more connected service model for the investment management industry, with an initial pilot focused on digital asset strategies.",
       "date": "2026-12-07T13:11:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets",
-      "link": "https://www.wsj.com/world/uk/boe-u-k-watchdog-set-out-plans-for-regulating-blockchain-based-assets-4163606a?mod=rss_markets_main",
-      "desc": "The Bank of England and the U.K.’s markets regulator have set out a three-year timetable for introducing rules around tokenization, in a push to drive the adoption of digital assets.",
-      "date": "2026-12-07T13:08:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -475,36 +566,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Upbit Opens Korean Won Trading for Starknet’s STRK",
-      "link": "https://thedefiant.io/news/cefi/upbit-opens-korean-won-trading-for-starknet-s-strk",
-      "desc": "STRK rose nearly 16% on Binance in the minute of Upbit’s notice, then slipped around the opening of the won market.",
-      "date": "2026-12-07T09:09:47.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aztec Labs Publishes Code for Its Oxide Privacy Bridge",
-      "link": "https://thedefiant.io/news/security/aztec-labs-publishes-code-for-its-oxide-privacy-bridge",
-      "desc": "Already live on zk.money, Oxide requires a second check before funds can leave the bridge. It does not replace Aztec’s reliance on BN254 proofs.",
-      "date": "2026-12-07T08:12:17.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "UK Regulators Set Out 18-Point Tokenization Roadmap",
-      "link": "https://thedefiant.io/converge/regulation/uk-regulators-set-out-18-point-tokenization-roadmap",
-      "desc": "The FCA and Bank of England aim to move digital securities beyond a capped sandbox. The Bank is targeting 2028 for a service that would settle those trades in central bank money.",
-      "date": "2026-12-07T06:52:35.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
@@ -523,17 +584,6 @@
       "date": "2026-12-07T06:00:11.000Z",
       "alsoAt": [],
       "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-      "desc": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
-      "date": "2026-12-05T17:01:02.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
     },
     {
       "source": "cointelegraph",
@@ -568,6 +618,16 @@
     {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
+      "date": "2026-12-06T14:08:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
       "title": "France’s DeFi liability proposal could leave platforms paying",
       "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
@@ -593,22 +653,6 @@
       "desc": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
       "date": "2026-12-05T19:26:21.000Z",
       "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-      "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-      "desc": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
-      "date": "2026-12-05T16:46:36.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
       "termBoost": 0
     },
     {
