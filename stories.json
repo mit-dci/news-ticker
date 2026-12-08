@@ -1,14 +1,36 @@
 {
-  "generatedAt": "2026-12-08T18:15:01.555Z",
+  "generatedAt": "2026-12-08T20:12:30.155Z",
   "sourceCount": 18,
   "successCount": 16,
-  "filteredOut": 216,
+  "filteredOut": 213,
   "errors": [
     "COINDESK: COINDESK: HTTP 429",
     "DECRYPT: DECRYPT: HTTP 500"
   ],
   "dupsMerged": 10,
   "items": [
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Stablecoins Are Coming for the Cost of Capital",
+      "link": "https://www.pymnts.com/news/b2b-payments/2026/stablecoins-are-coming-for-the-cost-of-capital/",
+      "desc": "While the crypto spaces looks to shake off a growing, existential quantum threat, it is also pinning its growth hopes on giving money movement quantum-like capabilities. A flurry of blockchain developments this week suggest the next frontier in financial innovation lies in more productive balance sheets. The emerging commercial question is less about whether money […] The post Stablecoins Are Coming for the Cost of Capital appeared first on PYMNTS.com.",
+      "date": "2026-12-08T20:09:16.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+      "desc": "Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may be conservative.",
+      "date": "2026-12-08T18:56:21.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "block",
       "sourceName": "THE BLOCK",
@@ -65,45 +87,12 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "D-Wave Agrees to Buy Defense Contractor Davidson Technologies",
-      "link": "https://thedefiant.io/frontier/technology/d-wave-agrees-to-buy-defense-contractor-davidson-technologies",
-      "desc": "The quantum computing company expects the deal to close in the first quarter of 2027. It did not disclose the purchase price.",
-      "date": "2026-12-08T12:26:30.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ethereum Launches Larger Post-Quantum Validator Test",
-      "link": "https://thedefiant.io/news/blockchains/ethereum-launches-larger-post-quantum-validator-test",
-      "desc": "The test network’s explorer showed 65,536 active validators on launch day. Developers plan to compare three ways of sharing proofs that bundle the new signatures.",
-      "date": "2026-12-08T12:21:28.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
       "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
       "date": "2026-12-08T10:03:06.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Altitude Maps Post-Quantum Signing for Solana Businesses",
-      "link": "https://thedefiant.io/news/security/altitude-maps-post-quantum-signing-for-solana-businesses",
-      "desc": "Squads says Falcon-512 works in a mainnet test but isn’t available to Altitude customers yet. Solana has a separate March target for backup keys.",
-      "date": "2026-12-08T09:09:04.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -192,17 +181,6 @@
       "termBoost": 3
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures",
-      "link": "https://bitcoinmagazine.com/news/coinbase-gives-million-quantum-resistant",
-      "desc": "Bitcoin Magazine Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures Coinbase (COIN) announced Monday that it will provide $1 million in funding and engineering support to Localhost Research, a nonprofit focused on developing quantum-resistant digital signatures for Bitcoin. This post Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-07T21:10:16.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
@@ -212,6 +190,106 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Unlock DAO Takeover Drained USDC From Eight Wallets",
+      "link": "https://thedefiant.io/news/hacks/unlock-dao-takeover-drained-usdc-from-eight-wallets",
+      "desc": "Sandworm Labs found that 83 wallets still had open USDC approvals to Unlock membership contracts on Base as of Dec. 7 and urged users to revoke them.",
+      "date": "2026-12-08T20:08:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Published UK Sandbox Go-Live Notices Don’t Name Circle’s USDC or EURC",
+      "link": "https://thedefiant.io/converge/regulation/published-uk-sandbox-go-live-notices-don-t-name-circle-s-usdc-or-eurc",
+      "desc": "The Treasury says firms will be able to use stablecoins for sandbox settlement from 2027. Depositories must seek permission for specific tokens.",
+      "date": "2026-12-08T19:45:58.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+      "link": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+      "desc": "The DOL unveiled the rule outlining steps 401(k) plan managers should take when considering incorporating alternative assets.",
+      "date": "2026-12-08T19:38:12.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
+      "date": "2026-12-08T19:36:24.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+      "link": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+      "desc": "Anthropic has banned the use of its Claude models to develop new or improved methods to break widely used cryptography.",
+      "date": "2026-12-08T19:14:01.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "economist",
+      "sourceName": "THE ECONOMIST",
+      "title": "Is Bitcoin dead, for real this time?",
+      "link": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+      "desc": "A cryptography breakthrough would be the final nail in the coffin",
+      "date": "2026-12-08T19:02:14.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "SEC Official Focuses on Who Controls DeFi Lending Pools",
+      "link": "https://thedefiant.io/news/regulation/sec-official-focuses-on-who-controls-defi-lending-pools",
+      "desc": "Sebastian Gomez Abero questioned whether pools no one can change or direct create investment contracts. His remarks are not SEC guidance.",
+      "date": "2026-12-08T19:01:33.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin Futures Open Interest Above Pre-Crash Level in BTC",
+      "link": "https://thedefiant.io/news/markets/bitcoin-futures-open-interest-above-pre-crash-level-in-btc",
+      "desc": "Glassnode’s BTC-based measure was about 9% above its pre-crash baseline near day four, versus a median 16% drop in the six earlier crashes it studied.",
+      "date": "2026-12-08T18:29:18.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Local Stablecoins Are Next: Ripio CEO on Free Ramps, DeFi and On-Chain FX",
+      "link": "https://thedefiant.io/converge/podcast/local-stablecoins-are-next-ripio-ceo-on-free-ramps-defi-and-on-chain-fx",
+      "desc": "Over 99% of stablecoins are pegged to the dollar. So why is one of Latin America's oldest crypto companies putting pesos and reais on-chain? Ripio co-founder and CEO Sebastián Serrano joins Converge to explain wFIAT, a suite of six local-currency stablecoins covering Argentina, Brazil, Mexico,",
+      "date": "2026-12-08T18:18:32.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+      "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
+      "date": "2026-12-08T18:14:25.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -326,6 +404,16 @@
       "link": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
       "desc": "Bitcoin Magazine Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets The Labor Department finalized a rule easing 401(k) access to cryptocurrency and private assets, protecting fiduciaries who follow a rigorous investment-selection process. This post Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-08T15:35:47.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "BlindPay adds Visa and Mastercard card payments for stablecoin funding",
+      "link": "https://www.finextra.com/pressarticle/111897/blindpay-adds-visa-and-mastercard-card-payments-for-stablecoin-funding?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "BlindPay, a B2B global payments infrastructure company built on stablecoins, today announced the launch of Card payments, enabling fintechs, wallets and payment platforms to offer Visa and Mastercard debit and credit card funding.",
+      "date": "2026-12-08T15:24:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -486,26 +574,6 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "DPT Pay lunches virtual Visa card that lets customers spend USDT and USDC",
-      "link": "https://www.finextra.com/pressarticle/111886/dpt-pay-lunches-virtual-visa-card-that-lets-customers-spend-usdt-and-usdc?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "DPT Pay offers a US dollar-denominated virtual Visa card that lets eligible customers pay from their USDT or USDC balance. The Oxygen card can be used online at merchants that accept Visa and added to Apple Pay or Google Pay for contactless payments where supported.",
-      "date": "2026-12-08T13:24:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Overchain lands FCA registration to expand stabelcoin services",
-      "link": "https://www.finextra.com/pressarticle/111885/overchain-lands-fca-registration-to-expand-stabelcoin-services?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Overchain Limited, the UK entity of Overchain, today announced that it is officially registered by the Financial Conduct Authority (FCA) as a crypto asset business under the Money Laundering Regulations (MLRs).",
-      "date": "2026-12-08T13:23:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "US Spot Bitcoin ETF Paper Losses Top $30B, Glassnode Says",
@@ -546,16 +614,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Tornado Cash Sees $51 Million Net Outflow After BN254 Warning",
-      "link": "https://thedefiant.io/news/security/tornado-cash-sees-51-million-net-outflow-after-bn254-warning",
-      "desc": "The Ethereum Foundation urged Tornado Cash users to withdraw over the coming weeks, but said Ethereum’s base network and funds in ordinary wallets were unaffected.",
-      "date": "2026-12-08T12:35:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
@@ -588,16 +646,6 @@
       "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.",
       "date": "2026-12-08T10:31:57.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "EU Proposal Targets KuCoin; Austria Bars EU Unit From Operating",
-      "link": "https://thedefiant.io/news/regulation/eu-proposal-targets-kucoin-austria-bars-eu-unit-from-operating",
-      "desc": "The proposed transaction ban, reported by Reuters, needs unanimous backing from EU member states. Austria’s separate order took immediate effect.",
-      "date": "2026-12-08T10:03:17.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -702,16 +750,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
-      "link": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
-      "desc": "The recent slump in crypto prices is unlikely to put pressure on Congress to pass the Clarity Act, according to investment bank TD Cowen.",
-      "date": "2026-12-07T20:41:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
@@ -738,16 +776,6 @@
       "link": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027.",
       "date": "2026-12-07T13:51:07.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-      "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.",
-      "date": "2026-12-07T13:29:45.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
