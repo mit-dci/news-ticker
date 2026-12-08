@@ -1,13 +1,46 @@
 {
-  "generatedAt": "2026-12-07T22:10:44.556Z",
+  "generatedAt": "2026-12-08T00:28:15.888Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 249,
+  "filteredOut": 247,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 9,
+  "dupsMerged": 8,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Zcash Labs Expects Public Test of Post-Quantum Addresses",
+      "link": "https://thedefiant.io/news/blockchains/zcash-labs-expects-public-test-of-post-quantum-addresses",
+      "desc": "The test would let wallet developers try a new way to authorize public ZEC payments. Tyler Winklevoss predicts the new transparent addresses will go live on mainnet next week, but the upgrade draft sets no activation block.",
+      "date": "2026-12-08T00:02:14.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin Developers Unveil Post-Quantum Upgrade Design",
+      "link": "https://thedefiant.io/news/security/bitcoin-developers-unveil-post-quantum-upgrade-design",
+      "desc": "The design pairs a hash-based fallback with an optional elliptic-curve spending path. The January target is for drafts, not activation.",
+      "date": "2026-12-07T23:21:19.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate",
+      "link": "https://bitcoinmagazine.com/videos/satoshis-fortune-bitcoins-post-quantum-debate",
+      "desc": "▶Bitcoin Magazine Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate About 1. This post Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-07T22:30:35.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
@@ -161,6 +194,66 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Anthropic Mathematician Claims Claude-Aided Proofs",
+      "link": "https://thedefiant.io/frontier/ai/anthropic-mathematician-claims-claude-aided-proofs",
+      "desc": "Levent Alpöge says he and a colleague used Claude to tackle the abc conjecture and other problems. AlphaXiv says the linked files contain theorem statements, not full proofs.",
+      "date": "2026-12-08T00:26:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot",
+      "link": "https://bitcoinmagazine.com/videos/danielle-dimartino-booth-freezing-credit-could-force-a-2019-style-fed-pivot",
+      "desc": "▶Bitcoin Magazine Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot Former Fed insider Danielle DiMartino Booth says the most important headline for Fed policymakers right now is that \"it looks like the credit markets are freezing. This post Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-07T23:30:08.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Cosmos Labs Urges Chains to Restrict Contract Uploads",
+      "link": "https://thedefiant.io/news/security/cosmos-labs-urges-chains-to-restrict-contract-uploads",
+      "desc": "A Cosmos Hub draft would restore an allowlist for new CosmWasm code while keeping existing contracts running.",
+      "date": "2026-12-07T22:34:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+      "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+      "desc": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
+      "date": "2026-12-07T22:31:03.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bitcoin treasury firms split on strategy amid market downturn",
+      "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
+      "date": "2026-12-07T22:18:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+      "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits.",
+      "date": "2026-12-07T22:05:31.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "wsj",
@@ -423,56 +516,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "ICE Files to Allow USDC Margin for Select Crypto Futures",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/ice-files-to-allow-usdc-margin-for-select-crypto-futures",
-      "desc": "Futures brokers could take Circle’s stablecoin from customers, but would have to discount its value and hold it with a regulated custodian.",
-      "date": "2026-12-07T15:03:44.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Cohere Releases Open-Weight Transcribe 2.0 and Nano",
-      "link": "https://thedefiant.io/frontier/ai/cohere-releases-open-weight-transcribe-2-0-and-nano",
-      "desc": "The new models can run without a hosted service. In Cohere’s tests, both beat ElevenLabs on distant-mic recordings but trailed it and Microsoft when speakers switched languages.",
-      "date": "2026-12-07T15:03:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aikido Urges Pause on Updates to Vault and Affected Terraform Providers",
-      "link": "https://thedefiant.io/frontier/technology/aikido-urges-pause-on-updates-to-vault-and-affected-terraform-providers",
-      "desc": "The security firm says HashiCorp’s release-signing credentials may have been exposed on GitHub. Its researchers found no tampered releases.",
-      "date": "2026-12-07T15:03:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "LlamaRisk Proposes Reopening WETH Loans on Aave V3",
-      "link": "https://thedefiant.io/news/defi/llamarisk-proposes-reopening-weth-loans-on-aave-v3",
-      "desc": "The proposed cap would make room for about 90,000 WETH in new loans at Monday’s debt level. It would not add funds for suppliers to withdraw.",
-      "date": "2026-12-07T14:47:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "PancakeSwap Pool Nearly Dry After Reported MSTFinance Exploit",
-      "link": "https://thedefiant.io/news/hacks/pancakeswap-pool-nearly-dry-after-reported-mstfinance-exploit",
-      "desc": "Onchain records show a net outflow of 1.37 million stablecoins in the transaction Blockaid flagged. After further outflows in two later transactions, the pool held about 4,176.",
-      "date": "2026-12-07T14:47:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "finextra",
       "sourceName": "FINEXTRA",
       "title": "Lloyds launches private digital asset wallet for corporate clients",
@@ -483,38 +526,12 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan",
-      "link": "https://bitcoinmagazine.com/news/smarter-web-sells-805-bitcoin-at-44400",
-      "desc": "Bitcoin Magazine Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan The Smarter Web Company (SWC) sold 805 BTC for £27.5 million to repay its Coinbase loan in full, cutting its holdings 28% to 2,100 BTC. This post Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-07T14:30:00.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "date": "2026-12-07T14:10:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot",
-      "link": "https://bitcoinmagazine.com/news/strive-asst-buys-758-bitcoin",
-      "desc": "Bitcoin Magazine Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot Strive bought 758 bitcoin for about $34.6 million, including 667.85 BTC at $44,920 after Friday's crash, lifting its holdings to 44,210 BTC. This post Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-07T13:55:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -595,6 +612,16 @@
       "link": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
       "desc": "Plus, bitcoin’s wild ride.",
       "date": "2026-12-07T11:22:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+      "link": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+      "desc": "The Smarter Web Company sold 805 BTC, reducing its bitcoin holdings by 28%, to fund full repayment of its Coinbase credit facility.",
+      "date": "2026-12-07T11:03:45.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
