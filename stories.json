@@ -1,13 +1,35 @@
 {
-  "generatedAt": "2026-12-08T08:15:12.447Z",
+  "generatedAt": "2026-12-08T10:11:41.259Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 238,
+  "filteredOut": 234,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 8,
+  "dupsMerged": 9,
   "items": [
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+      "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
+      "date": "2026-12-08T10:03:06.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Altitude Maps Post-Quantum Signing for Solana Businesses",
+      "link": "https://thedefiant.io/news/security/altitude-maps-post-quantum-signing-for-solana-businesses",
+      "desc": "Squads says Falcon-512 works in a mainnet test but isn’t available to Altitude customers yet. Solana has a separate March target for backup keys.",
+      "date": "2026-12-08T09:09:04.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "block",
       "sourceName": "THE BLOCK",
@@ -54,7 +76,13 @@
       "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.",
       "date": "2026-12-08T03:22:43.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229"
+        }
+      ],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -230,15 +258,54 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "EU Proposal Targets KuCoin; Austria Bars EU Unit From Operating",
+      "link": "https://thedefiant.io/news/regulation/eu-proposal-targets-kucoin-austria-bars-eu-unit-from-operating",
+      "desc": "The proposed transaction ban, reported by Reuters, needs unanimous backing from EU member states. Austria’s separate order took immediate effect.",
+      "date": "2026-12-08T10:03:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "71% of Big Bank Leaders Prioritize Connecting Digital Money Systems",
+      "link": "https://www.pymnts.com/news/banking/2026/71percent-of-big-bank-leaders-prioritize-connecting-digital-money-systems/",
+      "desc": "The biggest banks appear to have found a promising use for their digital asset budgets in something they’ve been doing for decades and that’s helping different financial institutions move money between one another. That’s one takeaway from “Building the Foundation for Digital Money: How Banks Can Remain at the Center of the Digital Asset Ecosystem,” […] The post 71% of Big Bank Leaders Prioritize Connecting Digital Money Systems appeared first on PYMNTS.com.",
+      "date": "2026-12-08T09:00:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Yuga Wallet Holds 142 Million APE as ApeChain Stays Halted",
+      "link": "https://thedefiant.io/news/hacks/yuga-wallet-holds-142-million-ape-as-apechain-stays-halted",
+      "desc": "The Ethereum wallet holds enough ApeCoin to cover the Dec. 2 bridge loss. Yuga’s CEO is targeting a Tuesday restart, but ApeChain’s NFT staking withdrawals remain blocked.",
+      "date": "2026-12-08T08:46:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+      "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
+      "date": "2026-12-08T08:31:57.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
-      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
-      "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
-      "desc": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
-      "date": "2026-12-06T22:39:01.000Z",
+      "title": "DBS launches tokenized physical gold from as little as 1 gram",
+      "link": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+      "desc": "DBS has launched the Physical Gold Token, becoming the first bank in Singapore to offer tokenized physical gold.",
+      "date": "2026-12-08T08:15:56.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
+      "termBoost": 0
     },
     {
       "source": "finextra",
@@ -563,26 +630,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "CBS Details Nvidia’s Confidential Mellanox Pledge to China",
-      "link": "https://thedefiant.io/frontier/ai/cbs-details-nvidia-s-confidential-mellanox-pledge-to-china",
-      "desc": "Beijing publicly required continued supplies of Nvidia GPU accelerators and Mellanox networking gear but withheld two of the seven conditions it attached to the 2020 deal.",
-      "date": "2026-12-07T17:36:52.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "GitHub’s Copilot Fusion Tops Coding-Agent Benchmark",
-      "link": "https://thedefiant.io/frontier/ai/github-s-copilot-fusion-tops-coding-agent-benchmark",
-      "desc": "At Max effort, GitHub’s model-routing agent averaged $4.13 per task in API costs, about a third of Claude Code running Opus 5.5 at Max.",
-      "date": "2026-12-07T17:23:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
@@ -769,16 +816,6 @@
       "link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The FCA will publish guidance on tokenized versions of existing securities in the first quarter of 2027 and plans to consult on tokenized gold in the first half.",
       "date": "2026-12-07T10:08:30.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
-      "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-      "desc": "The figure was surpassed only by the $2.6 billion in net outflows registered in the final week of February 2025.",
-      "date": "2026-12-07T06:11:51.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
