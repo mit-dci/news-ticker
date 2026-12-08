@@ -1,13 +1,35 @@
 {
-  "generatedAt": "2026-12-08T00:28:15.888Z",
+  "generatedAt": "2026-12-08T02:16:05.146Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 247,
+  "filteredOut": 246,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 8,
+  "dupsMerged": 9,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Chainlink Targets 2027 for Post-Quantum Security Rollout",
+      "link": "https://thedefiant.io/news/security/chainlink-targets-2027-for-post-quantum-security-rollout",
+      "desc": "The oracle network plans to pair existing cryptography with quantum-resistant algorithms. It has started implementation but has not announced a production launch.",
+      "date": "2026-12-08T01:45:02.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Bitcoin Faces Worse Volatility Than FTX Collapse as Quantum Threats Loom",
+      "link": "https://www.pymnts.com/cryptocurrency/2026/bitcoin-faces-worse-volatility-than-ftx-collapse-as-quantum-threats-loom/",
+      "desc": "Bitcoin is even more volatile than it was shortly after the collapse of the FTX exchange in November 2022, CNBC reported Monday (Dec. 7). The 30-day implied volatility of bitcoin topped 140 over the weekend, higher than that seen after FTX’s collapse, according to the report, which cited the Volmex BVIV Index. Volmex Labs Founder […] The post Bitcoin Faces Worse Volatility Than FTX Collapse as Quantum Threats Loom appeared first on PYMNTS.com.",
+      "date": "2026-12-08T01:40:15.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -286,16 +308,6 @@
       "termBoost": 0
     },
     {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Chainalysis Pays $100 Million for Blockchain Firm Gen Labs",
-      "link": "https://www.pymnts.com/blockchain/2026/chainalysis-pays-100-million-for-blockchain-firm-gen-labs/",
-      "desc": "Chainalysis says it has acquired Israeli blockchain infrastructure startup Gen Labs. The deal is designed to help Chainalysis as it tries to offer “defenders a shared view of how adversaries fund, coordinate, and manage cyber operations on-chain,” the company said in announcing the acquisition Monday (Dec. 7). Chainalysis says the deal comes on the heels of its recent […] The post Chainalysis Pays $100 Million for Blockchain Firm Gen Labs appeared first on PYMNTS.com.",
-      "date": "2026-12-07T20:29:54.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Ethereum Foundation Warns Against Relying on BN254",
@@ -496,16 +508,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Mononaut Tallies 17,100 BTC in First Spends of Early Mining Rewards",
-      "link": "https://thedefiant.io/news/blockchains/mononaut-tallies-17-100-btc-in-first-spends-of-early-mining-rewards",
-      "desc": "The Bitcoin developer links 342 spent rewards to one early miner and estimates that another 38, totaling 1,900 BTC, remain unspent.",
-      "date": "2026-12-07T15:21:26.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool",
@@ -702,7 +704,13 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
       "desc": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
       "date": "2026-12-06T17:14:44.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
       "termBoost": 0
     },
     {
