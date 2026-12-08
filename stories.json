@@ -1,14 +1,36 @@
 {
-  "generatedAt": "2026-12-08T16:13:30.639Z",
+  "generatedAt": "2026-12-08T18:15:01.555Z",
   "sourceCount": 18,
   "successCount": 16,
-  "filteredOut": 214,
+  "filteredOut": 216,
   "errors": [
     "COINDESK: COINDESK: HTTP 429",
     "DECRYPT: DECRYPT: HTTP 500"
   ],
   "dupsMerged": 10,
   "items": [
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
+      "desc": "Zcash holders signal support for three measures aimed at mitigating future cryptographic threats.",
+      "date": "2026-12-08T16:35:39.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ethereum Foundation Pushes for Q1 2027 Hegotá Upgrade",
+      "link": "https://thedefiant.io/news/security/ethereum-foundation-pushes-for-q1-2027-hegot-upgrade",
+      "desc": "Hegotá would give users a way to adopt quantum-resistant signatures. A plan to secure validator signatures in the same quarter is still being worked out.",
+      "date": "2026-12-08T16:26:40.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
@@ -115,13 +137,7 @@
       "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
       "desc": "In today's newsletter, Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats; BlackRock, Coinbase and Strategy back Bitcoin's quantum security push; and more.",
       "date": "2026-12-08T05:40:00.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113"
-        }
-      ],
+      "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -198,15 +214,90 @@
       "termBoost": 3
     },
     {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+      "link": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+      "desc": "Proto's initial markets focus on company metrics such as Nvidia's data center revenue and SpaceX's Starlink revenue.",
+      "date": "2026-12-08T18:09:18.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Anthropic Bars Claude Use to Develop New or Improved Attacks on Widely Used Cryptography",
+      "link": "https://thedefiant.io/frontier/ai/anthropic-bars-claude-use-to-develop-new-or-improved-attacks-on-widely-used-cryptography",
+      "desc": "The rule took effect Dec. 8. It still allows users to study published work, implement cryptography and design new schemes, provided they aren’t using Claude for the purposes the rule prohibits.",
+      "date": "2026-12-08T17:45:08.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Google Launches Nano Banana 3 With Editable Layers",
+      "link": "https://thedefiant.io/frontier/ai/google-launches-nano-banana-3-with-editable-layers",
+      "desc": "A standard 1K image costs about $0.034 via the Gemini for business API, matching Nano Banana 2.1. Google Cloud bills each layer in a layered output as a separate image.",
+      "date": "2026-12-08T17:16:53.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
-      "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
-      "link": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued.",
-      "date": "2026-12-07T10:36:57.000Z",
+      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+      "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
+      "date": "2026-12-08T17:01:59.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin Closes Below Average Cost for First Time Since 2023",
+      "link": "https://thedefiant.io/news/markets/bitcoin-closes-below-average-cost-for-first-time-since-2023",
+      "desc": "Glassnode tallied a record $16.4 billion in seven-day realized losses, but the hit was less than half as large as in June 2022 relative to bitcoin’s aggregate cost basis.",
+      "date": "2026-12-08T16:56:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Meta’s Muse Ember 1.1 Drops the Long-Prompt Surcharge",
+      "link": "https://thedefiant.io/frontier/ai/meta-s-muse-ember-1-1-drops-the-long-prompt-surcharge",
+      "desc": "After the free API period, Ember 1.1’s uncached input and output list rates will be 30% below Ember 1.0’s base rates. Meta says the new model costs roughly half as much per task on a benchmark.",
+      "date": "2026-12-08T16:25:29.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+      "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The US SEC’s proposed rules could make it easier for traditional financial firms to offer crypto services.",
+      "date": "2026-12-08T16:18:59.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+      "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+      "desc": "The SEC proposed extending broker-dealer financial responsibility rules to crypto, with a 20% haircut test for crypto commodities and 2% for payment stablecoins.",
+      "date": "2026-12-08T16:18:00.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/converge/regulation/sec-proposes-crypto-custody-rules-for-broker-dealers"
+        }
+      ],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -215,16 +306,6 @@
       "link": "https://thedefiant.io/frontier/ai/kimi-k3-1-pro-rivals-claude-mythos-5-in-uk-cyber-tests",
       "desc": "Neither model finished the hardest simulation. The UK institute says Kimi’s release fits its July estimate of a four-to-seven-month lag for leading open-weight models on cyber tasks.",
       "date": "2026-12-08T16:11:31.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "SEC Proposes Crypto Custody Rules for Broker-Dealers",
-      "link": "https://thedefiant.io/converge/regulation/sec-proposes-crypto-custody-rules-for-broker-dealers",
-      "desc": "The plan would add safeguards for customer crypto that isn’t a security and spell out how brokers account for digital assets in their capital and records.",
-      "date": "2026-12-08T15:49:33.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -521,26 +602,6 @@
       "termBoost": 0
     },
     {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "71% of Big Bank Leaders Prioritize Connecting Digital Money Systems",
-      "link": "https://www.pymnts.com/news/banking/2026/71percent-of-big-bank-leaders-prioritize-connecting-digital-money-systems/",
-      "desc": "The biggest banks appear to have found a promising use for their digital asset budgets in something they’ve been doing for decades and that’s helping different financial institutions move money between one another. That’s one takeaway from “Building the Foundation for Digital Money: How Banks Can Remain at the Center of the Digital Asset Ecosystem,” […] The post 71% of Big Bank Leaders Prioritize Connecting Digital Money Systems appeared first on PYMNTS.com.",
-      "date": "2026-12-08T09:00:30.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Yuga Wallet Holds 142 Million APE as ApeChain Stays Halted",
-      "link": "https://thedefiant.io/news/hacks/yuga-wallet-holds-142-million-ape-as-apechain-stays-halted",
-      "desc": "The Ethereum wallet holds enough ApeCoin to cover the Dec. 2 bridge loss. Yuga’s CEO is targeting a Tuesday restart, but ApeChain’s NFT staking withdrawals remain blocked.",
-      "date": "2026-12-08T08:46:50.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
@@ -581,36 +642,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets",
-      "link": "https://thedefiant.io/converge/regulation/fasb-draft-would-keep-some-loaned-crypto-on-balance-sheets",
-      "desc": "For qualifying loans, fair value would reflect the risk that borrowers won’t meet their obligations. The draft would also extend fair-value accounting to certain wrapped and receipt tokens.",
-      "date": "2026-12-08T07:14:47.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Polygon Moves Salvador Mainnet Fork Target to Dec. 14",
-      "link": "https://thedefiant.io/news/blockchains/polygon-moves-salvador-mainnet-fork-target-to-dec-14",
-      "desc": "Mainnet nodes running beta builds would split off at the old fork block. Salvador lets anyone trigger the return of native POL from five blocked addresses.",
-      "date": "2026-12-08T06:02:47.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "DBS Brings Tokenized Gold to Singapore Retail Investors",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/dbs-brings-tokenized-gold-to-singapore-retail-investors",
-      "desc": "The minimum purchase is one gram of gold held in a DBS vault. The bank is still working on letting customers redeem tokens for bullion.",
-      "date": "2026-12-08T06:01:51.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "ft",
       "sourceName": "FINANCIAL TIMES",
       "title": "Caribbean island ‘ignored’ critical report on law enabling libertarian enclave",
@@ -627,36 +658,6 @@
       "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
       "date": "2026-12-08T04:57:35.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Fluid Restores Smart Debt Swaps After Security Pause",
-      "link": "https://thedefiant.io/news/security/fluid-restores-smart-debt-swaps-after-security-pause",
-      "desc": "The fix went live on Ethereum about seven hours before Fluid’s announcement. Smart Debt borrowers can again earn swap fees to offset interest.",
-      "date": "2026-12-08T04:43:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "DeFi’s Total Value Locked Falls Below $60 Billion",
-      "link": "https://thedefiant.io/news/defi/defi-s-total-value-locked-falls-below-60-billion",
-      "desc": "DefiLlama’s daily data show a nearly 65% drop from the October 2025 high. That’s a decline in dollar value, not a measure of withdrawals.",
-      "date": "2026-12-08T04:36:54.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Forward Industries Says It Isn’t Selling Deposited SOL",
-      "link": "https://thedefiant.io/news/markets/forward-industries-says-it-isn-t-selling-deposited-sol",
-      "desc": "About 636,000 SOL moved between wallets Arkham labels as Forward custody and a FalconX deposit address. The transfer was equivalent to roughly 7.3% of Forward’s Nov. 9 holdings.",
-      "date": "2026-12-08T02:59:42.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -717,26 +718,6 @@
       "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weekends.",
       "date": "2026-12-07T16:52:29.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
-      "link": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
-      "desc": "Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BTC once the purchase settles.",
-      "date": "2026-12-07T16:30:15.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
-      "desc": "Elon Musk said Bitcoin had time to upgrade its cryptography and forecast \"universal epic income\" within five to 10 years.",
-      "date": "2026-12-07T15:38:54.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
