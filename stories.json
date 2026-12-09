@@ -1,13 +1,57 @@
 {
-  "generatedAt": "2026-12-09T14:14:14.199Z",
+  "generatedAt": "2026-12-09T16:14:44.569Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 223,
+  "filteredOut": 222,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 7,
+  "dupsMerged": 8,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ethereum Developers Weigh Faster Post-Quantum Upgrade",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-developers-weigh-faster-post-quantum-upgrade",
+      "desc": "A Dec. 8 working group backed prototyping a faster way to replace validator signatures, not a date for activating it on Ethereum’s main network.",
+      "date": "2026-12-09T15:53:37.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown",
+      "link": "https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown",
+      "desc": "▶Bitcoin Magazine Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown Finney Foundation Executive Director Conner Brown says Bitcoin is closer to a quantum fix than people think. This post Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-09T15:00:34.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Tempo Users Can Now Swap Keys Without Moving Funds",
+      "link": "https://thedefiant.io/news/blockchains/tempo-users-can-now-swap-keys-without-moving-funds",
+      "desc": "Configurable accounts are live on mainnet. Tempo plans to add its first quantum-resistant signing keys in early January.",
+      "date": "2026-12-09T14:56:07.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
+      "date": "2026-12-09T14:16:46.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "block",
       "sourceName": "THE BLOCK",
@@ -15,7 +59,13 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
       "desc": "Decentralization Research Center lands 2027 funding from EF and Bitmine as post-quantum security concerns mount on Ethereum.",
       "date": "2026-12-09T14:00:00.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -119,17 +169,6 @@
       "termBoost": 3
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground",
-      "link": "https://bitcoinmagazine.com/videos/jordi-visser-bitcoin-crypto-are-the-quantum-high-ground",
-      "desc": "▶Bitcoin Magazine Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground Quantum fear won't stay with Bitcoin. This post Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-12-08T19:18:13.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
@@ -196,15 +235,104 @@
       "termBoost": 3
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-      "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
-      "date": "2026-12-08T05:57:10.000Z",
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Google Previews Gemini Minis, Starting With Team Agents",
+      "link": "https://thedefiant.io/frontier/ai/google-previews-gemini-minis-starting-with-team-agents",
+      "desc": "The custom assistants can take on recurring jobs. Team minis get their own Workspace accounts and start without access to private data.",
+      "date": "2026-12-09T16:08:09.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+      "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+      "desc": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000.",
+      "date": "2026-12-09T15:56:52.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "FedNow to Support US Leg of Some Cross-Border Payments",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/fednow-to-support-us-leg-of-some-cross-border-payments",
+      "desc": "Starting Jan. 4, 2027, banks and credit unions that opt in can use FedNow for the domestic portion of certain transfers. Correspondent banks still handle the overseas leg.",
+      "date": "2026-12-09T15:56:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Brain Implant Startup Kaon Launches With $265 Million",
+      "link": "https://thedefiant.io/frontier/technology/brain-implant-startup-kaon-launches-with-265-million",
+      "desc": "Backed by a16z and UC Investments, the startup wants to turn UCSF’s speech-decoding research into an implant people can use in daily life.",
+      "date": "2026-12-09T15:55:47.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Anchorage Digital to issue ADI Foundation stablecoin",
+      "link": "https://www.finextra.com/pressarticle/111916/anchorage-digital-to-issue-adi-foundation-stablecoin?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Anchorage Digital, home to America’s first federally chartered digital asset bank, and ADI Foundation today announced a partnership under which Anchorage Digital will issue adiUSD, a U.S. dollar payment stablecoin designed to meet the requirements of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act, available on ADI Chain.",
+      "date": "2026-12-09T15:45:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "ECB president Lagarde says digital euro accounts will be capped at €3000",
+      "link": "https://www.finextra.com/newsarticle/48878/ecb-president-lagarde-says-digital-euro-accounts-will-be-capped-at-3000?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "European Central Bank president Christine Lagarde has moved to allay bank fears about the impact of a digital euro on deposits, saying that the amount that anyone could hold in their digital wallet will be capped at around €3000.",
+      "date": "2026-12-09T15:25:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin Trades Above $50,000 on Coinbase After Friday’s Slide",
+      "link": "https://thedefiant.io/news/markets/bitcoin-trades-above-50-000-on-coinbase-after-friday-s-slide",
+      "desc": "Bitcoin rebounded about 20% from Friday’s Coinbase low, but slipped below $50,000 again before recovering. US spot bitcoin ETFs took in $418.2 million Tuesday.",
+      "date": "2026-12-09T14:54:01.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "stUSDS Holder Urges Sky to Liquidate Six Vaults",
+      "link": "https://thedefiant.io/news/defi/stusds-holder-urges-sky-to-liquidate-six-vaults",
+      "desc": "The six SKY-backed loans owe about 2.37 million USDS and fall below Sky’s collateral threshold at its capped price. The auction contract is still paused.",
+      "date": "2026-12-09T14:35:35.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Rivian Sets December Start for Hands-Free Route Driving",
+      "link": "https://thedefiant.io/frontier/technology/rivian-sets-december-start-for-hands-free-route-driving",
+      "desc": "Selected California and Florida owners of the second-generation R1 or the R2 get first access. Drivers must still watch the road.",
+      "date": "2026-12-09T14:31:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000",
+      "desc": "Bitcoin Magazine Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below The bitcoin price rose to $49,892 so far on Wednesday, its highest since it broke below $50,000 on Friday, as spot bitcoin ETFs posted their biggest inflow since Oct. 21. This post Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-09T14:19:31.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -528,42 +656,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Marvell CEO Defends Lumentum Deal as Shares Lag Chip ETF",
-      "link": "https://thedefiant.io/frontier/markets/marvell-ceo-defends-lumentum-deal-as-shares-lag-chip-etf",
-      "desc": "Marvell fell 25.3% from the last close before the November announcement through Dec. 8, versus 16.7% for a semiconductor ETF. The decline also cut the value of its all-stock offer.",
-      "date": "2026-12-09T00:58:34.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinops",
       "sourceName": "BITCOIN OPTECH",
       "title": "Bitcoin Optech Newsletter #434 Recap Podcast",
       "link": "https://bitcoinops.org/en/podcast/2026/12/08/",
       "desc": "Mark “Murch” Erhardt, Gustavo Flores Echaiz, and Mike Schmidt are joined by Henri Lieutaud, Abubakar Sadiq Ismail, Kamilla Nazirkhanova, and Brandon Black to discuss Newsletter #434.",
       "date": "2026-12-08T00:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Nvidia’s Teter and Huang Differ on Export Control Roles",
-      "link": "https://thedefiant.io/frontier/ai/nvidia-s-teter-and-huang-differ-on-export-control-roles",
-      "desc": "Tim Teter told House investigators he was unaware of Nvidia conducting post-shipment checks on H200 chips sent to China. He also described what prompted the Megaspeed sales block.",
-      "date": "2026-12-08T23:49:32.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Fluid’s USDC Lite Vault Runs Short of Withdrawal Funds",
-      "link": "https://thedefiant.io/news/defi/fluid-s-usdc-lite-vault-runs-short-of-withdrawal-funds",
-      "desc": "Fluid’s interface showed just 0.47 USDC available to withdraw from the $29.5 million vault. Founder and CEO Samyak Jain said Fluid would unwind positions over days and weeks.",
-      "date": "2026-12-08T23:36:36.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -598,16 +696,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "GameStop Reports No Bitcoin at End of Third Quarter",
-      "link": "https://thedefiant.io/converge/cefi/gamestop-reports-no-bitcoin-at-end-of-third-quarter",
-      "desc": "The retailer sold about 3,858 bitcoin for $328.7 million and delivered another 864 to settle options. Its investment policy still allows it to buy bitcoin.",
-      "date": "2026-12-08T22:20:49.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
@@ -618,52 +706,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "S&P Gives First DeFi Vault Risk Grade to Steakhouse",
-      "link": "https://thedefiant.io/converge/defi/s-p-gives-first-defi-vault-risk-grade-to-steakhouse",
-      "desc": "Steakhouse’s Prime USDC vault received a BBB(v), an assessment of depositors’ risk of loss, not a credit rating.",
-      "date": "2026-12-08T21:58:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Wealthsimple Picks Tempo for Canadian-Dollar Stablecoin",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/wealthsimple-picks-tempo-for-canadian-dollar-stablecoin",
-      "desc": "Clients can buy Tetra Trust’s CADD directly with Canadian dollars and send it to a compatible external wallet.",
-      "date": "2026-12-08T21:58:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Robinhood Says Crypto Perpetuals Are Live in Its US App",
-      "link": "https://thedefiant.io/news/cefi/robinhood-says-crypto-perpetuals-are-live-in-its-us-app",
-      "desc": "The broker lists the same eight contracts it announced in September, but now shows up to 10x leverage on all eight in the lowest position-size tier.",
-      "date": "2026-12-08T21:58:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
       "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
       "desc": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
       "date": "2026-12-08T21:46:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Figure Markets $192M Bond Backed by Tokenized Auto Loans",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/figure-markets-192m-bond-backed-by-tokenized-auto-loans",
-      "desc": "Bloomberg called Figure’s planned sale a first for the asset-backed debt market. Hastra outlined how Agora’s next securitization would repay an onchain lending pool.",
-      "date": "2026-12-08T21:34:54.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -894,42 +942,12 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-      "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
-      "date": "2026-12-08T08:31:57.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "finextra",
       "sourceName": "FINEXTRA",
       "title": "Digital asset clearing house ClearToken wins BofE authorisation",
       "link": "https://www.finextra.com/newsarticle/48868/digital-asset-clearing-house-cleartoken-wins-bofe-authorisation?utm_medium=rssfinextra&utm_source=finextrafeed",
       "desc": "ClearToken, a London-based clearing house for global digital assets, has become authorised by the Bank of England as the first new central counterparty in over a decade.",
       "date": "2026-12-08T08:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-      "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
-      "date": "2026-12-08T07:43:49.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "ft",
-      "sourceName": "FINANCIAL TIMES",
-      "title": "Caribbean island ‘ignored’ critical report on law enabling libertarian enclave",
-      "link": "https://www.ft.com/content/001e823a-d7a9-4aa7-a57a-1a04679fb9f9?syn-25a6b1a6=1",
-      "desc": "Critics say Nevis is giving away island’s sovereignty to allow luxury development by bitcoin investor",
-      "date": "2026-12-08T05:00:29.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -980,16 +998,6 @@
       "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
       "desc": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash.",
       "date": "2026-12-07T18:16:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Lloyds launches private digital asset wallet for corporate clients",
-      "link": "https://www.finextra.com/newsarticle/48863/lloyds-launches-private-digital-asset-wallet-for-corporate-clients?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Lloyds has launched a digital asset wallet that enables corporate and institutional clients to transfer commercial bank deposits into tokenised deposits on public blockchain.",
-      "date": "2026-12-07T14:38:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
