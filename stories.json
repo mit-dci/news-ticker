@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T22:11:48.158Z",
+  "generatedAt": "2026-12-10T00:32:16.623Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 222,
+  "filteredOut": 224,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 14,
+  "dupsMerged": 13,
   "items": [
     {
       "source": "defiant",
@@ -86,6 +86,23 @@
       "termBoost": 3
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+      "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+      "desc": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.",
+      "date": "2026-12-09T19:28:03.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"
+        }
+      ],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
@@ -105,14 +122,9 @@
       "date": "2026-12-09T17:01:58.000Z",
       "alsoAt": [
         {
-          "source": "DECRYPT",
-          "sourceId": "decrypt",
-          "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps"
-        },
-        {
           "source": "THE BLOCK",
           "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120"
         }
       ],
       "priorityTerm": true,
@@ -202,17 +214,6 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
-      "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
-      "desc": "Strategy CEO told Mizuho a Bitcoin quantum fix could be agreed in weeks, but migrating exchanges and wallets may take until Q2 2027 at best.",
-      "date": "2026-12-08T22:16:53.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
@@ -233,6 +234,56 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
+      "link": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
+      "desc": "▶Bitcoin Magazine Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Has Bitcoin bottomed? This post Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-09T23:48:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Broadridge pilots stock tokenization for employee shareholders",
+      "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
+      "date": "2026-12-09T23:10:25.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Polymarket Lists Perps on Perplexity, Cognition and Anduril",
+      "link": "https://thedefiant.io/news/defi/polymarket-lists-perps-on-perplexity-cognition-and-anduril",
+      "desc": "The cash-settled contracts offer up to 3x leverage without conveying shares. Polymarket bars traders in the US and Canada from placing orders.",
+      "date": "2026-12-09T23:03:08.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-09T22:26:52.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+      "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.",
+      "date": "2026-12-09T22:23:37.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -271,6 +322,16 @@
       "link": "https://thedefiant.io/frontier/ai/nvidia-cuts-jensen-huang-s-base-salary-to-1-after-benefit-deductions",
       "desc": "The reinstated CEO won’t participate in any cash incentive plan through fiscal 2028. He’ll receive no new stock awards in the annual pay review expected in March 2027.",
       "date": "2026-12-09T21:57:47.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages",
+      "link": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
+      "desc": "▶Bitcoin Magazine Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages Last week Cloudflare CEO Matthew Prince posted \"Yes, we were briefed on something. This post Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-09T21:55:13.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -463,13 +524,7 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
       "desc": "On Wednesday, the SEC said it would not recommend charges to the Commission regarding that token, called the Work and Influence token, or WIT.",
       "date": "2026-12-09T18:43:49.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/regulation/sec-staff-issue-no-action-letter-on-fiat-chain-s-wit"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -609,16 +664,6 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October",
-      "link": "https://bitcoinmagazine.com/news/bitcoin-etfs-pull-in-418-million",
-      "desc": "Bitcoin Magazine Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October U.S. spot bitcoin ETFs took in $418.13 million on Tuesday, led by Fidelity's FBTC, extending a two-day inflow streak after a record $6.2 billion November exodus. This post Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-09T13:55:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
@@ -635,16 +680,6 @@
       "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
       "desc": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn.",
       "date": "2026-12-09T13:40:05.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-09T13:24:23.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -785,32 +820,12 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinops",
-      "sourceName": "BITCOIN OPTECH",
-      "title": "Bitcoin Optech Newsletter #434 Recap Podcast",
-      "link": "https://bitcoinops.org/en/podcast/2026/12/08/",
-      "desc": "Mark “Murch” Erhardt, Gustavo Flores Echaiz, and Mike Schmidt are joined by Henri Lieutaud, Abubakar Sadiq Ismail, Kamilla Nazirkhanova, and Brandon Black to discuss Newsletter #434.",
-      "date": "2026-12-08T00:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
       "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
       "date": "2026-12-08T23:35:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
-      "link": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
-      "desc": "Bitcoin Magazine GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost GameStop (GME) sold about 3,858 BTC for $328.7 million and delivered another 864 BTC to settle covered calls last quarter, leaving it with no bitcoin, its 10-Q showed. This post GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-08T23:23:58.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -915,16 +930,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
-      "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later in 2028.",
-      "date": "2026-12-08T14:20:01.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
@@ -951,26 +956,6 @@
       "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
       "desc": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
       "date": "2026-12-08T10:52:16.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Digital asset clearing house ClearToken wins BofE authorisation",
-      "link": "https://www.finextra.com/newsarticle/48868/digital-asset-clearing-house-cleartoken-wins-bofe-authorisation?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "ClearToken, a London-based clearing house for global digital assets, has become authorised by the Bank of England as the first new central counterparty in over a decade.",
-      "date": "2026-12-08T08:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-      "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-      "desc": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
-      "date": "2026-12-07T22:31:03.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
