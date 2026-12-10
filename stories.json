@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2026-12-10T12:19:55.948Z",
+  "generatedAt": "2026-12-10T14:14:38.529Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 228,
+  "filteredOut": 227,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 13,
+  "dupsMerged": 12,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Coinbase Targets January for Bitcoin Quantum Safeguards",
+      "link": "https://thedefiant.io/news/security/coinbase-targets-january-for-bitcoin-quantum-safeguards",
+      "desc": "The exchange expects its safeguards to cover 85% of platform assets by the end of February. It says customers who store assets on Coinbase don’t need to act.",
+      "date": "2026-12-10T13:37:47.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "pymnts",
       "sourceName": "PYMNTS",
@@ -26,17 +37,6 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
       "desc": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
       "date": "2026-12-09T22:20:42.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ethereum Foundation Publishes Post-Quantum Signing Spec",
-      "link": "https://thedefiant.io/news/infrastructure/ethereum-foundation-publishes-post-quantum-signing-spec",
-      "desc": "The leanSPHINCS proposal gives wallet and client developers a design to test ahead of Hegotá. Its signatures are about 27% smaller than those in the version still referenced by draft EIP-8141.",
-      "date": "2026-12-09T21:37:45.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -186,23 +186,6 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
-      "desc": "Decentralization Research Center lands 2027 funding from EF and Bitmine as post-quantum security concerns mount on Ethereum.",
-      "date": "2026-12-09T14:00:00.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
@@ -212,6 +195,172 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "SG Forge Adds Crypto Trading for Institutional Clients",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/sg-forge-adds-crypto-trading-for-institutional-clients",
+      "desc": "The Société Générale unit lets clients trade bitcoin, ether, SOL and two CoinVertible stablecoins through the bank’s SG Markets platform.",
+      "date": "2026-12-10T14:05:19.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "1inch Says New Routing Engine Beat Its Predecessor On 81% Of Swaps",
+      "link": "https://thedefiant.io/news/defi/1inch-says-new-routing-engine-beat-predecessor-on-81-percent-of-swaps",
+      "desc": "Pathfinder v3 has routed every classic swap on 1inch since Nov. 30. The aggregator put out the numbers on Thursday alongside a rebuilt swap screen.",
+      "date": "2026-12-10T14:02:36.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+      "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+      "desc": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows.",
+      "date": "2026-12-10T14:02:20.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Clear Street to Clear Trades for NYSE's Tokenized Stock Venue",
+      "link": "https://thedefiant.io/news/tradfi-and-fintech/clear-street-to-clear-trades-for-nyse-tokenized-stock-venue",
+      "desc": "The capital markets firm says it will settle tokenized equities against stablecoins on an Avalanche-based ledger for an NYSE-affiliated alternative trading system, pending regulatory approval.",
+      "date": "2026-12-10T14:00:00.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "India’s Clearing House Picks Canton for Onchain Settlement",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/india-s-clearing-house-picks-canton-for-onchain-settlement",
+      "desc": "CCIL plans to add the blockchain alongside its existing systems for fixed income, derivatives, foreign exchange and money markets. It has not given a launch date.",
+      "date": "2026-12-10T13:54:13.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Forward Industries Pledges 2.89M SOL for $141.4M in Loans",
+      "link": "https://thedefiant.io/news/markets/forward-industries-pledges-2-89m-sol-for-141-4m-in-loans",
+      "desc": "The interest-free loans paid off $133.1 million in existing debt. In return for downside protection, Forward gives up gains above set prices on the SOL it pledged to Galaxy.",
+      "date": "2026-12-10T13:34:49.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+      "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+      "desc": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
+      "date": "2026-12-10T13:34:20.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Capitec and Mama Money team on cross-border payments",
+      "link": "https://www.finextra.com/pressarticle/111932/capitec-and-mama-money-team-on-cross-border-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "As the festive season gets under way, during peak season for cross-border payments, one of South Africa's largest banks by client volume and a specialist fintech are demonstrating what happens when industries work together to make sending money across borders more affordable.",
+      "date": "2026-12-10T13:31:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-10T13:30:36.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Crypto exchange Luno gets Nigerian authorisation",
+      "link": "https://www.finextra.com/pressarticle/111930/crypto-exchange-luno-gets-nigerian-authorisation?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Luno, the global cryptocurrency platform founded in Africa, has been formally registered and authorised by Nigeria’s Securities and Exchange Commission (SEC) to operate as a Digital Assets Exchange, effective 7 December 2026.",
+      "date": "2026-12-10T13:28:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Crypto Regulation Explained",
+      "link": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
+      "desc": "Crypto Regulation 101 explains how rules apply to digital assets. It covers why regulation matters, how assets are classified, the Howey Test, exchanges and stablecoins, CBDCs, DeFi and NFTs, taxes and compliance, mining policy, and international coordination.",
+      "date": "2026-12-10T13:26:20.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
+      "date": "2026-12-10T13:20:33.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Aleta chooses Pismo to help businesses launch Visa card programmes in Singapore",
+      "link": "https://www.finextra.com/pressarticle/111921/aleta-chooses-pismo-to-help-businesses-launch-visa-card-programmes-in-singapore?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Aleta, an award-winning global payments fintech, has selected Pismo's next-generation, cloud-native technology platform for cards and core banking, to support the next phase of growth for its card-issuing business in Singapore.",
+      "date": "2026-12-10T13:12:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+      "link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery.",
+      "date": "2026-12-10T12:49:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ciena Sets 2027 Revenue Outlook as Optical Sales Rise",
+      "link": "https://thedefiant.io/frontier/infrastructure/ciena-sets-2027-revenue-outlook-as-optical-sales-rise",
+      "desc": "Fiscal fourth-quarter revenue rose 33%, and the networking equipment maker’s board authorized up to $5 billion in share buybacks.",
+      "date": "2026-12-10T12:35:51.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
+      "link": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+      "desc": "The early miner whale appeared to move the bitcoin into a Fidelity custody account, according to onchain analysts.",
+      "date": "2026-12-10T12:31:57.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -370,16 +519,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-10T06:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Tectonic Winds Down, Sets January Repayment Deadline",
@@ -424,17 +563,6 @@
       "date": "2026-12-10T02:34:02.000Z",
       "alsoAt": [],
       "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-      "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
-      "desc": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
-      "date": "2026-12-08T13:18:00.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
     },
     {
       "source": "cointelegraph",
@@ -577,62 +705,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "BoursoBank Plans Direct Crypto Trading in 2027: Report",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/boursobank-plans-direct-crypto-trading-in-2027-report",
-      "desc": "Bitpanda would run the service under the French online bank’s brand and receive a share of trading fees, journalist Grégory Raymond reported.",
-      "date": "2026-12-09T21:18:01.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Yuga Labs Refills ApeChain Bridge With 138 Million APE",
-      "link": "https://thedefiant.io/news/hacks/yuga-labs-refills-apechain-bridge-with-138-million-ape",
-      "desc": "LayerZero recorded APE transfers in both directions between Ethereum and ApeChain. Yuga also reported normal delivery through Relay.",
-      "date": "2026-12-09T21:12:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Waters Wins Steering Vote for House Financial Services Chair",
-      "link": "https://thedefiant.io/news/regulation/waters-wins-steering-vote-for-house-financial-services-chair",
-      "desc": "Maxine Waters prevailed 47–17 over Sean Casten, who remains in contention ahead of Thursday’s full Democratic caucus vote.",
-      "date": "2026-12-09T20:58:33.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "OP Labs Engineer Says He Was Laid Off in Broad Cuts",
-      "link": "https://thedefiant.io/news/people/op-labs-engineer-says-he-was-laid-off-in-broad-cuts",
-      "desc": "Paul Dowman said OP Labs cut about half its staff. Separately, Optimism postponed a proof upgrade meant to shorten withdrawals to Ethereum.",
-      "date": "2026-12-09T20:57:10.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
       "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.",
       "date": "2026-12-09T20:54:53.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Midjourney V9 Adds Live Image Previews and 4K Upscaling",
-      "link": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
-      "desc": "Midjourney says its new image models handle longer prompts and paragraph-length text. The redesigned site is rolling out gradually.",
-      "date": "2026-12-09T20:45:04.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -745,32 +823,12 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs",
-      "link": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638",
-      "desc": "Cboe and Ondo will explore bringing Cboe-listed equities and ETFs on-chain for non-US investors and a possible U.S. tokenized stock venue.",
-      "date": "2026-12-09T16:34:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
       "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
       "date": "2026-12-09T16:27:50.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Anchorage Digital to issue ADI Foundation stablecoin",
-      "link": "https://www.finextra.com/pressarticle/111916/anchorage-digital-to-issue-adi-foundation-stablecoin?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Anchorage Digital, home to America’s first federally chartered digital asset bank, and ADI Foundation today announced a partnership under which Anchorage Digital will issue adiUSD, a U.S. dollar payment stablecoin designed to meet the requirements of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act, available on ADI Chain.",
-      "date": "2026-12-09T15:45:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -785,22 +843,22 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
-      "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
-      "desc": "K33 says bitcoin likely reached its cycle low, with choppy trading the most likely next phase after last week's selloff.",
-      "date": "2026-12-09T13:45:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
       "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
       "desc": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn.",
       "date": "2026-12-09T13:40:05.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria.",
+      "date": "2026-12-09T13:30:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -812,32 +870,6 @@
       "desc": "Kristijan Krstic ran more than 20 fake trading and Bitcoin mining platforms, using false identities and disguises to deceive investors.",
       "date": "2026-12-09T13:23:41.000Z",
       "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Revolut adds regulated future to crypto exchange",
-      "link": "https://www.finextra.com/pressarticle/111910/revolut-adds-regulated-future-to-crypto-exchange?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Revolut, the global financial leader with more than 80 million customers worldwide and over 16 million crypto users, has today announced the launch of futures trading on its standalone cryptocurrency exchange, Revolut X. This is available across eligible markets in the European Economic Area (EEA).",
-      "date": "2026-12-09T13:22:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Broadridge tokenises its shares",
-      "link": "https://www.finextra.com/pressarticle/111909/broadridge-tokenises-its-shares?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Broadridge (NYSE: BR), a global Fintech leader, today announced it has tokenized its own common stock as part of a pilot program.",
-      "date": "2026-12-09T13:19:00.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597"
-        }
-      ],
       "termBoost": 0
     },
     {
@@ -877,16 +909,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
       "date": "2026-12-09T08:20:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
-      "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million.",
-      "date": "2026-12-09T03:20:41.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -937,16 +959,6 @@
       "link": "https://www.finextra.com/newsarticle/48871/payward-secure-conditional-approval-for-national-trust-bank-charter?utm_medium=rssfinextra&utm_source=finextrafeed",
       "desc": "Payward, the parent company of crypto exchange Kraken, has been granted conditional approval from the Office of the Comptroller of the Currency to charter a digital assets-focused national bank.",
       "date": "2026-12-08T14:55:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
-      "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
-      "desc": "The self-custodial wallet is tapping MoonPay's rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-bearing stablecoin balance.",
-      "date": "2026-12-08T14:01:02.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
