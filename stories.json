@@ -1,13 +1,57 @@
 {
-  "generatedAt": "2026-12-10T18:15:28.387Z",
+  "generatedAt": "2026-12-10T20:11:53.232Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 227,
+  "filteredOut": 226,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 9,
   "items": [
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+      "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
+      "date": "2026-12-10T19:01:26.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin Developers Submit Post-Quantum Signature Draft",
+      "link": "https://thedefiant.io/news/security/bitcoin-developers-submit-post-quantum-signature-draft",
+      "desc": "The SHRINCS draft gives developers two ways to sign with the same key. It does not propose activating the scheme on Bitcoin.",
+      "date": "2026-12-10T18:42:14.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+      "desc": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
+      "date": "2026-12-10T18:41:19.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+      "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+      "desc": "The retiring \"Bitcoin Senator\" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's nearly out of time to pass it.",
+      "date": "2026-12-10T18:36:04.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "block",
       "sourceName": "THE BLOCK",
@@ -48,7 +92,13 @@
       "link": "https://bitcoinmagazine.com/news/coinbase-targets-jan-19-to-make-all",
       "desc": "Bitcoin Magazine Coinbase Targets Jan. 19 to Make All Its Stored Bitcoin Quantum-Resistant as Exchanges Move Wallets Coinbase said 85% of all assets it stores would be resistant by the end of February and warned that large moves from its known wallets are part of the upgrade. This post Coinbase Targets Jan. 19 to Make All Its Stored Bitcoin Quantum-Resistant as Exchanges Move Wallets first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-10T14:24:51.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "DECRYPT",
+          "sourceId": "decrypt",
+          "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
+        }
+      ],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -97,30 +147,13 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
-      "link": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
-      "desc": "BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.",
-      "date": "2026-12-09T19:41:09.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
       "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
       "desc": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.",
       "date": "2026-12-09T19:28:03.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"
-        }
-      ],
+      "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -156,6 +189,92 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "EU Lawmakers Back Digital Euro and Mandate Cash Acceptance",
+      "link": "https://www.pymnts.com/cbdc/2026/eu-lawmakers-back-digital-euro-and-mandate-cash-acceptance/",
+      "desc": "A digital euro is another step closer to be implemented after the European Council and the European Parliament reached an agreement, according to a pair of Thursday (Dec. 10) press releases from the organizations. The agreement covers the creation of a digital euro as well as safeguards for the role of cash in the European Union, according to a […] The post EU Lawmakers Back Digital Euro and Mandate Cash Acceptance appeared first on PYMNTS.com.",
+      "date": "2026-12-10T20:06:13.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Coinbase Raises Bitcoin-Backed Loan Cap to $15 Million",
+      "link": "https://thedefiant.io/news/defi/coinbase-raises-bitcoin-backed-loan-cap-to-15-million",
+      "desc": "The exchange also confirmed Canadian access to its Morpho-powered USDC loans, which reached the UK in April.",
+      "date": "2026-12-10T19:20:31.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "EU Strikes Digital Euro Deal and Moves to Protect Cash",
+      "link": "https://www.pymnts.com/legal/2026/eu-strikes-digital-euro-deal-and-moves-to-protect-cash/",
+      "desc": "European Union negotiators reached a deal Thursday (Dec. 10) to establish a digital euro issued by the European Central Bank and require shops to keep accepting euro banknotes and coins. The agreement pairs a new way to pay online and in stores with a ban on “no cash” signs, giving consumers a choice of public […] The post EU Strikes Digital Euro Deal and Moves to Protect Cash appeared first on PYMNTS.com.",
+      "date": "2026-12-10T18:59:12.000Z",
+      "alsoAt": [
+        {
+          "source": "DECRYPT",
+          "sourceId": "decrypt",
+          "url": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+      "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+      "desc": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
+      "date": "2026-12-10T18:57:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Alpha Modus Plans Legal Action Over 3,170 Bitcoin",
+      "link": "https://thedefiant.io/converge/cefi/alpha-modus-plans-legal-action-over-3-170-bitcoin",
+      "desc": "The company says an escrow agent holds the coins in its Singapore subsidiary’s name. Its board removed co-CEO Wenlong Tong on Dec. 8.",
+      "date": "2026-12-10T18:53:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer",
+      "link": "https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer",
+      "desc": "▶Bitcoin Magazine Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer Doomberg says the Fed's latest rate hike is a policy error, and possibly \"theater to provoke the crisis that's needed to print. This post Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-10T18:51:25.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "S&P 500, Nasdaq-100 Down Over 2.5% at 1:15 p.m. ET",
+      "link": "https://thedefiant.io/converge/markets/s-p-500-nasdaq-100-down-over-2-5-at-1-15-p-m-et",
+      "desc": "The Dow fell 2.73% and bitcoin lost 5.3% from Wednesday’s stock-market close to 1:15 p.m. ET Thursday, even as November data showed a drop in monthly consumer prices.",
+      "date": "2026-12-10T18:29:18.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Sovra adds MoneyGram Ramps on Solana to expand cash access",
+      "link": "https://www.finextra.com/pressarticle/111943/sovra-adds-moneygram-ramps-on-solana-to-expand-cash-access?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Sovra, a self-custodial digital wallet built for the Middle East and North Africa (MENA) and its diaspora, today announced an integration with MoneyGram, one of the world’s leading global payments networks, that will enable its users to cash out their stablecoin balance for local currency at participating MoneyGram locations.",
+      "date": "2026-12-10T18:17:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -438,56 +557,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ondo Joins Abu Dhabi’s Onchain Funding-Rate Project",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/ondo-joins-abu-dhabi-s-onchain-funding-rate-project",
-      "desc": "A planned same-day repo would use Ondo’s tokenized Treasury fund as collateral and test OASER as a pricing reference.",
-      "date": "2026-12-10T14:49:41.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Nigeria’s SEC Registers Quidax and Luno as Crypto Exchanges",
-      "link": "https://thedefiant.io/news/regulation/nigeria-s-sec-registers-quidax-and-luno-as-crypto-exchanges",
-      "desc": "Quidax had provisional clearance in 2024. The regulator lists both exchanges as registered on Dec. 8.",
-      "date": "2026-12-10T14:39:16.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Uphold Adds XRP-Backed Loans in Ripple’s RLUSD",
-      "link": "https://thedefiant.io/news/defi/uphold-adds-xrp-backed-loans-in-ripple-s-rlusd",
-      "desc": "The new loans have no fixed due date, unlike Uphold’s existing USD and USDC loans. Borrowers still risk losing collateral if its value falls.",
-      "date": "2026-12-10T14:35:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "TradFi Perps Top Ether’s at $1.1 Trillion in Volume",
-      "link": "https://thedefiant.io/converge/markets/tradfi-perps-top-ether-s-at-1-1-trillion-in-volume",
-      "desc": "Glassnode says only bitcoin perpetuals traded more in November. Binance handled 59% of the volume in contracts tied to traditional assets.",
-      "date": "2026-12-10T14:28:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "US Computer Price Index Posts Record 10.5% Annual Gain",
-      "link": "https://thedefiant.io/frontier/technology/us-computer-price-index-posts-record-10-5-annual-gain",
-      "desc": "The category, which also includes peripherals and smart home assistants, outpaced the 3.7% rise in overall consumer prices through November, even as its index fell 2.5% from October.",
-      "date": "2026-12-10T14:17:35.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "ft",
       "sourceName": "FINANCIAL TIMES",
       "title": "Keeping up with the Kwarteng",
@@ -538,32 +607,12 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Capitec and Mama Money team on cross-border payments",
-      "link": "https://www.finextra.com/pressarticle/111932/capitec-and-mama-money-team-on-cross-border-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "As the festive season gets under way, during peak season for cross-border payments, one of South Africa's largest banks by client volume and a specialist fintech are demonstrating what happens when industries work together to make sending money across borders more affordable.",
-      "date": "2026-12-10T13:31:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "date": "2026-12-10T13:30:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Crypto exchange Luno gets Nigerian authorisation",
-      "link": "https://www.finextra.com/pressarticle/111930/crypto-exchange-luno-gets-nigerian-authorisation?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Luno, the global cryptocurrency platform founded in Africa, has been formally registered and authorised by Nigeria’s Securities and Exchange Commission (SEC) to operate as a Digital Assets Exchange, effective 7 December 2026.",
-      "date": "2026-12-10T13:28:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -604,16 +653,6 @@
       "link": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
       "desc": "The early miner whale appeared to move the bitcoin into a Fidelity custody account, according to onchain analysts.",
       "date": "2026-12-10T12:31:57.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
-      "link": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
-      "desc": "EU lawmakers and member states have agreed on rules for a central bank digital currency, with the ECB expected to run a pilot in 2027.",
-      "date": "2026-12-10T11:41:57.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -780,16 +819,6 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages",
-      "link": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
-      "desc": "▶Bitcoin Magazine Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages Last week Cloudflare CEO Matthew Prince posted \"Yes, we were briefed on something. This post Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-12-09T21:55:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Cypherpunk moves to shore up share price with reverse stock split",
@@ -826,13 +855,7 @@
       "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
       "date": "2026-12-09T18:50:41.000Z",
-      "alsoAt": [
-        {
-          "source": "FINANCIAL TIMES",
-          "sourceId": "ft",
-          "url": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -952,16 +975,6 @@
       "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
       "desc": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
       "date": "2026-12-08T21:46:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "economist",
-      "sourceName": "THE ECONOMIST",
-      "title": "Is Bitcoin dead, for real this time?",
-      "link": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
-      "desc": "A cryptography breakthrough would be the final nail in the coffin",
-      "date": "2026-12-08T19:02:14.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
