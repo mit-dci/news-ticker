@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T08:18:33.539Z",
+  "generatedAt": "2026-12-10T10:14:08.332Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 225,
+  "filteredOut": 226,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 11,
+  "dupsMerged": 12,
   "items": [
     {
       "source": "pymnts",
@@ -214,15 +214,50 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitget Plans ACE Refunds and Delisting After Bridge Hack",
+      "link": "https://thedefiant.io/news/cefi/bitget-plans-ace-refunds-and-delisting-after-bridge-hack",
+      "desc": "Bitget says it will swap eligible pre-hack balances 1:1 and refund eligible later purchases in USDT. Its notice gives two times for the final balance check.",
+      "date": "2026-12-10T10:12:14.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
-      "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
-      "desc": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; and more.",
-      "date": "2026-12-09T05:25:00.000Z",
+      "title": "EU institutions reach digital euro deal, paving way for 2027 pilot",
+      "link": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
+      "desc": "The European Parliament and Council have agreed on a legal framework for the creation of the digital euro.",
+      "date": "2026-12-10T10:09:13.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "EU Council and Parliament reach agreement on digital euro rules",
+      "link": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "EU lawmakers agreed on how digital euro holding limits and payment processing fees will be determined, with formal legislative approval still pending.",
+      "date": "2026-12-10T09:54:53.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
+      "link": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+      "desc": "The bill extends existing tax exemptions for eligible private funds and family offices to profits from qualifying crypto investments.",
+      "date": "2026-12-10T09:37:13.000Z",
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -281,16 +316,6 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
       "desc": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
       "date": "2026-12-10T03:17:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
-      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
-      "date": "2026-12-10T03:03:46.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -412,16 +437,6 @@
       "link": "https://thedefiant.io/frontier/technology/nvidia-files-delayed-10-q-discloses-government-probes",
       "desc": "The chipmaker said the control weaknesses it identified caused no errors in its financial statements, but warned that its review of Taiwan shipments could lead to material penalties.",
       "date": "2026-12-09T22:04:52.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-3e6a4ae0?mod=rss_markets_main",
-      "desc": "Find insight on Apollo’s leadership reshuffle, Bitcoin ETFs and more in the latest Market Talks covering Financial Services.",
-      "date": "2026-12-09T22:04:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -579,16 +594,6 @@
           "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Tether Says USDT Reserve Cushion Is Above $6 Billion",
-      "link": "https://thedefiant.io/news/tokens/tether-says-usdt-reserve-cushion-is-above-6-billion",
-      "desc": "The stablecoin issuer says USDT remains fully backed. Its September attestation showed $191.45 billion in reserve assets.",
-      "date": "2026-12-09T19:27:18.000Z",
-      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -830,16 +835,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
-      "desc": "Tse says Praxis could potentially replace Bitcoin's challenge games in bridges and covenants with a single ordinary transaction.",
-      "date": "2026-12-09T09:01:05.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
@@ -926,16 +921,6 @@
       "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
       "desc": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
       "date": "2026-12-08T17:54:43.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-      "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
-      "date": "2026-12-08T17:01:59.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
