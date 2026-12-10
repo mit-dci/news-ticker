@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T10:14:08.332Z",
+  "generatedAt": "2026-12-10T12:19:55.948Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 226,
+  "filteredOut": 228,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 12,
+  "dupsMerged": 13,
   "items": [
     {
       "source": "pymnts",
@@ -216,6 +216,86 @@
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
+      "title": "EU Weighs Human Final Say on Algorithm-Assisted Firings",
+      "link": "https://thedefiant.io/frontier/regulation/eu-weighs-human-final-say-on-algorithm-assisted-firings",
+      "desc": "The European Commission floated the safeguard in July and penciled in Dec. 15 to present its Quality Jobs Act. It has not formally proposed the firing rule.",
+      "date": "2026-12-10T11:54:40.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+      "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
+      "date": "2026-12-10T11:34:16.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "IBC Eureka Bridge Paused After Ethereum Security Warning",
+      "link": "https://thedefiant.io/news/security/ibc-eureka-bridge-paused-after-ethereum-security-warning",
+      "desc": "The halt covers the app, API and bridge contracts. Cosmos Hub says funds are safe and expects transfers to resume within about a month.",
+      "date": "2026-12-10T11:26:01.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
+      "link": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitwise and CoinShares analysts say longer US stock trading hours cannot match crypto’s settlement speeds, weekend access and onchain liquidity.",
+      "date": "2026-12-10T11:11:15.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia",
+      "link": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
+      "desc": "The partnership will explore new distribution channels for tokenized investment products across the Middle East and Asia.",
+      "date": "2026-12-10T11:02:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "ft",
+      "sourceName": "FINANCIAL TIMES",
+      "title": "Lawsuit claims Kraken aided Belarus in prosecution of dissident",
+      "link": "https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1",
+      "desc": "US crypto exchange allegedly complied with information requests from Minsk that led to conviction in absentia",
+      "date": "2026-12-10T11:00:07.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
+      "link": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
+      "desc": "Upbit said it holds more than 99% of users' digital assets by value in cold wallets disconnected from the internet.",
+      "date": "2026-12-10T10:51:39.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+      "link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+      "desc": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer.",
+      "date": "2026-12-10T10:39:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
       "title": "Bitget Plans ACE Refunds and Delisting After Bridge Hack",
       "link": "https://thedefiant.io/news/cefi/bitget-plans-ace-refunds-and-delisting-after-bridge-hack",
       "desc": "Bitget says it will swap eligible pre-hack balances 1:1 and refund eligible later purchases in USDT. Its notice gives two times for the final balance check.",
@@ -326,7 +406,13 @@
       "link": "https://thedefiant.io/converge/regulation/eu-reaches-deal-on-digital-euro-and-cash-safeguards",
       "desc": "The provisional deal would make basic digital euro services free for consumers and cap certain payment fees. The European Central Bank would still decide whether to issue it.",
       "date": "2026-12-10T02:40:41.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "DECRYPT",
+          "sourceId": "decrypt",
+          "url": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -547,36 +633,6 @@
       "link": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
       "desc": "Midjourney says its new image models handle longer prompts and paragraph-length text. The redesigned site is rolling out gradually.",
       "date": "2026-12-09T20:45:04.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Slips Below $50,000 After Fed Raises Rates",
-      "link": "https://thedefiant.io/news/markets/bitcoin-slips-below-50-000-after-fed-raises-rates",
-      "desc": "Bitcoin fell as much as 4.2% on Coinbase in the hour after the quarter-point hike. Fed officials also raised their median rate projection for the end of 2027.",
-      "date": "2026-12-09T20:17:57.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Anza Says Solana’s Third Rent Cut Is Live on Mainnet",
-      "link": "https://thedefiant.io/news/blockchains/anza-says-solana-s-third-rent-cut-is-live-on-mainnet",
-      "desc": "At the rate Anza reported, the refundable deposit to open a token account is nearly half what it was. Two more cuts are planned.",
-      "date": "2026-12-09T20:00:53.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Compound Committee Proposes Taking Over Execution Of DAO Decisions",
-      "link": "https://thedefiant.io/news/defi/compound-tmc-proposes-taking-over-execution-of-dao-decisions",
-      "desc": "The Treasury Management Committee would hold the admin role on Compound's Timelock with no fixed end date. Proposals passed through the Governor could not be executed during the term.",
-      "date": "2026-12-09T20:00:25.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -805,32 +861,12 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
-      "link": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
-      "desc": "The Senate version of the bill includes markets tied to sports, military actions, and elections in its prediction market definition.",
-      "date": "2026-12-09T10:45:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
       "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
       "desc": "GameStop has offloaded all of its Bitcoin, a quarterly filing shows, ending a treasury bet it began with a $500 million purchase in 2025.",
       "date": "2026-12-09T09:49:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
-      "link": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
-      "desc": "US spot bitcoin ETFs attracted $418 million as Fidelity's and BlackRock's ETFs led the inflows amid bitcoin price volatility.",
-      "date": "2026-12-09T09:16:31.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -855,16 +891,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
-      "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
-      "date": "2026-12-08T23:35:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
@@ -875,42 +901,12 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
-      "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.",
-      "date": "2026-12-08T21:19:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-      "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
-      "date": "2026-12-08T19:36:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "economist",
       "sourceName": "THE ECONOMIST",
-      "title": "Is bitcoin dead, for real this time?",
+      "title": "Is Bitcoin dead, for real this time?",
       "link": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
       "desc": "A cryptography breakthrough would be the final nail in the coffin",
       "date": "2026-12-08T19:02:14.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-      "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
-      "date": "2026-12-08T18:14:25.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -951,26 +947,6 @@
       "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
       "desc": "The self-custodial wallet is tapping MoonPay's rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-bearing stablecoin balance.",
       "date": "2026-12-08T14:01:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
-      "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
-      "desc": "The European Commission says KuCoin has been \"significantly frustrating\" sanctions, a day after Austria's regulator halted its EU operations.",
-      "date": "2026-12-08T11:59:29.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-      "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
-      "desc": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
-      "date": "2026-12-08T10:52:16.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
