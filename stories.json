@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2026-12-10T04:16:33.272Z",
+  "generatedAt": "2026-12-10T06:23:52.850Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 223,
+  "successCount": 16,
+  "filteredOut": 202,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429"
+    "COINDESK: COINDESK: HTTP 429",
+    "FINEXTRA: FINEXTRA: HTTP 403"
   ],
-  "dupsMerged": 13,
+  "dupsMerged": 10,
   "items": [
     {
       "source": "pymnts",
@@ -15,6 +16,17 @@
       "link": "https://www.pymnts.com/cybersecurity/2026/solana-taps-mastercard-and-59-other-firms-to-achieve-post-quantum-security/",
       "desc": "Solana Foundation said Wednesday (Dec. 9) that Mastercard, Kraken, Coinbase, Anchorage Digital and Circle are among the companies that will help it accelerate its progress toward post-quantum security for its blockchain. These companies are among 60 developers, cryptographers, wallet teams, infrastructure providers and institutions that have joined Solana Foundation’s new Solana Post-Quantum Working Group, the […] The post Solana Taps Mastercard and 59 Other Firms to Achieve Post-Quantum Security appeared first on PYMNTS.com.",
       "date": "2026-12-10T02:10:08.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+      "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+      "desc": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
+      "date": "2026-12-09T22:20:42.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -124,7 +136,7 @@
         {
           "source": "THE BLOCK",
           "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120"
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114"
         }
       ],
       "priorityTerm": true,
@@ -212,6 +224,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-10T06:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -331,16 +353,6 @@
       "link": "https://thedefiant.io/news/defi/polymarket-lists-perps-on-perplexity-cognition-and-anduril",
       "desc": "The cash-settled contracts offer up to 3x leverage without conveying shares. Polymarket bars traders in the US and Canada from placing orders.",
       "date": "2026-12-09T23:03:08.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-09T22:26:52.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -673,26 +685,6 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Anchorage Digital to issue ADI Foundation stablecoin",
-      "link": "https://www.finextra.com/pressarticle/111916/anchorage-digital-to-issue-adi-foundation-stablecoin?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Anchorage Digital, home to America’s first federally chartered digital asset bank, and ADI Foundation today announced a partnership under which Anchorage Digital will issue adiUSD, a U.S. dollar payment stablecoin designed to meet the requirements of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act, available on ADI Chain.",
-      "date": "2026-12-09T15:45:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "ECB president Lagarde says digital euro accounts will be capped at €3000",
-      "link": "https://www.finextra.com/newsarticle/48878/ecb-president-lagarde-says-digital-euro-accounts-will-be-capped-at-3000?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "European Central Bank president Christine Lagarde has moved to allay bank fears about the impact of a digital euro on deposits, saying that the amount that anyone could hold in their digital wallet will be capped at around €3000.",
-      "date": "2026-12-09T15:25:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
@@ -723,32 +715,6 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Revolut adds regulated future to crypto exchange",
-      "link": "https://www.finextra.com/pressarticle/111910/revolut-adds-regulated-future-to-crypto-exchange?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Revolut, the global financial leader with more than 80 million customers worldwide and over 16 million crypto users, has today announced the launch of futures trading on its standalone cryptocurrency exchange, Revolut X. This is available across eligible markets in the European Economic Area (EEA).",
-      "date": "2026-12-09T13:22:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Broadridge tokenises its shares",
-      "link": "https://www.finextra.com/pressarticle/111909/broadridge-tokenises-its-shares?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Broadridge (NYSE: BR), a global Fintech leader, today announced it has tokenized its own common stock as part of a pilot program.",
-      "date": "2026-12-09T13:19:00.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
@@ -765,6 +731,16 @@
       "link": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
       "desc": "FATF President Giles Thomson said the watchdog has launched a \"short, sharp review\" of countries yet to implement its crypto standard.",
       "date": "2026-12-09T12:06:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+      "link": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597",
+      "desc": "Broadridge tokenized its own common stock in an employee pilot that preserves shareholder rights, including onchain voting.",
+      "date": "2026-12-09T11:01:37.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -815,16 +791,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
       "date": "2026-12-09T08:20:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
-      "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-      "desc": "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million.",
-      "date": "2026-12-09T04:14:28.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -929,16 +895,6 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Payward secure conditional approval for national trust bank charter",
-      "link": "https://www.finextra.com/newsarticle/48871/payward-secure-conditional-approval-for-national-trust-bank-charter?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Payward, the parent company of crypto exchange Kraken, has been granted conditional approval from the Office of the Comptroller of the Currency to charter a digital assets-focused national bank.",
-      "date": "2026-12-08T14:55:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
@@ -1006,38 +962,6 @@
           "source": "BITCOIN CORE",
           "sourceId": "bitcoincore",
           "url": "https://bitcoincore.org/en/2026/11/20/disclose-orphan-inv-stall/"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "bcannounce",
-      "sourceName": "BTC CORE ANN",
-      "title": "CVE-2025-62859 - Block processing stall via witness malleation",
-      "link": "https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62859/",
-      "desc": "Block processing in Bitcoin Core before versions 29.2 and 30.0 may be stalled by a malicious peer exploiting witness malleation in compact blocks, under some conditions. This issue is considered Medium severity. Details Affected Bitcoin Core versions would clear download state for a compact block following reconstruction, but prior to checking for witness malleation. If that check failed, the node would fallback to requesting the block to the same peer via GETDATA, with a 10 minutes timeout. A malicious peer, when it announces a compact block to a victim first, could leverage this defect to stall the victim’s block processing. If the attacker controlled the victim’s 3 high-bandwidth peers, or if the victim was running with -blocksonly, this could be repeated indefinitely. Attribution Eugene Siegel discovered this issue and responsibly disclosed it. Timeline 2025-04-28 Eugene reports this issue to the Bitcoin Core security list 2025-05-30 Gregory Sanders open PR #32646 to fix this issue 2025-06-30 PR #32646 is merged 2025-09-12 PR #32646 is backported to version 29 2025-10-10 Bitcoin Core 30.0 is released with a fix 2025-10-14 Bitcoin Core 29.2 is released with a fix 2026-10-27 The last vulnerable Bitcoin Core version (29.x) goes end of life 2026-11-10 Public disclosure.",
-      "date": "2026-11-10T05:00:00.000Z",
-      "alsoAt": [
-        {
-          "source": "BITCOIN CORE",
-          "sourceId": "bitcoincore",
-          "url": "https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62859/"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "bcannounce",
-      "sourceName": "BTC CORE ANN",
-      "title": "CVE-2025-62860 - Inbound Tor connections wrongly receive -whitelist permissions",
-      "link": "https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62860/",
-      "desc": "Bitcoin Core before versions 28.3, 29.2 and 30.0 will also include Tor inbound peers in a whitelist configured over an IP range. This issue is considered Medium severity. Details In Bitcoin Core, the IP address of inbound Tor peers is that of the Tor daemon, which usually runs on the same machine or local network. The -whitelist configuration lifts various DoS limits and privacy leak mitigations for trusted peers. Bitcoin Core would whitelist inbound Tor connections if the address of the Tor proxy would match the IP range configured via the -whitelist option. Inbound Tor connections received on an onion bind are never whitelisted in Bitcoin Core 30.0 and all later versions, as well as 28.3 and later minor versions and 29.2 and later minor versions. Nodes that did not set the non-default -whitelist option were never affected. Popular vendors bundled Bitcoin Core with a Tor daemon, and set the -whitelist option to an IP range matching that of the Tor daemon. The -whitelist option was also an operational requirement for client software of Bitcoin Core, which was commonly run alongside a Tor daemon. This led to thousands of reachable mainnet nodes whitelisting all incoming Tor connections. Attribution Martin Zumsande and Antoine Poinsot discovered the issue and responsibly disclosed it. Timeline 2025-09-12 Martin and Antoine report this issue to the Bitcoin Core security team 2025-09-15 Martin opens PR #33395 to stop considering Tor inbound peers when applying whitelist permissions 2025-09-17 Antoine reports this issue to Bitcoin Knots maintainer Luke Dashjr, who acknowledges it on the same day 2025-09-17 PR #33395 is merged and backported to previous releases 2025-09-19 Antoine reports this issue to several software providers affected 2025-10-10 Bitcoin Core 30.0 is released with a fix 2025-10-14 Bitcoin Core 29.2 is released with a fix 2025-10-20 Bitcoin Core 28.3 is released with a fix 2026-10-27 The last vulnerable Bitcoin Core version (29.x) goes end of life 2026-11-10 Public disclosure.",
-      "date": "2026-11-10T05:00:00.000Z",
-      "alsoAt": [
-        {
-          "source": "BITCOIN CORE",
-          "sourceId": "bitcoincore",
-          "url": "https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62860/"
         }
       ],
       "termBoost": 0
