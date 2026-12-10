@@ -1,13 +1,12 @@
 {
-  "generatedAt": "2026-12-10T06:23:52.850Z",
+  "generatedAt": "2026-12-10T08:18:33.539Z",
   "sourceCount": 18,
-  "successCount": 16,
-  "filteredOut": 202,
+  "successCount": 17,
+  "filteredOut": 225,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429",
-    "FINEXTRA: FINEXTRA: HTTP 403"
+    "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 10,
+  "dupsMerged": 11,
   "items": [
     {
       "source": "pymnts",
@@ -224,6 +223,36 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "1inch Says New Router Beats Old One on 81% of Swaps",
+      "link": "https://thedefiant.io/news/defi/1inch-says-new-router-beats-old-one-on-81-percent-of-swaps",
+      "desc": "The aggregator rolled out Pathfinder v3 after testing it against the previous engine on more than 500 million live swap requests, alongside a redesigned swap screen.",
+      "date": "2026-12-10T08:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "AMINA Opens Tokenized Money Market Funds to Bank Clients",
+      "link": "https://thedefiant.io/news/tradfi-and-fintech/amina-opens-tokenized-money-market-funds-to-bank-clients",
+      "desc": "The FINMA-regulated Swiss bank says eligible clients can reach tokenized funds from BlackRock, Franklin Templeton, UBS and WisdomTree, and move some holdings to whitelisted self-hosted wallets.",
+      "date": "2026-12-10T07:30:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Cardano’s Intersect Discloses Member Portal Breach",
+      "link": "https://thedefiant.io/news/security/cardano-s-intersect-discloses-member-portal-breach",
+      "desc": "Intersect says the attacker copied records that included some members’ identity documents and used a calendar invitation to send phishing messages.",
+      "date": "2026-12-10T06:36:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -573,16 +602,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aave Labs Proposes USAT for Up to 80% of App Vault",
-      "link": "https://thedefiant.io/news/defi/aave-labs-proposes-usat-for-up-to-80-of-app-vault",
-      "desc": "The proposal would route consumer savings into Aave V4 lending on Avalanche while keeping Arbitrum as the network that supports withdrawals.",
-      "date": "2026-12-09T19:01:30.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
@@ -685,6 +704,26 @@
       "termBoost": 0
     },
     {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Anchorage Digital to issue ADI Foundation stablecoin",
+      "link": "https://www.finextra.com/pressarticle/111916/anchorage-digital-to-issue-adi-foundation-stablecoin?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Anchorage Digital, home to America’s first federally chartered digital asset bank, and ADI Foundation today announced a partnership under which Anchorage Digital will issue adiUSD, a U.S. dollar payment stablecoin designed to meet the requirements of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act, available on ADI Chain.",
+      "date": "2026-12-09T15:45:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "ECB president Lagarde says digital euro accounts will be capped at €3000",
+      "link": "https://www.finextra.com/newsarticle/48878/ecb-president-lagarde-says-digital-euro-accounts-will-be-capped-at-3000?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "European Central Bank president Christine Lagarde has moved to allay bank fears about the impact of a digital euro on deposits, saying that the amount that anyone could hold in their digital wallet will be capped at around €3000.",
+      "date": "2026-12-09T15:25:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
@@ -715,6 +754,32 @@
       "termBoost": 0
     },
     {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Revolut adds regulated future to crypto exchange",
+      "link": "https://www.finextra.com/pressarticle/111910/revolut-adds-regulated-future-to-crypto-exchange?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Revolut, the global financial leader with more than 80 million customers worldwide and over 16 million crypto users, has today announced the launch of futures trading on its standalone cryptocurrency exchange, Revolut X. This is available across eligible markets in the European Economic Area (EEA).",
+      "date": "2026-12-09T13:22:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Broadridge tokenises its shares",
+      "link": "https://www.finextra.com/pressarticle/111909/broadridge-tokenises-its-shares?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Broadridge (NYSE: BR), a global Fintech leader, today announced it has tokenized its own common stock as part of a pilot program.",
+      "date": "2026-12-09T13:19:00.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
@@ -731,16 +796,6 @@
       "link": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
       "desc": "FATF President Giles Thomson said the watchdog has launched a \"short, sharp review\" of countries yet to implement its crypto standard.",
       "date": "2026-12-09T12:06:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
-      "link": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597",
-      "desc": "Broadridge tokenized its own common stock in an employee pilot that preserves shareholder rights, including onchain voting.",
-      "date": "2026-12-09T11:01:37.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -891,6 +946,16 @@
       "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
       "desc": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
       "date": "2026-12-08T16:17:19.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Payward secure conditional approval for national trust bank charter",
+      "link": "https://www.finextra.com/newsarticle/48871/payward-secure-conditional-approval-for-national-trust-bank-charter?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Payward, the parent company of crypto exchange Kraken, has been granted conditional approval from the Office of the Comptroller of the Currency to charter a digital assets-focused national bank.",
+      "date": "2026-12-08T14:55:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
