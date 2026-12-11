@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T22:12:41.349Z",
+  "generatedAt": "2026-12-11T00:32:14.528Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 227,
+  "filteredOut": 228,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 8,
+  "dupsMerged": 7,
   "items": [
     {
       "source": "bitcoinmag",
@@ -209,13 +209,12 @@
     {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
-      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
-      "date": "2026-12-09T14:16:46.000Z",
+      "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+      "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
+      "date": "2026-12-11T00:11:47.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -285,22 +284,6 @@
       "desc": "The exchange also confirmed Canadian access to its Morpho-powered USDC loans, which reached the UK in April.",
       "date": "2026-12-10T19:20:31.000Z",
       "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "EU Strikes Digital Euro Deal and Moves to Protect Cash",
-      "link": "https://www.pymnts.com/legal/2026/eu-strikes-digital-euro-deal-and-moves-to-protect-cash/",
-      "desc": "European Union negotiators reached a deal Thursday (Dec. 10) to establish a digital euro issued by the European Central Bank and require shops to keep accepting euro banknotes and coins. The agreement pairs a new way to pay online and in stores with a ban on “no cash” signs, giving consumers a choice of public […] The post EU Strikes Digital Euro Deal and Moves to Protect Cash appeared first on PYMNTS.com.",
-      "date": "2026-12-10T18:59:12.000Z",
-      "alsoAt": [
-        {
-          "source": "DECRYPT",
-          "sourceId": "decrypt",
-          "url": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs"
-        }
-      ],
       "termBoost": 0
     },
     {
@@ -690,6 +673,16 @@
       "link": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
       "desc": "The early miner whale appeared to move the bitcoin into a Fidelity custody account, according to onchain analysts.",
       "date": "2026-12-10T12:31:57.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
+      "link": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
+      "desc": "EU lawmakers and member states have agreed on rules for a central bank digital currency, with the ECB expected to run a pilot in 2027.",
+      "date": "2026-12-10T11:41:57.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
