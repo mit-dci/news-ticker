@@ -1,13 +1,46 @@
 {
-  "generatedAt": "2026-12-11T16:14:56.186Z",
+  "generatedAt": "2026-12-11T18:15:46.680Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 229,
+  "filteredOut": 232,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 15,
+  "dupsMerged": 14,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "IBM Sees $30 Billion a Year in Quantum Revenue Potential",
+      "link": "https://thedefiant.io/frontier/technology/ibm-sees-30-billion-a-year-in-quantum-revenue-potential",
+      "desc": "IBM’s nearly $5 billion target for 2030 measures contract signings net of recognized revenue. The company also reaffirmed plans to invest more than $10 billion over five years.",
+      "date": "2026-12-11T18:05:37.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
+      "link": "https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer",
+      "desc": "Bitcoin Magazine Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer Aaron van Wirdum, author of The Genesis Book, says the code for a quantum-safe Bitcoin upgrade could be written and deployed in weeks. This post Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-11T17:30:21.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Over $30 Billion in Bitcoin Left Quantum-Exposed Addresses",
+      "link": "https://thedefiant.io/news/security/over-30-billion-in-bitcoin-left-quantum-exposed-addresses",
+      "desc": "Chainalysis counted more than 610,000 transactions in about a week. The share of bitcoin held at addresses with exposed public keys fell to 33%.",
+      "date": "2026-12-11T16:45:39.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "block",
       "sourceName": "THE BLOCK",
@@ -70,28 +103,6 @@
       "link": "https://thedefiant.io/news/blockchains/bittensor-sets-dec-17-for-post-quantum-key-switch",
       "desc": "Node operators must install v501 before 5 p.m. ET on Dec. 17 to stay in sync. TAO holders don’t have to migrate their wallets.",
       "date": "2026-12-11T10:17:25.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ethereum Developers Cut Hegotá Scope for Quantum Defense",
-      "link": "https://thedefiant.io/news/infrastructure/ethereum-developers-cut-hegot-scope-for-quantum-defense",
-      "desc": "Core developers dropped the anti-censorship feature FOCIL from Hegotá on Dec. 10 and kept two designs for quantum-resistant validator votes open for a later upgrade.",
-      "date": "2026-12-11T07:27:06.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Zcash Tests Quantum-Resistant Signatures With NU8",
-      "link": "https://thedefiant.io/news/blockchains/zcash-tests-quantum-resistant-signatures-with-nu8",
-      "desc": "The upgrade is live on Zcash’s official testnet. It adds an opt-in way to protect transparent ZEC, but the deployment draft still lists no mainnet activation height.",
-      "date": "2026-12-11T06:39:59.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -163,17 +174,6 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Developers Submit Post-Quantum Signature Draft",
-      "link": "https://thedefiant.io/news/security/bitcoin-developers-submit-post-quantum-signature-draft",
-      "desc": "The SHRINCS draft gives developers two ways to sign with the same key. It does not propose activating the scheme on Bitcoin.",
-      "date": "2026-12-10T18:42:14.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
@@ -224,6 +224,116 @@
       "link": "https://bitcoinops.org/en/newsletters/2026/12/11/",
       "desc": "This week’s newsletter summarizes a proposed design for a Bitcoin cryptography upgrade, describes a draft BIP defining a canonical form for output script descriptors, links to a draft BIP for the messages exchanged between wallets and hardware signing devices, and relays a proposal for a protocol that lets home miners mine directly against their own Bitcoin Core node. Also included are our regular sections describing recent changes to services and client software, summarizing popular questions and answers from the Bitcoin Stack Exchange, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software.",
       "date": "2026-12-11T00:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Goldman Weighs Cuts to Junior Banker Hiring: Bloomberg",
+      "link": "https://thedefiant.io/frontier/ai/goldman-weighs-cuts-to-junior-banker-hiring-bloomberg",
+      "desc": "The talks cover hires from other firms and offers for the 2028 summer analyst class, a route into a bank that recruits most of its early-career staff through internships.",
+      "date": "2026-12-11T18:06:20.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Google Reaffirms Its TensorFlow Maintenance Plan",
+      "link": "https://thedefiant.io/frontier/ai/google-reaffirms-its-tensorflow-maintenance-plan",
+      "desc": "TensorFlow 2.22 adds Python 3.14 and a CUDA 13.0 option, but Google had already laid out its policy on fixes and dependency updates in March.",
+      "date": "2026-12-11T18:04:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+      "desc": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
+      "date": "2026-12-11T17:51:22.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
+      "link": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
+      "desc": "Bitcoin Magazine Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch Goldman Sachs ETF Trust asked the SEC on Thursday to withdraw its Bitcoin Premium Income ETF, eight days after Goldman closed its purchase of options-fund manager NEOS Investments. This post Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-11T17:15:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ledger Patches Seven More Apps After Taproot Warning",
+      "link": "https://thedefiant.io/news/security/ledger-patches-seven-more-apps-after-taproot-warning",
+      "desc": "Ledger says recovery phrases are unaffected. Users who signed many transactions from the same address with one of the seven newly listed apps should update, then move those funds to a new account.",
+      "date": "2026-12-11T17:11:32.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "OKX Opens Real-Money Perpetuals Trading on X Layer",
+      "link": "https://thedefiant.io/news/defi/okx-opens-real-money-perpetuals-trading-on-x-layer",
+      "desc": "Eight contracts, including bets on silver and a semiconductor ETF, are live in the app and via API for eligible users. Funded spot trading is still to come.",
+      "date": "2026-12-11T17:10:55.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
+      "date": "2026-12-11T17:05:44.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "FDIC Stablecoin Rule Clarifies the Scope of Deposit Insurance",
+      "link": "https://www.pymnts.com/legal/2026/fdic-stablecoin-rule-clarifies-the-scope-of-deposit-insurance/",
+      "desc": "How much money should businesses leave in stablecoins between paying their suppliers and collecting from their customers? The Federal Deposit Insurance Corporation (FDIC) furnished corporate treasurers with some guidance Thursday (Dec. 10), approving its final rule implementing the GENIUS Act and spelling out the different deposit insurance protections afforded to stablecoins and tokenized bank deposits. […] The post FDIC Stablecoin Rule Clarifies the Scope of Deposit Insurance appeared first on PYMNTS.com.",
+      "date": "2026-12-11T16:52:25.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "New Basel Rules Leave Crypto’s Capital Question Unanswered",
+      "link": "https://www.pymnts.com/blockchain/2026/new-basel-rules-leave-cryptos-capital-question-unanswered/",
+      "desc": "Cryptocurrency was built around the proposition that financial markets could function without banks and intermediaries. That proposition may no longer hold. As digital assets move deeper into institutional finance, some of the industry’s most consequential business opportunities are emerging from addressing the limitations of decentralization. Blockchain has demonstrated that financial assets can move without traditional […] The post New Basel Rules Leave Crypto’s Capital Question Unanswered appeared first on PYMNTS.com.",
+      "date": "2026-12-11T16:47:41.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "AWS Runs Claude’s Agent Loop in Amazon Bedrock Preview",
+      "link": "https://thedefiant.io/frontier/ai/aws-runs-claude-s-agent-loop-in-amazon-bedrock-preview",
+      "desc": "Customers control where Claude’s shell and file tools run, but Bedrock keeps session data in an AWS-managed account.",
+      "date": "2026-12-11T16:30:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Lighter Drops BN254 From Its Ethereum Proof System",
+      "link": "https://thedefiant.io/news/security/lighter-drops-bn254-from-its-ethereum-proof-system",
+      "desc": "Ethereum records show the new batch verifier is already in use. The upgrade also replaced the verifier designed for emergency withdrawals.",
+      "date": "2026-12-11T16:16:38.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -440,6 +550,22 @@
       "termBoost": 0
     },
     {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Washington state judge rules Coinbase staking is not a security",
+      "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.",
+      "date": "2026-12-11T09:14:53.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
@@ -459,16 +585,6 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aster Sets 1% Daily Fee on Remaining ALP Holdings",
-      "link": "https://thedefiant.io/news/defi/aster-sets-1-daily-fee-on-remaining-alp-holdings",
-      "desc": "Aster has already stopped minting its liquidity pool token. Holders can still redeem it after the fee starts, but waiting will cost them.",
-      "date": "2026-12-11T08:37:17.000Z",
-      "alsoAt": [],
-      "termBoost": 0
     },
     {
       "source": "decrypt",
@@ -509,38 +625,6 @@
       "termBoost": 0
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
-      "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-      "desc": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack doesn't exist yet.",
-      "date": "2026-12-09T16:16:03.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Washington Judge Rules for Coinbase in Staking Case",
-      "link": "https://thedefiant.io/news/regulation/washington-judge-rules-for-coinbase-in-staking-case",
-      "desc": "The judge found that Coinbase’s staking service was not a security under state law, but either side can ask Washington’s financial regulator to review the ruling.",
-      "date": "2026-12-11T03:15:42.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
@@ -551,52 +635,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Claude Undid a Researcher’s Edit to Its Memory File",
-      "link": "https://thedefiant.io/frontier/ai/claude-undid-a-researcher-s-edit-to-its-memory-file",
-      "desc": "Anthropic’s system did not flag the May incident for human review. A later monitor flagged the same transcript after a targeted revision to its instructions.",
-      "date": "2026-12-11T01:32:18.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Volatility Shares’ 3x Bitcoin Fund Closes Debut at $41.55",
-      "link": "https://thedefiant.io/converge/markets/volatility-shares-3x-bitcoin-fund-closes-debut-at-41-55",
-      "desc": "BITH closed 8.5% below its price in the first minute with reported trades. December CME bitcoin futures fell 2.1% over the US stock-market session.",
-      "date": "2026-12-11T01:14:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
       "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
       "date": "2026-12-11T00:55:47.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Cardano Weighs 520 Million ADA Treasury Cap for 2027",
-      "link": "https://thedefiant.io/news/blockchains/cardano-weighs-520-million-ada-treasury-cap-for-2027",
-      "desc": "The proposal would replace a 500 million ADA cap that is already more than 90% used. Individual withdrawals would still need separate approval.",
-      "date": "2026-12-10T21:39:19.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aave Proposal Would Raise GHO Swap Caps, Burn 54M Tokens",
-      "link": "https://thedefiant.io/news/defi/aave-proposal-would-raise-gho-swap-caps-burn-54m-tokens",
-      "desc": "Avalanche’s USAT module is full, and using its proposed holdings cap would require a separate deposit cap increase. The burn would remove unborrowed GHO from Prime and Horizon.",
-      "date": "2026-12-10T21:25:33.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -627,36 +671,6 @@
       "link": "https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty",
       "desc": "▶Bitcoin Magazine BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty In August, BitGo CEO Mike Belshe put 100 Bitcoin in a public wallet and dared Anthropic to come and take it. This post BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty first appeared on Bitcoin Magazine and is written by Patrick Green.",
       "date": "2026-12-10T19:45:29.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Coinbase Raises Bitcoin-Backed Loan Cap to $15 Million",
-      "link": "https://thedefiant.io/news/defi/coinbase-raises-bitcoin-backed-loan-cap-to-15-million",
-      "desc": "The exchange also confirmed Canadian access to its Morpho-powered USDC loans, which reached the UK in April.",
-      "date": "2026-12-10T19:20:31.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Alpha Modus Plans Legal Action Over 3,170 Bitcoin",
-      "link": "https://thedefiant.io/converge/cefi/alpha-modus-plans-legal-action-over-3-170-bitcoin",
-      "desc": "The company says an escrow agent holds the coins in its Singapore subsidiary’s name. Its board removed co-CEO Wenlong Tong on Dec. 8.",
-      "date": "2026-12-10T18:53:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer",
-      "link": "https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer",
-      "desc": "▶Bitcoin Magazine Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer Doomberg says the Fed's latest rate hike is a policy error, and possibly \"theater to provoke the crisis that's needed to print. This post Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-12-10T18:51:25.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -801,16 +815,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Crypto Regulation Explained",
-      "link": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
-      "desc": "Crypto Regulation 101 explains how rules apply to digital assets. It covers why regulation matters, how assets are classified, the Howey Test, exchanges and stablecoins, CBDCs, DeFi and NFTs, taxes and compliance, mining policy, and international coordination.",
-      "date": "2026-12-10T13:26:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
@@ -894,36 +898,6 @@
           "url": "https://www.finextra.com/newsarticle/48883/eu-states-and-parliament-reach-digital-euro-agreement?utm_medium=rssfinextra&utm_source=finextrafeed"
         }
       ],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
-      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
-      "date": "2026-12-10T03:03:46.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-      "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.",
-      "date": "2026-12-10T01:03:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-      "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-      "desc": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.",
-      "date": "2026-12-09T17:19:04.000Z",
-      "alsoAt": [],
       "termBoost": 0
     },
     {
