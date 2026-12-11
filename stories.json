@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T08:18:31.841Z",
+  "generatedAt": "2026-12-11T10:14:26.997Z",
   "sourceCount": 18,
   "successCount": 16,
   "filteredOut": 220,
   "errors": [
     "COINDESK: COINDESK: HTTP 429",
-    "DECRYPT: DECRYPT: HTTP 504"
+    "DECRYPT: DECRYPT: HTTP 503"
   ],
   "dupsMerged": 10,
   "items": [
@@ -133,6 +133,56 @@
     {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
+      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+      "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.",
+      "date": "2026-12-11T10:02:35.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Primal Patches Web Exploit That Exposed Nostr Keys",
+      "link": "https://thedefiant.io/news/security/primal-patches-web-exploit-that-exposed-nostr-keys",
+      "desc": "The social app urged users to revoke bitcoin wallet connections in the wallets themselves and check for payments they didn’t authorize.",
+      "date": "2026-12-11T09:56:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+      "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+      "desc": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves.",
+      "date": "2026-12-11T09:10:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Aster Sets 1% Daily Fee on Remaining ALP Holdings",
+      "link": "https://thedefiant.io/news/defi/aster-sets-1-daily-fee-on-remaining-alp-holdings",
+      "desc": "Aster has already stopped minting its liquidity pool token. Holders can still redeem it after the fee starts, but waiting will cost them.",
+      "date": "2026-12-11T08:37:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "wsj",
+      "sourceName": "WALL STREET JOURNAL",
+      "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main",
+      "desc": "Bitcoin fell further on Friday after the Federal Reserve’s interest-rate hike sent risk assets tumbling.",
+      "date": "2026-12-11T08:16:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -169,6 +219,11 @@
       "desc": "The judge found that Coinbase’s staking service was not a security under state law, but either side can ask Washington’s financial regulator to review the ruling.",
       "date": "2026-12-11T03:15:42.000Z",
       "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
         {
           "source": "THE BLOCK",
           "sourceId": "block",
@@ -458,26 +513,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Circle Commits $7.5 Million to Buy Extended’s XTEN on the Open Market",
-      "link": "https://thedefiant.io/news/tokens/circle-commits-7-5-million-to-buy-extended-s-xten-on-the-open-market",
-      "desc": "Circle’s software arm will buy the perpetual futures exchange’s token in monthly instalments over two years, subject to a lockup. Extended’s deposits have fallen about a third since it moved to Circle’s Arc chain in October",
-      "date": "2026-12-10T17:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Onchain Tally Links 187,000 BTC to Upbit Wallet Move",
-      "link": "https://thedefiant.io/news/security/onchain-tally-links-187-000-btc-to-upbit-wallet-move",
-      "desc": "The South Korean exchange confirmed an internal cold-wallet move and said customer balances and services were unaffected. It did not disclose a total.",
-      "date": "2026-12-10T16:47:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
@@ -608,16 +643,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "EU institutions reach digital euro deal, paving way for 2027 pilot",
-      "link": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
-      "desc": "The European Parliament and Council have agreed on a legal framework for the creation of the digital euro.",
-      "date": "2026-12-10T10:09:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "EU Council and Parliament reach agreement on digital euro rules",
@@ -634,19 +659,13 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
-      "link": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
-      "desc": "The bill extends existing tax exemptions for eligible private funds and family offices to profits from qualifying crypto investments.",
-      "date": "2026-12-10T09:37:13.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
+      "date": "2026-12-10T03:03:46.000Z",
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -696,26 +715,6 @@
       "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.",
       "date": "2026-12-09T20:54:53.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-      "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
-      "date": "2026-12-09T19:05:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
-      "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
-      "date": "2026-12-09T18:50:41.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
