@@ -1,14 +1,24 @@
 {
-  "generatedAt": "2026-12-11T10:14:26.997Z",
+  "generatedAt": "2026-12-11T12:18:35.240Z",
   "sourceCount": 18,
-  "successCount": 16,
-  "filteredOut": 220,
+  "successCount": 17,
+  "filteredOut": 230,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429",
-    "DECRYPT: DECRYPT: HTTP 503"
+    "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 10,
+  "dupsMerged": 13,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bittensor Sets Dec. 17 for Post-Quantum Key Switch",
+      "link": "https://thedefiant.io/news/blockchains/bittensor-sets-dec-17-for-post-quantum-key-switch",
+      "desc": "Node operators must install v501 before 5 p.m. ET on Dec. 17 to stay in sync. TAO holders don’t have to migrate their wallets.",
+      "date": "2026-12-11T10:17:25.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -76,6 +86,17 @@
       "termBoost": 3
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+      "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+      "desc": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
+      "date": "2026-12-10T19:46:03.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
@@ -109,6 +130,17 @@
       "termBoost": 3
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+      "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+      "desc": "The retiring \"Bitcoin Senator\" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's nearly out of time to pass it.",
+      "date": "2026-12-10T18:36:04.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
@@ -129,6 +161,133 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ledger Urges At-Risk Taproot Users to Move Bitcoin",
+      "link": "https://thedefiant.io/news/security/ledger-urges-at-risk-taproot-users-to-move-bitcoin",
+      "desc": "The wallet maker says it identified approximately 1 BTC in transactions consistent with potential exploitation. The investigation is ongoing and the figure may change.",
+      "date": "2026-12-11T12:01:10.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Kraken Custody Withdrawals Unavailable, Company Says",
+      "link": "https://thedefiant.io/news/cefi/kraken-custody-withdrawals-unavailable-company-says",
+      "desc": "Kraken said clients could still make custody deposits, but account balances might not accurately reflect recent deposits.",
+      "date": "2026-12-11T11:55:28.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+      "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
+      "date": "2026-12-11T11:52:08.000Z",
+      "alsoAt": [
+        {
+          "source": "DECRYPT",
+          "sourceId": "decrypt",
+          "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+        },
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+      "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+      "desc": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.",
+      "date": "2026-12-11T11:45:59.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bank of England Aims to Accept Digital Gilt as Collateral",
+      "link": "https://thedefiant.io/converge/regulation/bank-of-england-aims-to-accept-digital-gilt-as-collateral",
+      "desc": "The Treasury is targeting the first quarter of 2027 for DIGIT’s debut. Eligibility at issuance depends on the timing and whether the necessary operational arrangements are in place.",
+      "date": "2026-12-11T11:44:12.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "LCH Tests Tokenized Bond Collateral After Hours",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/lch-tests-tokenized-bond-collateral-after-hours",
+      "desc": "The clearing house tested securities transfers on Euroclear’s and J.P. Morgan’s networks. A separate pilot used central bank money for payments.",
+      "date": "2026-12-11T11:42:24.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+      "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+      "desc": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs.",
+      "date": "2026-12-11T11:35:15.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "ERCOT Survey: Data Center Project Peaks Total 184 GW in 2032",
+      "link": "https://thedefiant.io/frontier/infrastructure/ercot-survey-data-center-project-peaks-total-184-gw-in-2032",
+      "desc": "The sum of developers’ individual projected peaks includes on-site power. A separate audit determined which large projects qualified to continue in Batch Zero.",
+      "date": "2026-12-11T11:24:54.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "TokenLogic Proposes GHO Stability Module for Aave V4",
+      "link": "https://thedefiant.io/news/defi/tokenlogic-proposes-gho-stability-module-for-aave-v4",
+      "desc": "The plan would put new USDC backing into Aave V4’s Ethereum lending pool while cutting the V3 redemption fee to 0.14%.",
+      "date": "2026-12-11T11:18:31.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+      "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.",
+      "date": "2026-12-11T11:08:00.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/defi/thorchain-proposal-would-let-nodes-screen-wallets"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ethereum’s Staking Exit Queue Tops 1.5 Million ETH",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-s-staking-exit-queue-tops-1-5-million-eth",
+      "desc": "About three times as much ETH is waiting to leave staking as to enter. The wait to exit is more than 26 days, not counting the time to receive the ETH.",
+      "date": "2026-12-11T11:07:23.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -161,6 +320,17 @@
       "termBoost": 0
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+      "desc": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.",
+      "date": "2026-12-09T20:46:04.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Aster Sets 1% Daily Fee on Remaining ALP Holdings",
@@ -171,14 +341,26 @@
       "termBoost": 0
     },
     {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
-      "link": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main",
-      "desc": "Bitcoin fell further on Friday after the Federal Reserve’s interest-rate hike sent risk assets tumbling.",
-      "date": "2026-12-11T08:16:00.000Z",
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+      "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+      "desc": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
+      "date": "2026-12-09T19:46:03.000Z",
       "alsoAt": [],
-      "termBoost": 0
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+      "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+      "desc": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.",
+      "date": "2026-12-09T19:28:03.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
     },
     {
       "source": "cointelegraph",
@@ -210,6 +392,17 @@
         }
       ],
       "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
+      "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+      "desc": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack doesn't exist yet.",
+      "date": "2026-12-09T16:16:03.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
     },
     {
       "source": "defiant",
@@ -269,16 +462,6 @@
       "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
       "date": "2026-12-11T00:55:47.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
-      "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
-      "date": "2026-12-11T00:11:47.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -383,52 +566,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Figure Delivers Senior Home Equity Bonds to Wallets",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/figure-delivers-senior-home-equity-bonds-to-wallets",
-      "desc": "Navra says an asset manager and a family office borrowed against the bonds on Figure’s Prime lending marketplace.",
-      "date": "2026-12-10T17:57:28.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
       "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.",
       "date": "2026-12-10T17:56:41.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Labor Department Finalizes 401(k) Investment Safe Harbor",
-      "link": "https://thedefiant.io/converge/regulation/labor-department-finalizes-401-k-investment-safe-harbor",
-      "desc": "The rule takes effect Feb. 16, 2027. It covers how plan fiduciaries choose investments, including funds with crypto exposure, but does not require plans to add them.",
-      "date": "2026-12-10T17:55:57.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Falls Below $48,000 After 3.7% US Inflation Print",
-      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-after-3-7-us-inflation-print",
-      "desc": "Bitcoin fell 2.8% from its pre-report level on Coinbase but stayed above its Dec. 5 low. The Fed raised rates by a quarter point a day earlier.",
-      "date": "2026-12-10T17:45:07.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Spark Replaces Points With Liquid SPK Staking Rewards",
-      "link": "https://thedefiant.io/news/defi/spark-replaces-points-with-liquid-spk-staking-rewards",
-      "desc": "Spark budgeted 19.57 million SPK for December staking rewards. A separate 203.8 million SPK burn still needs Sky approval.",
-      "date": "2026-12-10T17:40:41.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -463,32 +606,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Google DeepMind Launches Two Gemini Speech-to-Text Models",
-      "link": "https://thedefiant.io/frontier/ai/google-deepmind-launches-two-gemini-speech-to-text-models",
-      "desc": "Both models are available through the Gemini API at lower paid rates than their predecessors. The recorded-audio model can time-stamp up to eight hours in one request, but speaker labels still require short clips.",
-      "date": "2026-12-10T17:26:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "US Wire Delays Hit Coinbase Exchange, Bullish and Mercury",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/us-wire-delays-hit-coinbase-exchange-bullish-and-mercury",
-      "desc": "Coinbase Exchange and Bullish said instant CUBIX transfers kept working. Fintech Business Weekly’s Jason Mikula attributed the wider disruption to Finzly.",
-      "date": "2026-12-10T17:19:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Monad Perps Exchange Perpl to End Trading Dec. 17",
-      "link": "https://thedefiant.io/news/defi/monad-perps-exchange-perpl-to-end-trading-dec-17",
-      "desc": "Open positions will settle at the last mark price, and users will have until Jan. 31 to withdraw through Perpl’s recovery site.",
-      "date": "2026-12-10T17:00:10.000Z",
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+      "link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
+      "desc": "Music publishers allege Dario Amodei personally authorized downloading pirated material containing copyrighted musical compositions, with potential damages exceeding $107 million for the torrenting claims alone.",
+      "date": "2026-12-10T17:06:15.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -553,12 +676,42 @@
       "termBoost": 0
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+      "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+      "desc": "Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot.",
+      "date": "2026-12-10T14:11:40.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+      "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+      "desc": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows.",
+      "date": "2026-12-10T14:02:20.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
       "link": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
       "desc": "Clear Street will use an Avalanche-based settlement ledger to instantly settle trades between sellers and buyers on the ATS.",
       "date": "2026-12-10T14:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+      "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+      "desc": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
+      "date": "2026-12-10T13:34:20.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -589,6 +742,16 @@
       "link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery.",
       "date": "2026-12-10T12:49:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
+      "link": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
+      "desc": "EU lawmakers and member states have agreed on rules for a central bank digital currency, with the ECB expected to run a pilot in 2027.",
+      "date": "2026-12-10T11:41:57.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -633,12 +796,12 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
-      "link": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
-      "desc": "Upbit said it holds more than 99% of users' digital assets by value in cold wallets disconnected from the internet.",
-      "date": "2026-12-10T10:51:39.000Z",
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+      "link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+      "desc": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer.",
+      "date": "2026-12-10T10:39:26.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -699,22 +862,22 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Cypherpunk moves to shore up share price with reverse stock split",
-      "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.",
-      "date": "2026-12-09T21:19:34.000Z",
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+      "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
+      "desc": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.",
+      "date": "2026-12-09T17:19:04.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
-      "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.",
-      "date": "2026-12-09T20:54:53.000Z",
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+      "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+      "desc": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000.",
+      "date": "2026-12-09T15:56:52.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -725,6 +888,36 @@
       "link": "https://www.finextra.com/newsarticle/48878/ecb-president-lagarde-says-digital-euro-accounts-will-be-capped-at-3000?utm_medium=rssfinextra&utm_source=finextrafeed",
       "desc": "European Central Bank president Christine Lagarde has moved to allay bank fears about the impact of a digital euro on deposits, saying that the amount that anyone could hold in their digital wallet will be capped at around €3000.",
       "date": "2026-12-09T15:25:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+      "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
+      "desc": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn.",
+      "date": "2026-12-09T13:40:05.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
+      "link": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
+      "desc": "Kristijan Krstic ran more than 20 fake trading and Bitcoin mining platforms, using false identities and disguises to deceive investors.",
+      "date": "2026-12-09T13:23:41.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+      "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
+      "desc": "The market likes it, with Bitcoin rallying on the back of the news alongside a two-day streak of ETF inflows.",
+      "date": "2026-12-09T13:02:58.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
