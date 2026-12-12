@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T18:15:20.306Z",
+  "generatedAt": "2026-12-12T20:12:20.750Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 256,
+  "filteredOut": 262,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 11,
+  "dupsMerged": 10,
   "items": [
     {
       "source": "defiant",
@@ -95,6 +95,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "desc": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
+      "date": "2026-12-12T19:01:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -199,28 +209,6 @@
       "termBoost": 3
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-      "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-      "desc": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
-      "date": "2026-12-10T19:46:03.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-      "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
-      "date": "2026-12-10T19:01:26.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "MetaMask to End Validator and Pooled Staking Jan. 31",
@@ -239,28 +227,6 @@
       "date": "2026-12-12T06:44:00.000Z",
       "alsoAt": [],
       "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
-      "desc": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
-      "date": "2026-12-10T18:41:19.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-      "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
-      "desc": "The retiring \"Bitcoin Senator\" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's nearly out of time to pass it.",
-      "date": "2026-12-10T18:36:04.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
     },
     {
       "source": "defiant",
@@ -415,16 +381,6 @@
       "link": "https://thedefiant.io/news/security/hashcover-would-keep-bitcoin-s-current-signature-curve",
       "desc": "The proposal would add opt-in hash-based signatures and leave out an earlier design’s shutoff for elliptic-curve-only spending.",
       "date": "2026-12-11T20:51:38.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "New York Wins $1.37 Billion Judgment Against NovaTech",
-      "link": "https://thedefiant.io/news/regulation/new-york-wins-1-37-billion-judgment-against-novatech",
-      "desc": "NovaTech’s founders and three companies owe New York disgorgement and prejudgment interest. The order does not set aside money for investors or open a claims process.",
-      "date": "2026-12-11T20:39:19.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -612,13 +568,7 @@
       "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
       "desc": "In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more.",
       "date": "2026-12-11T05:35:00.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -658,16 +608,6 @@
       "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
       "desc": "Nestlé said employee, consumer and partner data was accessed but business operations are unaffected.",
       "date": "2026-12-10T20:40:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Sovra adds MoneyGram Ramps on Solana to expand cash access",
-      "link": "https://www.finextra.com/pressarticle/111943/sovra-adds-moneygram-ramps-on-solana-to-expand-cash-access?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Sovra, a self-custodial digital wallet built for the Middle East and North Africa (MENA) and its diaspora, today announced an integration with MoneyGram, one of the world’s leading global payments networks, that will enable its users to cash out their stablecoin balance for local currency at participating MoneyGram locations.",
-      "date": "2026-12-10T18:17:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
