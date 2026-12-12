@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-12T14:11:57.480Z",
+  "generatedAt": "2026-12-12T16:13:08.700Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 248,
+  "filteredOut": 250,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 12,
   "items": [
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aptos Activates Quantum-Resistant Signatures on Testnet",
-      "link": "https://thedefiant.io/news/blockchains/aptos-activates-quantum-resistant-signatures-on-testnet",
-      "desc": "If governance approves the mainnet upgrade, Aptos users could switch signing keys in one transaction without moving funds or changing addresses.",
-      "date": "2026-12-11T20:36:22.000Z",
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
+      "link": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
+      "desc": "▶Bitcoin Magazine Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose The core developers' post-quantum design includes a \"tripwire\" that could switch off elliptic curve spending. This post Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-12T15:00:16.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -22,10 +22,10 @@
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
-      "title": "US Expands Export Controls on Quantum Computing Gear",
-      "link": "https://thedefiant.io/frontier/regulation/us-expands-export-controls-on-quantum-computing-gear",
-      "desc": "An interim final rule set to take effect Dec. 15 adds worldwide licensing for certain helium cooling systems, precision optics and chip design tools.",
-      "date": "2026-12-11T19:59:52.000Z",
+      "title": "Aptos Activates Quantum-Resistant Signatures on Testnet",
+      "link": "https://thedefiant.io/news/blockchains/aptos-activates-quantum-resistant-signatures-on-testnet",
+      "desc": "If governance approves the mainnet upgrade, Aptos users could switch signing keys in one transaction without moving funds or changing addresses.",
+      "date": "2026-12-11T20:36:22.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -97,6 +97,26 @@
       "termBoost": 3
     },
     {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+      "desc": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
+      "date": "2026-12-12T16:12:33.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Phoenix Overtakes Jupiter in Solana Perps Open Interest",
+      "link": "https://thedefiant.io/news/defi/phoenix-overtakes-jupiter-in-solana-perps-open-interest",
+      "desc": "Phoenix’s open interest grew more than sixfold in 26 days, according to DefiLlama. The tracker separately shows about $52 million in open positions across three currency pairs.",
+      "date": "2026-12-12T15:34:56.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
@@ -116,17 +136,6 @@
       "date": "2026-12-12T13:19:00.000Z",
       "alsoAt": [],
       "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
-      "link": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
-      "desc": "Bitcoin Magazine Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do Doomberg said Thursday that bitcoin could harden against quantum threats before banks do, and called the Fed’s rate hike “theater to provoke the crisis that’s needed to print.” This post Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-10T21:03:11.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
     },
     {
       "source": "cointelegraph",
@@ -421,16 +430,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "France Fines 2025 Paris Blockchain Week Organizer €375,000",
-      "link": "https://thedefiant.io/news/regulation/france-fines-2025-paris-blockchain-week-organizer-375-000",
-      "desc": "France’s consumer watchdog said clickable sponsor logos on the conference’s 2025 website amounted to ads for five crypto providers that lacked the required approval.",
-      "date": "2026-12-11T20:06:05.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Ledger finds 7 more apps affected by private key vulnerability",
@@ -714,32 +713,12 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
-      "desc": "The Tokenization Pipeline Didn’t Blink Bitcoin had its largest one-day drop since 2022 last week and dropped below $50K for the first time since 2024. In the same five days, a UK bank, a coalition of U.S. banks and Wall Street’s central securities depository all moved their tokenization plans forward. On Monday, Lloyds opened a […]",
-      "date": "2026-12-10T17:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
       "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
       "date": "2026-12-10T16:45:07.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "EU states and parliament reach digital euro agreement",
-      "link": "https://www.finextra.com/newsarticle/48883/eu-states-and-parliament-reach-digital-euro-agreement?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "EU states and the European Parliament have reached political agreement on the creation of the digital euro, paving the way for a 2029 launch.",
-      "date": "2026-12-10T14:30:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
