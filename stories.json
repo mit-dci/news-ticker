@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T12:17:07.308Z",
+  "generatedAt": "2026-12-12T14:11:57.480Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 244,
+  "filteredOut": 248,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
@@ -106,6 +106,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-12T13:19:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "bitcoinmag",
@@ -297,16 +307,6 @@
       "link": "https://bitcoinops.org/en/newsletters/2026/12/11/",
       "desc": "This week’s newsletter summarizes a proposed design for a Bitcoin cryptography upgrade, describes a draft BIP defining a canonical form for output script descriptors, links to a draft BIP for the messages exchanged between wallets and hardware signing devices, and relays a proposal for a protocol that lets home miners mine directly against their own Bitcoin Core node. Also included are our regular sections describing recent changes to services and client software, summarizing popular questions and answers from the Bitcoin Stack Exchange, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software.",
       "date": "2026-12-11T00:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-11T21:57:21.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -740,46 +740,6 @@
       "link": "https://www.finextra.com/newsarticle/48883/eu-states-and-parliament-reach-digital-euro-agreement?utm_medium=rssfinextra&utm_source=finextrafeed",
       "desc": "EU states and the European Parliament have reached political agreement on the creation of the digital euro, paving the way for a 2029 launch.",
       "date": "2026-12-10T14:30:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
-      "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
-      "desc": "Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot.",
-      "date": "2026-12-10T14:11:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-      "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
-      "desc": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows.",
-      "date": "2026-12-10T14:02:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-      "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
-      "desc": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
-      "date": "2026-12-10T13:34:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
-      "date": "2026-12-10T13:20:33.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
