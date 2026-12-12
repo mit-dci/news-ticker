@@ -1,13 +1,12 @@
 {
-  "generatedAt": "2026-12-11T22:13:32.068Z",
+  "generatedAt": "2026-12-12T00:33:11.326Z",
   "sourceCount": 18,
-  "successCount": 16,
-  "filteredOut": 221,
+  "successCount": 17,
+  "filteredOut": 237,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429",
-    "DECRYPT: DECRYPT: HTTP 503"
+    "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 10,
+  "dupsMerged": 12,
   "items": [
     {
       "source": "defiant",
@@ -65,12 +64,34 @@
       "termBoost": 3
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+      "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "desc": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
+      "date": "2026-12-11T15:03:37.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
       "link": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
       "desc": "Bitcoin Magazine Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design Block said Thursday it is speeding up post-quantum work across Cash App, Square, Bitkey and Proto, and welcomed the bitcoin developers’ cryptography upgrade design. This post Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-11T14:55:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+      "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+      "desc": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
+      "date": "2026-12-11T13:33:44.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -109,23 +130,23 @@
       "termBoost": 3
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic",
-      "link": "https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic",
-      "desc": "▶Bitcoin Magazine Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic Is the quantum threat real, or is it the narrative? This post Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-12-10T21:00:38.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Ethereum weighs greater power for large validators to counter quantum threats",
       "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
       "date": "2026-12-10T20:52:35.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+      "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+      "desc": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
+      "date": "2026-12-10T19:46:03.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -153,6 +174,17 @@
       "termBoost": 3
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+      "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+      "desc": "The retiring \"Bitcoin Senator\" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's nearly out of time to pass it.",
+      "date": "2026-12-10T18:36:04.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
@@ -173,6 +205,32 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Goldman Sachs Scraps Bitcoin ETF",
+      "link": "https://www.pymnts.com/blockchain/bitcoin/2026/goldman-sachs-scraps-bitcoin-etf/",
+      "desc": "Goldman Sachs has withdrawn its Goldman Sachs Bitcoin Premium Income ETF, without selling any securities tied to the fund, Bitcoin Magazine reported Friday (Dec. 11), citing a filing with the Securities and Exchange Commission (SEC). Goldman Sachs filed to launch the fund eight months earlier, in April, saying the fund would not hold bitcoin but would invest in spot bitcoin […] The post Goldman Sachs Scraps Bitcoin ETF appeared first on PYMNTS.com.",
+      "date": "2026-12-12T00:25:37.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause",
+      "link": "https://thedefiant.io/news/hacks/hyusd-falls-to-84-cents-after-hylo-announces-emergency-pause",
+      "desc": "Loopscale put two Hylo-linked lending vaults on hold while Hylo investigates. A DeFi analyst estimated a suspected exploit at about $5.1 million.",
+      "date": "2026-12-12T00:21:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "bitcoinops",
@@ -211,6 +269,16 @@
       "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
       "date": "2026-12-11T21:32:38.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake",
+      "link": "https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake",
+      "desc": "▶Bitcoin Magazine Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake The Fed hiked again, and Keith McCullough calls it a classic rear-view policy mistake. This post Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-11T21:19:38.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -405,16 +473,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-      "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-      "desc": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments.",
-      "date": "2026-12-11T17:51:22.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
@@ -446,6 +504,11 @@
           "source": "COINTELEGRAPH",
           "sourceId": "cointelegraph",
           "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "DECRYPT",
+          "sourceId": "decrypt",
+          "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
         },
         {
           "source": "COINTELEGRAPH",
@@ -487,6 +550,16 @@
       "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
       "desc": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.",
       "date": "2026-12-11T11:45:59.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+      "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+      "desc": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs.",
+      "date": "2026-12-11T11:35:15.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -643,6 +716,16 @@
       "termBoost": 0
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+      "link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
+      "desc": "Music publishers allege Dario Amodei personally authorized downloading pirated material containing copyrighted musical compositions, with potential damages exceeding $107 million for the torrenting claims alone.",
+      "date": "2026-12-10T17:06:15.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
@@ -683,6 +766,36 @@
       "termBoost": 0
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+      "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+      "desc": "Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot.",
+      "date": "2026-12-10T14:11:40.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+      "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+      "desc": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows.",
+      "date": "2026-12-10T14:02:20.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+      "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+      "desc": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
+      "date": "2026-12-10T13:34:20.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
@@ -703,6 +816,16 @@
       "termBoost": 0
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
+      "link": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
+      "desc": "EU lawmakers and member states have agreed on rules for a central bank digital currency, with the ECB expected to run a pilot in 2027.",
+      "date": "2026-12-10T11:41:57.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
@@ -719,6 +842,16 @@
       "link": "https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1",
       "desc": "US crypto exchange allegedly complied with information requests from Minsk that led to conviction in absentia",
       "date": "2026-12-10T11:00:07.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+      "link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+      "desc": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer.",
+      "date": "2026-12-10T10:39:26.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
