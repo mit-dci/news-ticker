@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2026-12-12T22:11:11.320Z",
+  "generatedAt": "2026-12-13T00:36:36.299Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 267,
+  "successCount": 16,
+  "filteredOut": 239,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429"
+    "COINDESK: COINDESK: HTTP 429",
+    "FINEXTRA: FINEXTRA: HTTP 403"
   ],
-  "dupsMerged": 10,
+  "dupsMerged": 9,
   "items": [
     {
       "source": "defiant",
@@ -95,6 +96,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Re Announces Higher reUSD Spread and Possible Exit Queue",
+      "link": "https://thedefiant.io/news/defi/re-announces-higher-reusd-spread-and-possible-exit-queue",
+      "desc": "Re is seeking surplus capital for redemptions and says it will open a queue on Dec. 14 only if available onchain liquidity runs out.",
+      "date": "2026-12-13T00:11:22.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -304,16 +315,6 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinops",
-      "sourceName": "BITCOIN OPTECH",
-      "title": "Bitcoin Optech Newsletter #435",
-      "link": "https://bitcoinops.org/en/newsletters/2026/12/11/",
-      "desc": "This week’s newsletter summarizes a proposed design for a Bitcoin cryptography upgrade, describes a draft BIP defining a canonical form for output script descriptors, links to a draft BIP for the messages exchanged between wallets and hardware signing devices, and relays a proposal for a protocol that lets home miners mine directly against their own Bitcoin Core node. Also included are our regular sections describing recent changes to services and client software, summarizing popular questions and answers from the Bitcoin Stack Exchange, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software.",
-      "date": "2026-12-11T00:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "US lawmaker moves to block CFTC’s prediction market framework",
@@ -432,26 +433,11 @@
           "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
         },
         {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        },
-        {
           "source": "THE BLOCK",
           "sourceId": "block",
           "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"
         }
       ],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Mesh buys Aurex to connect stablecoins and Pix in Brazil",
-      "link": "https://www.finextra.com/newsarticle/48888/mesh-buys-aurex-to-connect-stablecoins-and-pix-in-brazil?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Crypto payments network Mesh has acquired Aurex Capital in a deal that give it a foothold in Brazil and enables it to connect stablecoins to the country's Pix system. Terms were not disclosed.",
-      "date": "2026-12-11T14:18:00.000Z",
-      "alsoAt": [],
       "termBoost": 0
     },
     {
