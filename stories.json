@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-13T00:36:36.299Z",
+  "generatedAt": "2026-12-13T02:19:35.160Z",
   "sourceCount": 18,
-  "successCount": 16,
-  "filteredOut": 239,
+  "successCount": 17,
+  "filteredOut": 269,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429",
-    "FINEXTRA: FINEXTRA: HTTP 403"
+    "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 9,
   "items": [
@@ -441,6 +440,16 @@
       "termBoost": 0
     },
     {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Mesh buys Aurex to connect stablecoins and Pix in Brazil",
+      "link": "https://www.finextra.com/newsarticle/48888/mesh-buys-aurex-to-connect-stablecoins-and-pix-in-brazil?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Crypto payments network Mesh has acquired Aurex Capital in a deal that give it a foothold in Brazil and enables it to connect stablecoins to the country's Pix system. Terms were not disclosed.",
+      "date": "2026-12-11T14:18:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
@@ -533,16 +542,6 @@
       "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
       "desc": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
       "date": "2026-12-11T03:06:42.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-      "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
-      "date": "2026-12-11T00:55:47.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
