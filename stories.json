@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T04:15:14.523Z",
+  "generatedAt": "2026-12-13T06:20:45.510Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 271,
+  "filteredOut": 272,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 9,
+  "dupsMerged": 8,
   "items": [
     {
       "source": "defiant",
@@ -40,6 +40,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "ft",
+      "sourceName": "FINANCIAL TIMES",
+      "title": "Kremlin-backed fintech laundered $10bn using Tether",
+      "link": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+      "desc": "Moscow’s A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions",
+      "date": "2026-12-13T05:00:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Conflux Plans Emergency Hard Fork After Block Disruption",
+      "link": "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption",
+      "desc": "Upbit and Bithumb paused CFX deposits and withdrawals but kept trading open. For the half-hour ending at 11:30 p.m. ET, Upbit’s CFX closing price was more than twice Bithumb’s.",
+      "date": "2026-12-13T04:43:53.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -333,16 +353,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Maryland Declares Cyber Emergency as Benefits Portal Stays Down",
-      "link": "https://thedefiant.io/frontier/technology/maryland-declares-cyber-emergency-as-benefits-portal-stays-down",
-      "desc": "Gov. Wes Moore called in the National Guard to help respond. Maryland still cannot accept new unemployment claims or weekly certifications.",
-      "date": "2026-12-11T21:05:15.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
@@ -495,13 +505,7 @@
       "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.",
       "date": "2026-12-11T09:14:53.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -511,16 +515,6 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
       "desc": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves.",
       "date": "2026-12-11T09:10:43.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
-      "desc": "In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more.",
-      "date": "2026-12-11T05:35:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
