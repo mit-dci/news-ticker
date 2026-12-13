@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2026-12-13T16:13:00.901Z",
+  "generatedAt": "2026-12-13T18:14:57.299Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 284,
+  "successCount": 16,
+  "filteredOut": 256,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429"
+    "COINDESK: COINDESK: HTTP 429",
+    "FINEXTRA: FINEXTRA: HTTP 403"
   ],
-  "dupsMerged": 6,
+  "dupsMerged": 5,
   "items": [
     {
       "source": "decrypt",
@@ -40,6 +41,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "wsj",
+      "sourceName": "WALL STREET JOURNAL",
+      "title": "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market",
+      "link": "https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main",
+      "desc": "The company that runs Truth Social plans to merge with a nuclear-fusion firm just as Democrats take aim at president’s business dealings.",
+      "date": "2026-12-13T18:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+      "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "desc": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
+      "date": "2026-12-13T17:01:42.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -96,17 +117,6 @@
       "date": "2026-12-13T06:52:24.000Z",
       "alsoAt": [],
       "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
-      "link": "https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer",
-      "desc": "▶Bitcoin Magazine Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer Aaron van Wirdum, author of The Genesis Book, says the code for a quantum-safe Bitcoin upgrade could be written and deployed in weeks. This post Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-12-11T17:30:21.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
     },
     {
       "source": "ft",
@@ -295,13 +305,7 @@
       "link": "https://www.pymnts.com/blockchain/bitcoin/2026/goldman-sachs-scraps-bitcoin-etf/",
       "desc": "Goldman Sachs has withdrawn its Goldman Sachs Bitcoin Premium Income ETF, without selling any securities tied to the fund, Bitcoin Magazine reported Friday (Dec. 11), citing a filing with the Securities and Exchange Commission (SEC). Goldman Sachs filed to launch the fund eight months earlier, in April, saying the fund would not hold bitcoin but would invest in spot bitcoin […] The post Goldman Sachs Scraps Bitcoin ETF appeared first on PYMNTS.com.",
       "date": "2026-12-12T00:25:37.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -381,26 +385,6 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
       "desc": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings.",
       "date": "2026-12-11T18:39:21.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
-      "link": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
-      "desc": "Bitcoin Magazine Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch Goldman Sachs ETF Trust asked the SEC on Thursday to withdraw its Bitcoin Premium Income ETF, eight days after Goldman closed its purchase of options-fund manager NEOS Investments. This post Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-11T17:15:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts.",
-      "date": "2026-12-11T17:05:44.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
