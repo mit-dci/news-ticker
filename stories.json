@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T06:31:30.491Z",
+  "generatedAt": "2026-12-14T08:19:18.501Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 293,
+  "filteredOut": 291,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 5,
+  "dupsMerged": 4,
   "items": [
     {
       "source": "cointelegraph",
@@ -29,6 +29,56 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
+      "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+      "desc": "Bamboo entered voluntary administration as it faces liquidity pressure from the insolvency of a service provider and a market downturn.",
+      "date": "2026-12-14T08:18:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+      "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
+      "date": "2026-12-14T08:13:59.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+      "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
+      "date": "2026-12-14T07:36:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+      "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+      "desc": "Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees.",
+      "date": "2026-12-14T07:26:27.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Etherscan Discloses Server Breach After Security Review",
+      "link": "https://thedefiant.io/news/security/etherscan-discloses-server-breach-after-security-review",
+      "desc": "The Ethereum explorer began applying patches and rotating credentials. It has not said whether customer API keys were affected.",
+      "date": "2026-12-14T07:19:59.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -169,13 +219,7 @@
       "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
       "date": "2026-12-13T07:07:00.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -295,26 +339,6 @@
       "link": "https://thedefiant.io/news/defi/phoenix-overtakes-jupiter-in-solana-perps-open-interest",
       "desc": "Phoenix’s open interest grew more than sixfold in 26 days, according to DefiLlama. The tracker separately shows about $52 million in open positions across three currency pairs.",
       "date": "2026-12-12T15:34:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "MetaMask to End Validator and Pooled Staking Jan. 31",
-      "link": "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31",
-      "desc": "MetaMask urges users to start unstaking early. Lido and Rocket Pool positions can stay open, but users will have to manage them on the providers’ sites.",
-      "date": "2026-12-12T06:44:22.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-      "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
-      "date": "2026-12-12T06:44:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
