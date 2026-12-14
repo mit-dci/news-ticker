@@ -1,13 +1,25 @@
 {
-  "generatedAt": "2026-12-14T02:19:36.724Z",
+  "generatedAt": "2026-12-14T04:17:12.453Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 291,
+  "successCount": 16,
+  "filteredOut": 264,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429"
+    "COINDESK: COINDESK: HTTP 429",
+    "FINEXTRA: FINEXTRA: HTTP 403"
   ],
   "dupsMerged": 5,
   "items": [
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
+      "date": "2026-12-14T02:25:13.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "decrypt",
       "sourceName": "DECRYPT",
@@ -31,6 +43,16 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17",
+      "link": "https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17",
+      "desc": "VVS Finance says Cronos holders can still deposit WBTC before the cutoff. Withdrawals are already disabled, and the exchange will convert remaining balances to bitcoin later.",
+      "date": "2026-12-14T04:00:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
@@ -48,16 +70,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
       "date": "2026-12-14T00:02:43.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
-      "link": "https://www.finextra.com/newsarticle/48891/canadian-fintech-hires-david-merriby-as-ceo-of-future-koho-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Canadian fintech Koho has put together an executive team, led by American Express and Capital One veteran David Merriby, for its planned future bank.",
-      "date": "2026-12-14T00:01:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -294,46 +306,6 @@
       "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
       "desc": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
       "date": "2026-12-12T05:40:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ex-Supermicro Sales Director Sues Over China Chip Warning",
-      "link": "https://thedefiant.io/frontier/regulation/ex-supermicro-sales-director-sues-over-china-chip-warning",
-      "desc": "Joshua Brown says he was fired about a month after flagging a possible export violation. Supermicro and CEO Charles Liang deny the firing was unlawful and have asked a judge to dismiss the suit.",
-      "date": "2026-12-12T02:50:25.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "FDIC Finalizes Stablecoin Rule With $5 Million Floor",
-      "link": "https://thedefiant.io/converge/regulation/fdic-finalizes-stablecoin-rule-with-5-million-floor",
-      "desc": "The GENIUS Act rule takes effect Jan. 18, 2027, and sets out how eligible state banks and savings associations can apply to issue payment stablecoins through subsidiaries.",
-      "date": "2026-12-12T02:49:35.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Global Server Revenue Nearly Doubles to $227.6 Billion",
-      "link": "https://thedefiant.io/frontier/ai/global-server-revenue-nearly-doubles-to-227-6-billion",
-      "desc": "GPU-accelerated systems accounted for 57.3% of third-quarter vendor revenue, IDC says. Non-accelerated server revenue grew faster than GPU server revenue.",
-      "date": "2026-12-12T02:49:12.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Fed Plans $10 Billion in T-Bill Buys to Bolster Reserves",
-      "link": "https://thedefiant.io/converge/markets/fed-plans-10-billion-in-t-bill-buys-to-bolster-reserves",
-      "desc": "The New York Fed scheduled six bill-buying operations through Jan. 12, covering about $12.4 billion in reinvestments and the first planned reserve-management purchases since the July–August period.",
-      "date": "2026-12-12T02:48:29.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
