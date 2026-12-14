@@ -1,10 +1,11 @@
 {
-  "generatedAt": "2026-12-14T08:19:18.501Z",
+  "generatedAt": "2026-12-14T10:13:58.662Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 291,
+  "successCount": 16,
+  "filteredOut": 260,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429"
+    "COINDESK: COINDESK: HTTP 429",
+    "FINEXTRA: FINEXTRA: HTTP 403"
   ],
   "dupsMerged": 4,
   "items": [
@@ -29,6 +30,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Cosmos Hub’s ATOM Trades Below $1, Above December Low",
+      "link": "https://thedefiant.io/news/markets/cosmos-hub-s-atom-trades-below-1-above-december-low",
+      "desc": "ATOM fell much more than bitcoin or ether over the past week, but it was still above the record low CoinGecko logged on Dec. 4.",
+      "date": "2026-12-14T09:17:18.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -143,16 +154,6 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
-      "link": "https://www.finextra.com/newsarticle/48891/canadian-fintech-hires-david-merriby-as-ceo-of-future-koho-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Canadian fintech Koho has put together an executive team, led by American Express and Capital One veteran David Merriby, for its planned future bank.",
-      "date": "2026-12-14T00:01:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Google Opens Gemini 4 to Outside Coding Agents in Ultra Pilot",
@@ -189,6 +190,16 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
       "desc": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
       "date": "2026-12-13T17:01:42.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good”",
+      "link": "https://bitcoinmagazine.com/videos/cynthia-lummis-parting-warning-to-bitcoiners-the-governments-going-to-be-up-to-no-good",
+      "desc": "▶Bitcoin Magazine Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good” As she prepares to leave the Senate, Cynthia Lummis has a warning for Bitcoiners: the government may be up to no good, and that's exactly why you need to keep an eye on Washington. This post Cynthia Lummis’ Parting Warning to Bitcoiners: “The Government’s Going to Be Up to No Good” first appeared on Bitcoin Magazine and is written by Mark Mason.",
+      "date": "2026-12-13T15:00:04.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
