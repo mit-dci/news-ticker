@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-14T04:17:12.453Z",
+  "generatedAt": "2026-12-14T06:31:30.491Z",
   "sourceCount": 18,
-  "successCount": 16,
-  "filteredOut": 264,
+  "successCount": 17,
+  "filteredOut": 293,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429",
-    "FINEXTRA: FINEXTRA: HTTP 403"
+    "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 5,
   "items": [
@@ -30,6 +29,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-14T05:54:37.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+      "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+      "desc": "The bitcoin OG received 3,901 BTC when the stack was valued at about $35.77 million in 2020., according to onchain data.",
+      "date": "2026-12-14T04:34:37.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -74,6 +93,16 @@
       "termBoost": 0
     },
     {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
+      "link": "https://www.finextra.com/newsarticle/48891/canadian-fintech-hires-david-merriby-as-ceo-of-future-koho-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Canadian fintech Koho has put together an executive team, led by American Express and Capital One veteran David Merriby, for its planned future bank.",
+      "date": "2026-12-14T00:01:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Google Opens Gemini 4 to Outside Coding Agents in Ultra Pilot",
@@ -110,16 +139,6 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
       "desc": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
       "date": "2026-12-13T17:01:42.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-13T14:25:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -296,16 +315,6 @@
       "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
       "date": "2026-12-12T06:44:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-      "desc": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
-      "date": "2026-12-12T05:40:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
