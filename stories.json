@@ -1,21 +1,27 @@
 {
-  "generatedAt": "2026-12-15T14:14:24.912Z",
+  "generatedAt": "2026-12-15T16:15:01.477Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 238,
+  "filteredOut": 234,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 7,
+  "dupsMerged": 9,
   "items": [
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
-      "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
-      "desc": "RedStone is testing post-quantum signatures for tokenized fund data on Ethereum, including BlackRock's BUIDL.",
-      "date": "2026-12-15T13:35:02.000Z",
-      "alsoAt": [],
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "RedStone and Securitize bring post-quantum-signed oracle data to Ethereum",
+      "link": "https://www.finextra.com/pressarticle/111974/redstone-and-securitize-bring-post-quantum-signed-oracle-data-to-ethereum?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "RedStone, the data layer for institutional DeFi, today announced that it has delivered the first post-quantum-signed oracle data to Ethereum, in partnership with Securitize (NYSE: SECZ), the leader in tokenized assets.",
+      "date": "2026-12-15T14:24:00.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426"
+        }
+      ],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -63,6 +69,107 @@
       "termBoost": 0
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Nvidia Releases Nemotron 3.5 Decision With Open Weights",
+      "link": "https://thedefiant.io/frontier/ai/nvidia-releases-nemotron-3-5-decision-with-open-weights",
+      "desc": "The 8B model scores preset options instead of writing an answer. Lambda’s tests show how quickly long requests can pile up on a single GPU.",
+      "date": "2026-12-15T16:14:14.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Kreatorhood NFT Drain Traced to Years-Old Approvals",
+      "link": "https://thedefiant.io/news/hacks/kreatorhood-nft-drain-traced-to-years-old-approvals",
+      "desc": "Former users of Kreatorhood and NiftyConnect should check three Ethereum contracts for lingering permissions, including wrapped ether allowances on Kreatorhood.",
+      "date": "2026-12-15T16:08:41.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+      "link": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+      "desc": "K33 said some 60.7% of bitcoin’s circulating supply is now held at a loss, the highest proportion since 2015.",
+      "date": "2026-12-15T16:05:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "SEC Staff Give WisdomTree’s Tokenized ETF No-Action Relief",
+      "link": "https://thedefiant.io/converge/regulation/sec-staff-give-wisdomtree-s-tokenized-etf-no-action-relief",
+      "desc": "The proposed fund would give brokerage and wallet holders the same voting and dividend rights. WisdomTree says shares could move between approved wallets after hours.",
+      "date": "2026-12-15T15:56:33.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+      "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+      "desc": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
+      "date": "2026-12-15T15:54:09.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/security/ledger-details-taproot-signing-flaw-in-its-bitcoin-app"
+        },
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Bloomberg’s McGlone Calls Bitcoin a ‘Complete Stock Puppet,’ Warns $10,000 Is Next",
+      "link": "https://bitcoinmagazine.com/news/bloombergs-mike-mcglone-calls-stock-slide",
+      "desc": "Bitcoin Magazine Bloomberg’s McGlone Calls Bitcoin a ‘Complete Stock Puppet,’ Warns $10,000 Is Next Bloomberg Intelligence senior commodity strategist Mike McGlone said bitcoin is “a complete stock puppet” and predicted the S&P 500’s total return will turn negative by year end, as he held to his $10,000 bitcoin target. This post Bloomberg’s McGlone Calls Bitcoin a ‘Complete Stock Puppet,’ Warns $10,000 Is Next first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-15T15:46:44.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "ZKsync Reports Sub-Second Median for Ethereum Proofs",
+      "link": "https://thedefiant.io/news/infrastructure/zksync-reports-sub-second-median-for-ethereum-proofs",
+      "desc": "Earthbender took a median 0.75 seconds on one server GPU across 7,200 past mainnet blocks, ZKsync said. The test stopped at proof generation.",
+      "date": "2026-12-15T15:46:10.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+      "link": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+      "desc": "The Bank of England retained its £40 billion stablecoin issuance cap, alongside stringent reserve requirements and redemption obligations.",
+      "date": "2026-12-15T15:10:47.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Input Output Targets First Half of 2027 for Cardano ‘Mini-PQ’",
+      "link": "https://thedefiant.io/news/blockchains/input-output-targets-first-half-of-2027-for-cardano-mini-pq",
+      "desc": "The developer’s accelerated roadmap lists an emergency plan and ‘mini-PQ’ activation for the first half of 2027, but does not set a mainnet upgrade date.",
+      "date": "2026-12-15T14:46:28.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
@@ -72,6 +179,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Cap Details Fixed-Rate Lending Revamp for January",
+      "link": "https://thedefiant.io/news/defi/cap-details-fixed-rate-lending-revamp-for-january",
+      "desc": "The planned upgrade would queue withdrawals when liquidity runs short and make USDC the only asset used to mint or redeem cUSD.",
+      "date": "2026-12-15T14:20:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -103,6 +220,16 @@
           "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Circle applies for Brazilian license",
+      "link": "https://www.finextra.com/newsarticle/48898/circle-applies-for-brazilian-license?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "USDC issuer Circle Internet Group is targeting the lucrative Brazilian market, applying for a virtual asset service provider (Vasp) license in the country and opening a São Paulo office.",
+      "date": "2026-12-15T14:03:00.000Z",
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -296,22 +423,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ledger Details Taproot Signing Flaw in Its Bitcoin App",
-      "link": "https://thedefiant.io/news/security/ledger-details-taproot-signing-flaw-in-its-bitcoin-app",
-      "desc": "The hardware wallet maker traced the flaw to biased random numbers and said updating won’t protect keys exposed by earlier signatures.",
-      "date": "2026-12-15T10:52:46.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
@@ -442,17 +553,6 @@
       "termBoost": 0
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-      "desc": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
-      "date": "2026-12-13T15:01:03.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "US states sue to block CFTC’s new prediction market rule",
@@ -503,36 +603,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Google Weighed Nscale Stake Tied to Chip Sales: Reuters",
-      "link": "https://thedefiant.io/frontier/ai/google-weighed-nscale-stake-tied-to-chip-sales-reuters",
-      "desc": "The Nvidia-backed cloud provider is seeking financing for a West Virginia data center intended to serve Anthropic.",
-      "date": "2026-12-14T23:32:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Zcash Hits Lowest Since Aug. 21 on Kraken",
-      "link": "https://thedefiant.io/news/markets/zcash-hits-lowest-since-aug-21-on-kraken",
-      "desc": "ZEC touched $601.23 on Kraken and fell 12.9% over 24 hours, a steeper drop than bitcoin or ether. Since Nov. 20, bitcoin has lost more.",
-      "date": "2026-12-14T23:07:15.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Falls Below $46,000 as Ether Slips Under $1,400",
-      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400",
-      "desc": "Ether fell 5.6% in 24 hours on Coinbase, outpacing bitcoin’s 4.4% drop. Both stayed above their Dec. 5 lows.",
-      "date": "2026-12-14T22:51:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
@@ -549,16 +619,6 @@
       "link": "https://bitcoinmagazine.com/videos/bloomberg-analyst-who-called-bitcoins-50-crash-the-stock-market-is-next",
       "desc": "▶Bitcoin Magazine Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next Bloomberg Intelligence strategist Mike McGlone turned bearish on Bitcoin near the top, and he still sees the price heading toward $10,000. This post Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next first appeared on Bitcoin Magazine and is written by Patrick Green.",
       "date": "2026-12-14T22:30:01.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Kodiak Starts Driverless IKEA Freight Runs in Texas",
-      "link": "https://thedefiant.io/frontier/technology/kodiak-starts-driverless-ikea-freight-runs-in-texas",
-      "desc": "The overnight service runs with no one in the cab on a 219-mile stretch between Dallas and Houston, not the full delivery route.",
-      "date": "2026-12-14T22:17:59.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -713,32 +773,12 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Tom Lee says risk-asset selloff is ‘largely behind us’ as Bitmine buys another 7,578 ETH, repurchases $121M in shares",
-      "link": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
-      "desc": "The firm's total ether holdings now stand at approximately 6.11 million ETH, including 5.23 million ETH in staked assets.",
-      "date": "2026-12-14T14:39:11.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
       "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
       "date": "2026-12-14T13:22:54.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
-      "link": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
-      "desc": "Strategy's latest purchases came during a week that saw bitcoin end a run of nine consecutive weeks of losses.",
-      "date": "2026-12-14T13:08:05.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -809,16 +849,6 @@
       "link": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies.",
       "date": "2026-12-14T10:25:49.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
-      "link": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
-      "desc": "Etherscan is still investigating the incident to determine the exact scope and potential impact of the Microsoft vulnerabilities.",
-      "date": "2026-12-14T10:24:52.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
