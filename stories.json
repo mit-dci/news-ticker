@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T02:19:22.696Z",
+  "generatedAt": "2026-12-15T04:15:26.133Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 256,
+  "filteredOut": 255,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
@@ -50,6 +50,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Signing Flaws Exposed $6.6M in Crypto, Study Finds",
+      "link": "https://thedefiant.io/news/security/signing-flaws-exposed-6-6m-in-crypto-study-finds",
+      "desc": "Researchers recovered 410,566 private keys. Just 678 Bitcoin Taproot keys accounted for about 98% of the exposed value, and a software fix cannot secure keys already compromised.",
+      "date": "2026-12-15T03:57:04.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Re Plans to Restore Instant reUSD Exits Instead of Queue",
+      "link": "https://thedefiant.io/news/defi/re-plans-to-restore-instant-reusd-exits-instead-of-queue",
+      "desc": "The reinsurance protocol says it will use fresh liquidity for immediate payouts as capital is released. reUSD’s locked value fell to $163 million on Dec. 14.",
+      "date": "2026-12-15T03:03:37.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "decrypt",
@@ -371,16 +391,6 @@
       "link": "https://thedefiant.io/frontier/technology/antares-nuclear-raises-465-million-for-microreactors",
       "desc": "Paradigm led the equity portion of the Series D. Antares plans to test an electricity-producing reactor in 2027 before deploying one at Fort Bragg.",
       "date": "2026-12-14T19:32:16.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "MetaMask Adds Robinhood Stock Tokens Through Arcus",
-      "link": "https://thedefiant.io/news/defi/metamask-adds-robinhood-stock-tokens-through-arcus",
-      "desc": "Arcus says it quotes 250 or more stock tokens in the wallet’s browser extension and mobile app. MetaMask’s standard swap fee still applies.",
-      "date": "2026-12-14T19:15:05.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
