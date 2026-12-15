@@ -1,13 +1,35 @@
 {
-  "generatedAt": "2026-12-15T12:19:40.160Z",
+  "generatedAt": "2026-12-15T14:14:24.912Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 243,
+  "filteredOut": 238,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 6,
+  "dupsMerged": 7,
   "items": [
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+      "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+      "desc": "RedStone is testing post-quantum signatures for tokenized fund data on Ethereum, including BlackRock's BUIDL.",
+      "date": "2026-12-15T13:35:02.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
+      "link": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
+      "desc": "Swissquote and Taurus signed a live USDC transfer on Circle's Arc blockchain with NIST's SLH-DSA post-quantum signature via an ERC-4337 smart account.",
+      "date": "2026-12-15T13:00:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "block",
       "sourceName": "THE BLOCK",
@@ -15,17 +37,6 @@
       "link": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
       "desc": "Circle outlined three principles guiding its post-quantum roadmap: crypto-agility, hybrid verification, and backwards compatibility.",
       "date": "2026-12-15T10:18:41.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Bitget Unveils Post-Quantum Roadmap to Move Cold-Storage Bitcoin by Year-End",
-      "link": "https://bitcoinmagazine.com/news/bitget-unveils-post-quantum-roadmap",
-      "desc": "Bitcoin Magazine Bitget Unveils Post-Quantum Roadmap to Move Cold-Storage Bitcoin by Year-End Bitget unveiled a post-quantum roadmap Monday, saying it will move its long-held cold-storage bitcoin to fresh addresses with unexposed public keys before the end of 2026. This post Bitget Unveils Post-Quantum Roadmap to Move Cold-Storage Bitcoin by Year-End first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-14T16:55:00.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -61,6 +72,128 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Binance Hack Drives Record $9.62B in Losses, CertiK Says",
+      "link": "https://thedefiant.io/news/security/binance-hack-drives-record-9-62b-in-losses-certik-says",
+      "desc": "Five incidents accounted for nearly 80% of gross losses through Dec. 14. Even without the largest breach in each year, CertiK’s tally rose by a third from 2025.",
+      "date": "2026-12-15T14:11:58.000Z",
+      "alsoAt": [
+        {
+          "source": "DECRYPT",
+          "sourceId": "decrypt",
+          "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
+      "link": "https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw",
+      "desc": "Bitcoin Magazine Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System Ledger published a technical report on the flaw that exposed Bitcoin Taproot keys, tracing it to a random-number function in Ledger OS, and said it is working with investigators to track and freeze affected funds. This post Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-15T14:05:00.000Z",
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Chainlink Brings Live NYSE Stock and ETF Data Onchain",
+      "link": "https://thedefiant.io/converge/infrastructure/chainlink-brings-live-nyse-stock-and-etf-data-onchain",
+      "desc": "Three feeds are live through DataLink, giving institutions exchange data to price tokenized securities and value collateral.",
+      "date": "2026-12-15T13:50:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-15T13:46:23.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "HKEX Accepts After-Hours Advance Margin Deposits in e-HKD",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/hkex-accepts-after-hours-advance-margin-deposits-in-e-hkd",
+      "desc": "Eligible clearing members can make advance margin deposits through three settlement banks to free up room under their position limits, ahead of a planned 75-minute extension to night trading.",
+      "date": "2026-12-15T13:43:23.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "US Producer-Price Inflation Slows to 5.7% in November",
+      "link": "https://thedefiant.io/news/markets/us-producer-price-inflation-slows-to-5-7-in-november",
+      "desc": "A drop in gasoline prices pulled the index down 0.1% from October, even as both core measures rose 0.4% on the month.",
+      "date": "2026-12-15T13:40:38.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+      "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+      "desc": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
+      "date": "2026-12-15T13:38:39.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par",
+      "link": "https://bitcoinmagazine.com/news/strive-asst-raises-sata-dividend-to-13-50",
+      "desc": "Bitcoin Magazine Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par Strive raised the annual dividend rate on its SATA preferred stock to 13.50% from 13.25%, effective Jan. 1, after SATA closed Monday at $67.94, 32% below its $100 stated amount. This post Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-15T13:18:04.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+      "link": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.",
+      "date": "2026-12-15T13:17:47.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bank of England Keeps £40 Billion Cap on Systemic Sterling Stablecoins",
+      "link": "https://thedefiant.io/converge/regulation/bank-of-england-keeps-40-billion-cap-on-systemic-sterling-stablecoins",
+      "desc": "The final code sets reserve rules for sterling stablecoin issuers deemed systemic and imposes a 24-hour redemption deadline, with limited exceptions. It is not yet in force.",
+      "date": "2026-12-15T13:11:47.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Wallet Pulls 300 Million USDC From Aave, Then Returns It",
+      "link": "https://thedefiant.io/news/defi/wallet-pulls-300-million-usdc-from-aave-then-returns-it",
+      "desc": "The withdrawal briefly cut available USDC in Aave V3’s main Ethereum reserve by more than half and pushed the variable borrow rate from 4.33% to 4.72%.",
+      "date": "2026-12-15T12:22:45.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -169,7 +302,13 @@
       "link": "https://thedefiant.io/news/security/ledger-details-taproot-signing-flaw-in-its-bitcoin-app",
       "desc": "The hardware wallet maker traced the flaw to biased random numbers and said updating won’t protect keys exposed by earlier signatures.",
       "date": "2026-12-15T10:52:46.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -239,16 +378,6 @@
       "link": "https://thedefiant.io/frontier/ai/pixverse-v7-tops-artificial-analysis-s-text-to-video-board-with-audio",
       "desc": "Artificial Analysis lists V7 at $8.45 per minute of 1080p output versus HappyWan’s $12 Singapore rate. Alibaba’s model still ranks first on the image-to-video board with audio.",
       "date": "2026-12-15T06:17:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-15T05:43:28.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -330,13 +459,7 @@
       "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
       "date": "2026-12-15T01:43:07.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/regulation/24-states-sue-to-block-cftc-prediction-market-rule"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -346,16 +469,6 @@
       "link": "https://thedefiant.io/news/hacks/dymension-says-hub-exploit-drained-about-379-000",
       "desc": "The project says an emergency measure blocked the vulnerability and that DYM, staking and RollApp funds were unaffected.",
       "date": "2026-12-15T00:48:26.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Stablecoin Rules Are Falling Into Place. Now Comes the CFO Test.",
-      "link": "https://www.pymnts.com/cryptocurrency/2026/stablecoin-rules-are-falling-into-place-now-comes-the-cfo-test/",
-      "desc": "For much of 2026, the biggest question surrounding stablecoins was whether they could operate within the regulated financial system. In 2027, the more consequential question may be whether they deserve a place on corporate balance sheets. On Dec. 10, the Federal Deposit Insurance Corporation (FDIC) approved its final rule implementing the GENIUS Act, joining the […] The post Stablecoin Rules Are Falling Into Place. Now Comes the CFO Test. appeared first on PYMNTS.com.",
-      "date": "2026-12-15T00:27:22.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -450,16 +563,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Polymarket Switches DeFi Trading to New NEX Engine",
-      "link": "https://thedefiant.io/news/defi/polymarket-switches-defi-trading-to-new-nex-engine",
-      "desc": "Polymarket reported a roughly 200-fold gap in order placement response times at the 99th percentile. It tested NEX in a sandbox over a private connection.",
-      "date": "2026-12-14T22:17:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Sen. Lummis Warns Bitcoiners the Government Is ‘Going to Be Up to No Good’",
@@ -490,16 +593,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Franklin Templeton Holds Lead in Tokenized Treasuries",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/franklin-templeton-holds-lead-in-tokenized-treasuries",
-      "desc": "Token Terminal puts Franklin’s share at about 21%, up from 9% at the start of 2026. RWA.xyz also ranks it first, but shows Ondo much closer.",
-      "date": "2026-12-14T21:44:05.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Bitcoin: Crashing Upward",
@@ -526,13 +619,7 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
       "desc": "The Office of the Comptroller of the Currency is urging stablecoin issuers to submit applications for federal licensing in the coming weeks.",
       "date": "2026-12-14T20:32:08.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/converge/regulation/occ-opens-stablecoin-licensing-ahead-of-jan-18-rule"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -592,16 +679,6 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
       "desc": "Mallers warned that compromising property rights would make Bitcoin (BTC) forever irrelevant to the world.",
       "date": "2026-12-14T17:40:15.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "The Global Issue:",
-      "link": "https://bitcoinmagazine.com/print/the-global-issue",
-      "desc": "Bitcoin Magazine The Global Issue: The Global Issue takes a trip away from the Western-centric markets and political arena to see what Bitcoiners are actually using Bitcoin for in the rest of the world. This post The Global Issue: first appeared on Bitcoin Magazine and is written by Shinobi.",
-      "date": "2026-12-14T16:56:20.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -746,16 +823,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
-      "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
-      "desc": "Bamboo entered voluntary administration as it faces liquidity pressure from the insolvency of a service provider and a market downturn.",
-      "date": "2026-12-14T08:18:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
@@ -772,26 +839,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
       "date": "2026-12-14T07:36:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
-      "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
-      "desc": "Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees.",
-      "date": "2026-12-14T07:26:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
-      "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
-      "desc": "The bitcoin OG received 3,901 BTC when the stack was valued at about $35.77 million in 2020., according to onchain data.",
-      "date": "2026-12-14T04:34:37.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
