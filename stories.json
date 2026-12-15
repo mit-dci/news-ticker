@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T00:33:31.917Z",
+  "generatedAt": "2026-12-15T02:19:22.696Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 257,
+  "filteredOut": 256,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 5,
+  "dupsMerged": 6,
   "items": [
     {
       "source": "bitcoinmag",
@@ -61,6 +61,32 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "US states sue to block CFTC’s new prediction market rule",
+      "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
+      "date": "2026-12-15T01:43:07.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/regulation/24-states-sue-to-block-cftc-prediction-market-rule"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Dymension Says Hub Exploit Drained About $379,000",
+      "link": "https://thedefiant.io/news/hacks/dymension-says-hub-exploit-drained-about-379-000",
+      "desc": "The project says an emergency measure blocked the vulnerability and that DYM, staking and RollApp funds were unaffected.",
+      "date": "2026-12-15T00:48:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "pymnts",
@@ -189,16 +215,6 @@
       "link": "https://thedefiant.io/news/defi/polymarket-switches-defi-trading-to-new-nex-engine",
       "desc": "Polymarket reported a roughly 200-fold gap in order placement response times at the 99th percentile. It tested NEX in a sandbox over a private connection.",
       "date": "2026-12-14T22:17:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "24 States Sue to Block CFTC Prediction Market Rule",
-      "link": "https://thedefiant.io/news/regulation/24-states-sue-to-block-cftc-prediction-market-rule",
-      "desc": "The coalition wants a federal court to delay the rule’s Feb. 8 start and declare that it does not override state sports gambling laws.",
-      "date": "2026-12-14T22:15:57.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -375,16 +391,6 @@
       "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
       "desc": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
       "date": "2026-12-14T19:09:41.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Apple Delays Siri Recap and Live Rewind for Apple Watch",
-      "link": "https://thedefiant.io/frontier/ai/apple-delays-siri-recap-and-live-rewind-for-apple-watch",
-      "desc": "The opt-in tools will stay in developer and public betas. Apple did not give a new date for a wider release.",
-      "date": "2026-12-14T18:36:10.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
