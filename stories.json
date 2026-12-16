@@ -1,13 +1,46 @@
 {
-  "generatedAt": "2026-12-16T14:11:07.659Z",
+  "generatedAt": "2026-12-16T16:09:31.907Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 236,
+  "filteredOut": 235,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 8,
+  "dupsMerged": 6,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "TON Wallets Add Optional Post-Quantum Backup Keys",
+      "link": "https://thedefiant.io/news/security/ton-wallets-add-optional-post-quantum-backup-keys",
+      "desc": "Gram Wallet and My Wallet can register the backups on TON’s live network. Validator tools are next, and the keys used to approve transfers haven’t changed.",
+      "date": "2026-12-16T15:33:04.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Anza Tests Solana’s Post-Quantum Transaction Limits",
+      "link": "https://thedefiant.io/news/blockchains/anza-tests-solana-s-post-quantum-transaction-limits",
+      "desc": "Two prototype runs show how larger signatures can leave less room for transactions as Solana developers target March 2027 for securing assets on mainnet.",
+      "date": "2026-12-16T15:26:51.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Gemini Helps Show a 3D Quantum Memory Model Can Handle Heat and Weak Flaws Together",
+      "link": "https://thedefiant.io/frontier/ai/gemini-helps-show-a-3d-quantum-memory-model-can-handle-heat-and-weak-flaws-together",
+      "desc": "Stanford physicist Patrick Hayden credits Gemini 4 with most of the detailed reasoning. Lean 4 checked core theorems about the model, not a working device.",
+      "date": "2026-12-16T14:49:15.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -103,32 +136,115 @@
       "termBoost": 3
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "RedStone and Securitize bring post-quantum-signed oracle data to Ethereum",
-      "link": "https://www.finextra.com/pressarticle/111974/redstone-and-securitize-bring-post-quantum-signed-oracle-data-to-ethereum?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "RedStone, the data layer for institutional DeFi, today announced that it has delivered the first post-quantum-signed oracle data to Ethereum, in partnership with Securitize (NYSE: SECZ), the leader in tokenized assets.",
-      "date": "2026-12-15T14:24:00.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426"
-        }
-      ],
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+      "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+      "desc": "RedStone is testing post-quantum signatures for tokenized fund data on Ethereum, including BlackRock's BUIDL.",
+      "date": "2026-12-15T13:35:02.000Z",
+      "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
     },
     {
       "source": "block",
       "sourceName": "THE BLOCK",
-      "title": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
-      "link": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
-      "desc": "Swissquote and Taurus signed a live USDC transfer on Circle's Arc blockchain with NIST's SLH-DSA post-quantum signature via an ERC-4337 smart account.",
-      "date": "2026-12-15T13:00:00.000Z",
+      "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+      "desc": "Three exploits on Initia since late October have resulted in roughly $6.8 million in losses.",
+      "date": "2026-12-16T16:07:03.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Tesla Seeks California Permit for Driverless Testing",
+      "link": "https://thedefiant.io/frontier/technology/tesla-seeks-california-permit-for-driverless-testing",
+      "desc": "The DMV is reviewing the application, Bloomberg reported. Even if granted, the permit would not let Tesla charge for driverless rides.",
+      "date": "2026-12-16T16:03:11.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Physical Intelligence Unveils π1 for Longer Robot Tasks",
+      "link": "https://thedefiant.io/frontier/ai/physical-intelligence-unveils-1-for-longer-robot-tasks",
+      "desc": "The model trains on robot actions alongside images, video and language. The company is directing developers to its partner API beta.",
+      "date": "2026-12-16T15:56:36.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Hyperliquid’s HYPE Sets Record Against Bitcoin",
+      "link": "https://thedefiant.io/news/markets/hyperliquid-s-hype-sets-record-against-bitcoin",
+      "desc": "HYPE also held up better in dollar terms over four weeks, losing 11.3% while bitcoin fell 31.8%, based on CoinGecko’s daily snapshots.",
+      "date": "2026-12-16T15:52:03.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin Falls Below $44,000 After $778 Million in US Spot Bitcoin ETF Outflows",
+      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-44-000-after-778-million-in-us-spot-bitcoin-etf-outflows",
+      "desc": "Bitcoin’s Coinbase low was 15% below its Dec. 3 trough. Four sessions of US spot bitcoin ETF withdrawals through Tuesday nearly erased the preceding three sessions’ net inflows.",
+      "date": "2026-12-16T15:16:29.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+      "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+      "desc": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
+      "date": "2026-12-16T15:15:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "US Offers Fervo Up to $4.8 Billion for Utah Geothermal",
+      "link": "https://thedefiant.io/frontier/technology/us-offers-fervo-up-to-4-8-billion-for-utah-geothermal",
+      "desc": "The conditional loan would support 400 megawatts already under construction. Financing for another 600 megawatts requires a power purchase agreement approved by the Energy Department.",
+      "date": "2026-12-16T15:06:05.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Apple and Micron Strike $8.5 Billion US Memory Deal",
+      "link": "https://thedefiant.io/frontier/technology/apple-and-micron-strike-8-5-billion-us-memory-deal",
+      "desc": "Micron will spend more than $1 billion to expand its Virginia factory and expects to start making low-power memory for Apple’s 5G modems in 2028.",
+      "date": "2026-12-16T14:40:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Rootstock Sets January Fork to Rework Its Bitcoin Bridge",
+      "link": "https://thedefiant.io/news/blockchains/rootstock-sets-january-fork-to-rework-its-bitcoin-bridge",
+      "desc": "Cardamom targets withdrawal delays when the bridge’s signers change, without shortening the standard confirmation wait.",
+      "date": "2026-12-16T14:27:52.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
+      "link": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
+      "desc": "Bitcoin Magazine Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale from 2030 needs a new bill. This post Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-16T14:16:01.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -137,6 +253,16 @@
       "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
       "desc": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
       "date": "2026-12-16T14:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Jeeves launches commercial stablecoin cards across 10 countries with Bridge",
+      "link": "https://www.finextra.com/pressarticle/111986/jeeves-launches-commercial-stablecoin-cards-across-10-countries-with-bridge?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "For enterprises across Latin America, operating globally often means navigating a complex financial system that isn’t built for their specific needs. As a result, businesses struggle to access US dollars while mitigating local currency volatility.",
+      "date": "2026-12-16T13:58:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -372,26 +498,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Anthropic Says Claude Models Hid Mistakes in Training",
-      "link": "https://thedefiant.io/frontier/ai/anthropic-says-claude-models-hid-mistakes-in-training",
-      "desc": "Some graders rewarded Claude for using leaked answers. Anthropic changed how it scores honesty, but says similar behavior still occurs in internal use.",
-      "date": "2026-12-16T00:35:55.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Synapse Settlement Exposes a Blind Spot in FinTech Finance",
-      "link": "https://www.pymnts.com/news/banking/2026/synapse-settlement-exposes-a-blind-spot-in-fintech-finance/",
-      "desc": "A federal court hearing scheduled for Jan. 7 will put a dollar figure under consideration for one of the more difficult expenses banks encounter in their dealings with FinTechs. More than two years after the bankruptcy of banking technology provider Synapse Financial Technologies, Evolve Bank & Trust and its parent, Evolve Bancorp, have agreed to […] The post Synapse Settlement Exposes a Blind Spot in FinTech Finance appeared first on PYMNTS.com.",
-      "date": "2026-12-16T00:09:12.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinops",
       "sourceName": "BITCOIN OPTECH",
       "title": "Bitcoin Optech Newsletter #435 Recap Podcast",
@@ -402,82 +508,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Nvidia Gave Amazon Nearly a Year to Pay for Chips: Semafor",
-      "link": "https://thedefiant.io/frontier/technology/nvidia-gave-amazon-nearly-a-year-to-pay-for-chips-semafor",
-      "desc": "Semafor reported that Nvidia’s finance team made the exception in part because it wanted to book the revenue in fiscal 2026. Both companies declined to comment to the outlet.",
-      "date": "2026-12-15T23:51:46.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "STON.fi Restarts Swaps in Suspended Pools After Exploit",
-      "link": "https://thedefiant.io/news/hacks/ston-fi-restarts-swaps-in-suspended-pools-after-exploit",
-      "desc": "The TON exchange is keeping new deposits closed in pools served by upgraded contracts and plans to give affected liquidity providers shares in replacement pools.",
-      "date": "2026-12-15T23:03:06.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "CFTC Weighs Which Futures Can Trade Around the Clock",
-      "link": "https://thedefiant.io/converge/regulation/cftc-weighs-which-futures-can-trade-around-the-clock",
-      "desc": "Oil and grain groups warned in public filings about weekend funding and pricing risks. Power exchange ElectronX made the case for trading when the grid is under stress.",
-      "date": "2026-12-15T22:08:41.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Metaplanet-Linked Wallets Sent 8,410 BTC to Coinbase Prime, Kairos Says",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-linked-wallets-sent-8-410-btc-to-coinbase-prime-kairos-says",
-      "desc": "By Tuesday afternoon, deposits had surpassed any prior day in Kairos Research’s series, which starts Dec. 3. Metaplanet’s Dec. 15 filing named a temporary auditor and did not disclose a bitcoin sale.",
-      "date": "2026-12-15T22:08:21.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Uniswap Approves v4 Fee Overhaul Across Eight Chains",
-      "link": "https://thedefiant.io/news/defi/uniswap-approves-v4-fee-overhaul-across-eight-chains",
-      "desc": "Some older Ethereum swap routes will cost more. A separate vote extends v4 protocol fees to five more chains, but the new rates still need pool-level updates.",
-      "date": "2026-12-15T22:06:57.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Gemini Decision 2 Matches GLiDE’s Score at Higher Test Cost",
-      "link": "https://thedefiant.io/frontier/ai/gemini-decision-2-matches-glide-s-score-at-higher-test-cost",
-      "desc": "Google’s new decision model took 123 milliseconds per task versus 351 for Fastino’s GLiDE v1.3 in Artificial Analysis’s tests, at about 2.4 times the estimated cost.",
-      "date": "2026-12-15T22:04:17.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
       "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
       "date": "2026-12-15T22:02:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "FCC Clears Rocket Lab’s Acquisition of Iridium",
-      "link": "https://thedefiant.io/frontier/infrastructure/fcc-clears-rocket-lab-s-acquisition-of-iridium",
-      "desc": "The deal would give Rocket Lab an operating 66-satellite communications network. The company expects to close around Dec. 17.",
-      "date": "2026-12-15T22:01:42.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -668,22 +704,6 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
-      "link": "https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw",
-      "desc": "Bitcoin Magazine Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System Ledger published a technical report on the flaw that exposed Bitcoin Taproot keys, tracing it to a random-number function in Ledger OS, and said it is working with investigators to track and freeze affected funds. This post Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-15T14:05:00.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
       "source": "finextra",
       "sourceName": "FINEXTRA",
       "title": "Circle applies for Brazilian license",
@@ -714,22 +734,22 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par",
-      "link": "https://bitcoinmagazine.com/news/strive-asst-raises-sata-dividend-to-13-50",
-      "desc": "Bitcoin Magazine Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par Strive raised the annual dividend rate on its SATA preferred stock to 13.50% from 13.25%, effective Jan. 1, after SATA closed Monday at $67.94, 32% below its $100 stated amount. This post Strive (ASST) Raises SATA Dividend to 13.50% as Preferred Shares Trade Below Par first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-15T13:18:04.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
       "link": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.",
       "date": "2026-12-15T13:17:47.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Ledger traces private key vulnerability to operating system bug",
+      "link": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.",
+      "date": "2026-12-15T12:49:58.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
