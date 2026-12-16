@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2026-12-16T18:11:43.229Z",
+  "generatedAt": "2026-12-16T20:11:23.568Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 234,
+  "filteredOut": 240,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 6,
+  "dupsMerged": 8,
   "items": [
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+      "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+      "desc": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
+      "date": "2026-12-16T18:12:13.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -15,39 +26,6 @@
       "link": "https://thedefiant.io/news/blockchains/optimism-sets-2027-target-for-post-quantum-upgrades",
       "desc": "OP Stack chains would change how they sign blocks and post batches. Separately, Optimism targets 2029 to finish what it calls an Ethereum-wide wallet migration.",
       "date": "2026-12-16T17:01:54.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "TON Wallets Add Optional Post-Quantum Backup Keys",
-      "link": "https://thedefiant.io/news/security/ton-wallets-add-optional-post-quantum-backup-keys",
-      "desc": "Gram Wallet and My Wallet can register the backups on TON’s live network. Validator tools are next, and the keys used to approve transfers haven’t changed.",
-      "date": "2026-12-16T15:33:04.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Anza Tests Solana’s Post-Quantum Transaction Limits",
-      "link": "https://thedefiant.io/news/blockchains/anza-tests-solana-s-post-quantum-transaction-limits",
-      "desc": "Two prototype runs show how larger signatures can leave less room for transactions as Solana developers target March 2027 for securing assets on mainnet.",
-      "date": "2026-12-16T15:26:51.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Gemini Helps Show a 3D Quantum Memory Model Can Handle Heat and Weak Flaws Together",
-      "link": "https://thedefiant.io/frontier/ai/gemini-helps-show-a-3d-quantum-memory-model-can-handle-heat-and-weak-flaws-together",
-      "desc": "Stanford physicist Patrick Hayden credits Gemini 4 with most of the detailed reasoning. Lean 4 checked core theorems about the model, not a working device.",
-      "date": "2026-12-16T14:49:15.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -114,17 +92,6 @@
       "termBoost": 3
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS",
-      "link": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
-      "desc": "Bitcoin Magazine Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS The first installment of a Nakamoto and UTXO research series said about 7.16 million BTC, or 35.6% of all unspent bitcoin, sits behind public keys that are visible on the blockchain. This post Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-15T17:36:07.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
@@ -134,6 +101,117 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Curve Adds Chainlink to Check Ethereum Block Data",
+      "link": "https://thedefiant.io/news/defi/curve-adds-chainlink-to-check-ethereum-block-data",
+      "desc": "The Chainlink relay is already in use on Base. Curve DAO voters are weighing a separate change to how governance decisions are carried out on 15 networks.",
+      "date": "2026-12-16T19:37:10.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Coinbase Rolls Out Tokens Tracking 11 iShares Funds",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/coinbase-rolls-out-tokens-tracking-11-ishares-funds",
+      "desc": "Eligible investors outside the US can trade the tokens around the clock on Base where liquidity is available. The tokens are not shares in the underlying iShares funds.",
+      "date": "2026-12-16T19:27:44.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714"
+        },
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/nfts-and-web3/coinbase-launches-pok-mon-card-packs-on-base"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+      "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+      "desc": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
+      "date": "2026-12-16T19:21:42.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ink Targets Q1 2027 Token Launch, Plans Public Sale",
+      "link": "https://thedefiant.io/news/tokens/ink-targets-q1-2027-token-launch-plans-public-sale",
+      "desc": "The Ink Foundation kept the planned supply at 1 billion tokens and named Kraken parent Payward as its first partner.",
+      "date": "2026-12-16T19:20:52.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Morpho Vaults Can Now Fund Fixed-Rate Midnight Loans",
+      "link": "https://thedefiant.io/news/defi/morpho-vaults-can-now-fund-fixed-rate-midnight-loans",
+      "desc": "Vaults can quote across markets without setting aside money for each offer. When a Blue-funded offer fills, only the amount needed for that fill moves.",
+      "date": "2026-12-16T19:15:34.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
+      "date": "2026-12-16T18:54:11.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Anduril Says Fury Downed a Target at Emerald Flag",
+      "link": "https://thedefiant.io/frontier/technology/anduril-says-fury-downed-a-target-at-emerald-flag",
+      "desc": "The Air Force confirmed a pilot-directed missile firing at the exercise. Fury’s July live-fire test used a digital target.",
+      "date": "2026-12-16T18:49:01.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Polygon Fork Helps Recover Nearly 70.5 Million POL",
+      "link": "https://thedefiant.io/news/blockchains/polygon-fork-helps-recover-nearly-70-5-million-pol",
+      "desc": "Salvador installed code at five blocked addresses on Dec. 14. Two transactions sent their POL to Polymarket and Binance recovery wallets two days later.",
+      "date": "2026-12-16T18:35:35.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ai2 Releases a Smaller MolmoWeb 2 Agent for Local Use",
+      "link": "https://thedefiant.io/frontier/ai/ai2-releases-a-smaller-molmoweb-2-agent-for-local-use",
+      "desc": "The 2B model can run with as little as 8 GB of GPU memory, Ai2 says. It scored 45.1% in the institute’s automated evaluation of live web tasks.",
+      "date": "2026-12-16T18:33:49.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Radiant Says Kaleidos Microreactor Reached Criticality",
+      "link": "https://thedefiant.io/frontier/technology/radiant-says-kaleidos-microreactor-reached-criticality",
+      "desc": "The reactor sustained a nuclear chain reaction in an Idaho lab test. Radiant still plans a continuous run of at least 150 hours at full power.",
+      "date": "2026-12-16T18:20:07.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -276,46 +354,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Tesla Seeks California Permit for Driverless Testing",
-      "link": "https://thedefiant.io/frontier/technology/tesla-seeks-california-permit-for-driverless-testing",
-      "desc": "The DMV is reviewing the application, Bloomberg reported. Even if granted, the permit would not let Tesla charge for driverless rides.",
-      "date": "2026-12-16T16:03:11.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Physical Intelligence Unveils π1 for Longer Robot Tasks",
-      "link": "https://thedefiant.io/frontier/ai/physical-intelligence-unveils-1-for-longer-robot-tasks",
-      "desc": "The model trains on robot actions alongside images, video and language. The company is directing developers to its partner API beta.",
-      "date": "2026-12-16T15:56:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Hyperliquid’s HYPE Sets Record Against Bitcoin",
-      "link": "https://thedefiant.io/news/markets/hyperliquid-s-hype-sets-record-against-bitcoin",
-      "desc": "HYPE also held up better in dollar terms over four weeks, losing 11.3% while bitcoin fell 31.8%, based on CoinGecko’s daily snapshots.",
-      "date": "2026-12-16T15:52:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Falls Below $44,000 After $778 Million in US Spot Bitcoin ETF Outflows",
-      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-44-000-after-778-million-in-us-spot-bitcoin-etf-outflows",
-      "desc": "Bitcoin’s Coinbase low was 15% below its Dec. 3 trough. Four sessions of US spot bitcoin ETF withdrawals through Tuesday nearly erased the preceding three sessions’ net inflows.",
-      "date": "2026-12-16T15:16:29.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
@@ -326,43 +364,19 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "US Offers Fervo Up to $4.8 Billion for Utah Geothermal",
-      "link": "https://thedefiant.io/frontier/technology/us-offers-fervo-up-to-4-8-billion-for-utah-geothermal",
-      "desc": "The conditional loan would support 400 megawatts already under construction. Financing for another 600 megawatts requires a power purchase agreement approved by the Energy Department.",
-      "date": "2026-12-16T15:06:05.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Apple and Micron Strike $8.5 Billion US Memory Deal",
-      "link": "https://thedefiant.io/frontier/technology/apple-and-micron-strike-8-5-billion-us-memory-deal",
-      "desc": "Micron will spend more than $1 billion to expand its Virginia factory and expects to start making low-power memory for Apple’s 5G modems in 2028.",
-      "date": "2026-12-16T14:40:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Rootstock Sets January Fork to Rework Its Bitcoin Bridge",
-      "link": "https://thedefiant.io/news/blockchains/rootstock-sets-january-fork-to-rework-its-bitcoin-bridge",
-      "desc": "Cardamom targets withdrawal delays when the bridge’s signers change, without shortening the standard confirmation wait.",
-      "date": "2026-12-16T14:27:52.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
       "link": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
       "desc": "Bitcoin Magazine Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale from 2030 needs a new bill. This post Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-16T14:16:01.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -396,16 +410,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Databricks Is Raising $4 Billion at a $236 Billion Valuation",
-      "link": "https://thedefiant.io/frontier/ai/databricks-is-raising-4-billion-at-a-236-billion-valuation",
-      "desc": "Databricks says its revenue run-rate topped $8 billion. It released an initial open-source version of Unity Ontology, one of two products it plans to fund with the raise.",
-      "date": "2026-12-16T13:42:23.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "finextra",
       "sourceName": "FINEXTRA",
       "title": "Onyze wins MiCA authorisation",
@@ -432,16 +436,6 @@
       "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
       "desc": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
       "date": "2026-12-16T13:01:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
-      "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
-      "desc": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV, SOXX, and IAU, offering eligible non-U.S. investors 24/7 trading on Base.",
-      "date": "2026-12-16T13:00:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -702,22 +696,6 @@
       "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
       "desc": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
       "date": "2026-12-15T15:54:09.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
-      "link": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
-      "desc": "The Bank of England retained its £40 billion stablecoin issuance cap, alongside stringent reserve requirements and redemption obligations.",
-      "date": "2026-12-15T15:10:47.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -832,42 +810,12 @@
       "termBoost": 0
     },
     {
-      "source": "ft",
-      "sourceName": "FINANCIAL TIMES",
-      "title": "Caribbean leader alleges ‘hysteria’ over bitcoin investor’s libertarian enclave",
-      "link": "https://www.ft.com/content/d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a?syn-25a6b1a6=1",
-      "desc": "Premier of Nevis defends plans to grant private development its own court and legal code amid backlash",
-      "date": "2026-12-15T05:00:18.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "US states sue to block CFTC’s new prediction market rule",
-      "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
-      "date": "2026-12-15T01:43:07.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "finextra",
       "sourceName": "FINEXTRA",
       "title": "UK fintech hiring growth slows in 2026",
       "link": "https://www.finextra.com/newsarticle/48896/uk-fintech-hiring-growth-slows-in-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
       "desc": "UK fintech vacancies are forecast to rise by just six per cent in 2026, a slowdown from growth of 28% in 2025, according to a report from Morgan McKinley and Vacancysoft Fintech.",
       "date": "2026-12-15T00:01:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-      "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”",
-      "date": "2026-12-14T23:39:02.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -888,26 +836,6 @@
       "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
       "desc": "Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before the GENIUS Act's January 18 compliance deadline.",
       "date": "2026-12-14T22:09:44.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-      "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-      "desc": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its hoard.",
-      "date": "2026-12-14T19:36:04.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
-      "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
-      "desc": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
-      "date": "2026-12-14T19:09:41.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
