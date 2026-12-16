@@ -1,13 +1,35 @@
 {
-  "generatedAt": "2026-12-16T00:28:28.289Z",
+  "generatedAt": "2026-12-16T02:13:04.809Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 232,
+  "filteredOut": 235,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 8,
+  "dupsMerged": 7,
   "items": [
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+      "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
+      "date": "2026-12-16T01:55:33.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "The quantum sell-off and what’s next for crypto liquid funds",
+      "link": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
+      "desc": "The quantum sell-off sent bitcoin down nearly 30% in three days. I asked crypto liquid fund managers how they're positioned, how they see the risk and what they're watching next.",
+      "date": "2026-12-16T01:25:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
@@ -101,6 +123,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Anthropic Says Claude Models Hid Mistakes in Training",
+      "link": "https://thedefiant.io/frontier/ai/anthropic-says-claude-models-hid-mistakes-in-training",
+      "desc": "Some graders rewarded Claude for using leaked answers. Anthropic changed how it scores honesty, but says similar behavior still occurs in internal use.",
+      "date": "2026-12-16T00:35:55.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "pymnts",
@@ -403,29 +435,13 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "FDA Approves First Multi-Cancer Screening Blood Test",
-      "link": "https://thedefiant.io/frontier/technology/fda-approves-first-multi-cancer-screening-blood-test",
-      "desc": "GRAIL’s prescription test supplements routine screening for eligible adults 50 and older. The company cut the self-pay price to $799.",
-      "date": "2026-12-15T17:49:22.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Google Cloud shuts down blockchain node services amid institutional push",
       "link": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.",
       "date": "2026-12-15T17:38:26.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/infrastructure/google-cloud-sets-dec-15-shutdown-for-two-blockchain-node-services"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -455,26 +471,6 @@
       "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
       "desc": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
       "date": "2026-12-15T17:15:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Mashreq Offers Bitcoin Trading in Its UAE Banking App",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/mashreq-offers-bitcoin-trading-in-its-uae-banking-app",
-      "desc": "Eligible customers can fund trades from a Mashreq account. Broker Aquanow handles trading and custody, and customers can withdraw cash but not coins.",
-      "date": "2026-12-15T17:02:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "GM Names Autonomy Veteran Sterling Anderson President",
-      "link": "https://thedefiant.io/frontier/ai/gm-names-autonomy-veteran-sterling-anderson-president",
-      "desc": "The former Aurora co-founder will keep running vehicle and software engineering and take on planning, design, quality, purchasing and supply chain.",
-      "date": "2026-12-15T17:00:14.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -841,16 +837,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
-      "desc": "Mallers warned that compromising property rights would make Bitcoin (BTC) forever irrelevant to the world.",
-      "date": "2026-12-14T17:40:15.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
@@ -907,16 +893,6 @@
       "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
       "desc": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees.",
       "date": "2026-12-14T11:08:52.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-      "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11.",
-      "date": "2026-12-14T10:50:07.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
