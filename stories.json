@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T06:16:56.612Z",
+  "generatedAt": "2026-12-16T08:16:05.916Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 233,
+  "filteredOut": 231,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 7,
+  "dupsMerged": 8,
   "items": [
     {
       "source": "cointelegraph",
@@ -59,7 +59,13 @@
       "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
       "desc": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
       "date": "2026-12-15T20:46:03.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -123,6 +129,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Arcus Seeks $2M From dYdX’s Trader Insurance Fund",
+      "link": "https://thedefiant.io/news/defi/arcus-seeks-2m-from-dydx-s-trader-insurance-fund",
+      "desc": "The withdrawal would take nearly a quarter of the fund’s Dec. 16 balance. The vote now open covers a separate 3 million USDC treasury contribution.",
+      "date": "2026-12-16T07:48:11.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+      "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+      "desc": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday.",
+      "date": "2026-12-16T06:34:54.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -874,16 +900,6 @@
       "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
       "desc": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry.",
       "date": "2026-12-14T17:46:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-      "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
-      "date": "2026-12-14T13:22:54.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
