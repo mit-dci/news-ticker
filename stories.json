@@ -1,13 +1,41 @@
 {
-  "generatedAt": "2026-12-17T16:10:45.540Z",
+  "generatedAt": "2026-12-17T18:10:40.662Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 240,
+  "filteredOut": 244,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 7,
+  "dupsMerged": 9,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Solana Moves Post-Quantum Finality Target to February",
+      "link": "https://thedefiant.io/news/blockchains/solana-moves-post-quantum-finality-target-to-february",
+      "desc": "Native transaction signatures are also targeted for February 2027. Replacing the signatures validators use to vote is still targeted for the end of 2027.",
+      "date": "2026-12-17T17:05:44.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887"
+        }
+      ],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Binance Sets Dates for Post-Quantum Security Upgrades",
+      "link": "https://thedefiant.io/news/security/binance-sets-dates-for-post-quantum-security-upgrades",
+      "desc": "The exchange aims to finish selected system upgrades by Jan. 31 and has pledged at least $10 million to help blockchains prepare for quantum threats.",
+      "date": "2026-12-17T16:50:28.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -20,45 +48,12 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "MoneyGram Authorizes a $1 Stellar Transfer With a Post-Quantum Key",
-      "link": "https://thedefiant.io/news/blockchains/moneygram-authorizes-a-1-stellar-transfer-with-a-post-quantum-key",
-      "desc": "The signature that approved the transfer used ML-DSA-87, held in an iPhone Secure Enclave on a Crossmint device. The transaction itself was still signed with the elliptic-curve scheme Stellar has always used, and the keys behind MoneyGram’s stablecoin are unchanged.",
-      "date": "2026-12-17T14:30:00.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Avalanche Tests Quantum-Resistant Signing for Safe Wallets",
-      "link": "https://thedefiant.io/news/blockchains/avalanche-tests-quantum-resistant-signing-for-safe-wallets",
-      "desc": "Quill would let compatible wallets opt in without moving funds. A release on Avalanche’s C-Chain still faces an independent audit and a validator vote.",
-      "date": "2026-12-17T14:17:31.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
       "desc": "Avalanche's Quill enable existing smart contract wallets to use quantum-resistant signatures.",
       "date": "2026-12-17T14:00:00.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "BNB Chain Sets Dec. 21 for Post-Quantum Signature Test",
-      "link": "https://thedefiant.io/news/blockchains/bnb-chain-sets-dec-21-for-post-quantum-signature-test",
-      "desc": "The Hooke upgrade will let developers test two quantum-resistant signature schemes in smart wallets. Existing users won’t need to move funds or change keys.",
-      "date": "2026-12-17T13:08:49.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -86,17 +81,6 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
-      "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
-      "desc": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
-      "date": "2026-12-17T07:16:27.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "coincenter",
       "sourceName": "COIN CENTER",
       "title": "Why we’re launching Project CTRL",
@@ -113,17 +97,6 @@
       "link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
       "desc": "▶Bitcoin Magazine Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives. This post Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Patrick Green.",
       "date": "2026-12-16T21:30:12.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event",
-      "link": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
-      "desc": "▶Bitcoin Magazine Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event Strive Chairman and CEO Matt Cole explains why Bitcoin's quantum-resistant upgrade will be a \"buy the news\" event rather than a sell-off. This post Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-12-16T20:10:37.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -151,6 +124,152 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Perplexity CLI Matches Copilot Fusion’s Rounded Score of 60",
+      "link": "https://thedefiant.io/frontier/ai/perplexity-cli-matches-copilot-fusion-s-rounded-score-of-60",
+      "desc": "Artificial Analysis estimated an average API token cost of $10.92 per benchmark task for Perplexity CLI, about 2.6 times GitHub Copilot Fusion Max’s $4.13.",
+      "date": "2026-12-17T18:09:22.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "desc": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+      "date": "2026-12-17T18:01:58.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Oracle Patches Critical Flaw in Its Database Server",
+      "link": "https://thedefiant.io/frontier/technology/oracle-patches-critical-flaw-in-its-database-server",
+      "desc": "NHS England says exploitation is likely and urges operators to patch vulnerable systems within 72 hours.",
+      "date": "2026-12-17T17:48:55.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Anthropic Offers Grants to Test Claude’s Biology Ideas",
+      "link": "https://thedefiant.io/frontier/ai/anthropic-offers-grants-to-test-claude-s-biology-ideas",
+      "desc": "Anthropic says the program could provide up to $100 million. An initial award includes $120,000 in cash and, where available, $100,000 in Claude credits.",
+      "date": "2026-12-17T17:30:20.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Review: 11 Privacy Tools Give Others Instant Power Over Funds",
+      "link": "https://thedefiant.io/news/security/review-11-privacy-tools-give-others-instant-power-over-funds",
+      "desc": "ETHBEAT found that control of app delivery alone gave third parties that power in seven cases. A separate BN254 warning shows why the power to upgrade a privacy pool matters, too.",
+      "date": "2026-12-17T17:16:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
+      "date": "2026-12-17T17:12:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Justin Drake Urges Quick Withdrawals From Tornado Cash",
+      "link": "https://thedefiant.io/news/security/justin-drake-urges-quick-withdrawals-from-tornado-cash",
+      "desc": "The Ethereum Foundation researcher separately urged large institutions holding others’ funds in wallets with exposed public keys to move those funds “relatively soon.” He also described an unpublished attack whose practical impact remains unverified.",
+      "date": "2026-12-17T17:02:42.000Z",
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+      "desc": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated for a framework […]",
+      "date": "2026-12-17T17:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "House of Doge Drops Nasdaq Appeal, Faces $5.82M Demand",
+      "link": "https://thedefiant.io/news/cefi/house-of-doge-drops-nasdaq-appeal-faces-5-82m-demand",
+      "desc": "Garrington demanded full repayment of a secured loan after missed payments. House of Doge and McQueen Labs also signed an agreement to abandon a planned acquisition.",
+      "date": "2026-12-17T16:58:29.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
+      "link": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
+      "desc": "Bitcoin Magazine European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin The European Central Bank raised its deposit rate to 2.75% on Thursday as staff lifted their inflation forecasts, while the Bank of England held at 4% but said a further increase “as soon as February is possible.” This post European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-17T16:55:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Linea Targets February to Replace BN254 in Final Proof",
+      "link": "https://thedefiant.io/news/security/linea-targets-february-to-replace-bn254-in-final-proof",
+      "desc": "The Ethereum Layer 2 says users need take no action and that existing bridge safeguards will stay in place during the upgrade.",
+      "date": "2026-12-17T16:51:39.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ethereum Clients Prepare for a 200M Gas Limit",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-clients-prepare-for-a-200m-gas-limit",
+      "desc": "Lodestar has merged the change, while Prysm and Teku still have open proposals. After Glamsterdam, the live limit could rise gradually if enough block proposers follow the new default.",
+      "date": "2026-12-17T16:44:47.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "BN254 Warning Shows Which Privacy Pools Can Upgrade",
+      "link": "https://thedefiant.io/news/security/bn254-warning-shows-which-privacy-pools-can-upgrade",
+      "desc": "Tornado Cash’s pool contracts cannot be patched in place. Privacy Pools v2 admins can act immediately, while a Railgun upgrade requires a staker vote.",
+      "date": "2026-12-17T16:42:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Texas Grid Counts 1.1 GW of Cipher Demand in Planning",
+      "link": "https://thedefiant.io/frontier/infrastructure/texas-grid-counts-1-1-gw-of-cipher-demand-in-planning",
+      "desc": "Colchis and Stingray received final Base Load status, not permission to draw power. Cipher expects first power at Colchis in 2028.",
+      "date": "2026-12-17T16:38:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
@@ -160,6 +279,36 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Congress Clears Bill to Restrict China-Linked Cars and Tech",
+      "link": "https://thedefiant.io/frontier/regulation/congress-clears-bill-to-restrict-china-linked-cars-and-tech",
+      "desc": "The House voted 405–7 to approve the Senate’s changes. The bill reaches beyond finished cars to software that controls automated driving and hardware that connects vehicles to outside networks.",
+      "date": "2026-12-17T16:28:44.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+      "desc": "S&P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
+      "date": "2026-12-17T16:28:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+      "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+      "desc": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.",
+      "date": "2026-12-17T16:20:22.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -262,32 +411,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "How Bloomberg’s Treasury Data Reaches Canton Network",
-      "link": "https://thedefiant.io/converge/infrastructure/how-bloomberg-s-treasury-data-reaches-canton-network",
-      "desc": "Under a collaboration announced in February, Kaiko documents how licensed firms can request Bloomberg prices and bond reference data onchain.",
-      "date": "2026-12-17T14:27:30.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
       "link": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
       "desc": "Bitcoin Magazine Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds Brazil’s Senate approved PL 4.932/2023 on Tuesday, a bill that keeps customer cash and bitcoin at crypto firms apart from company assets and sends them back to customers if a firm fails. This post Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-17T14:25:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "PJM Warns of Summer 2027 Outage Risk as Data Centers Grow",
-      "link": "https://thedefiant.io/frontier/infrastructure/pjm-warns-of-summer-2027-outage-risk-as-data-centers-grow",
-      "desc": "Parts of Maryland, Washington, D.C., and Northern Virginia face the greatest risk. A separate proposal would let PJM require some new large power users to cut demand earlier in an emergency.",
-      "date": "2026-12-17T14:23:52.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -335,16 +464,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Hut 8 Says Beacon Point Clears Texas Grid Review Step",
-      "link": "https://thedefiant.io/frontier/infrastructure/hut-8-says-beacon-point-clears-texas-grid-review-step",
-      "desc": "ERCOT’s Base Load designation lets qualifying projects seek permission to power up without waiting for a new batch study. It is not itself permission to draw power.",
-      "date": "2026-12-17T13:35:28.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
@@ -375,32 +494,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aave Weighs Up to 39,639 ETH for Ethereum Core WETH Deficit",
-      "link": "https://thedefiant.io/news/defi/aave-weighs-up-to-39-639-eth-for-ethereum-core-weth-deficit",
-      "desc": "TokenLogic says Aave’s treasury and other DeFi United contributors could cover the WETH shortfall on Aave V3 Core on Ethereum without selling AAVE or tapping its safety backstop.",
-      "date": "2026-12-17T13:21:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "date": "2026-12-17T13:20:38.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "CleanSpark Clears Texas Grid Hurdle for Two Data Centers",
-      "link": "https://thedefiant.io/frontier/infrastructure/cleanspark-clears-texas-grid-hurdle-for-two-data-centers",
-      "desc": "The bitcoin miner expects its Sealy and Brazoria sites to begin drawing power in 2027 and says it raised about $372 million from bitcoin sales.",
-      "date": "2026-12-17T13:18:37.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -425,72 +524,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "EU Targets KuCoin and Kyrgyz Crypto in Russia Sanctions",
-      "link": "https://thedefiant.io/news/regulation/eu-targets-kucoin-and-kyrgyz-crypto-in-russia-sanctions",
-      "desc": "KuCoin Global says it will challenge the transaction ban, which starts Dec. 18. Broader restrictions on Kyrgyz crypto providers follow Jan. 7.",
-      "date": "2026-12-17T13:02:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Japan’s FSA Leans Toward Stablecoin Trading Registrations for Megabanks: Report",
-      "link": "https://thedefiant.io/converge/regulation/japan-s-fsa-leans-toward-stablecoin-trading-registrations-for-megabanks-report",
-      "desc": "MUFG, Mizuho and SMBC are targeting live transactions with a shared yen token by the end of March 2027. A trust bank or similar institution would issue it.",
-      "date": "2026-12-17T12:31:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Senate Leaders Plan to Seek Nvidia Board Testimony: Reuters",
-      "link": "https://thedefiant.io/frontier/regulation/senate-leaders-plan-to-seek-nvidia-board-testimony-reuters",
-      "desc": "The planned request would put Nvidia’s board-level oversight of chip exports under scrutiny after CEO Jensen Huang testified. Commerce Secretary Howard Lutnick is due before the panel Thursday.",
-      "date": "2026-12-17T12:22:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bullish Says $4.2 Billion Equiniti Deal Clears Regulators",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/bullish-says-4-2-billion-equiniti-deal-clears-regulators",
-      "desc": "The exchange expects to close Jan. 6. The purchase would bring the transfer agent that already keeps Bullish’s shareholder records in-house.",
-      "date": "2026-12-17T11:59:17.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "THORChain’s Bitcoin and Ethereum Swaps Remain Intermittent",
-      "link": "https://thedefiant.io/news/defi/thorchain-s-bitcoin-and-ethereum-swaps-remain-intermittent",
-      "desc": "The Dec. 11 upgrade reopened bonding, but THORChain says another update will address recurring payout backlogs.",
-      "date": "2026-12-17T11:18:25.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
       "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
       "date": "2026-12-17T10:51:54.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Microsoft Investigates 365 Sign-In Problems in Europe",
-      "link": "https://thedefiant.io/frontier/infrastructure/microsoft-investigates-365-sign-in-problems-in-europe",
-      "desc": "Teams and OneDrive are among the affected apps. Microsoft said automatic retries may be easing the disruption, but it had not confirmed a full recovery.",
-      "date": "2026-12-17T10:18:24.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -520,16 +559,6 @@
       ],
       "priorityTerm": true,
       "termBoost": 3
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
-      "date": "2026-12-17T05:14:29.000Z",
-      "alsoAt": [],
-      "termBoost": 0
     },
     {
       "source": "block",
@@ -692,26 +721,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
-      "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-      "desc": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
-      "date": "2026-12-16T15:15:50.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
-      "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-      "desc": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
-      "date": "2026-12-16T14:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
@@ -728,26 +737,6 @@
       "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
       "desc": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
       "date": "2026-12-16T13:01:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
-      "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
-      "desc": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV, SOXX, and IAU, offering eligible non-U.S. investors 24/7 trading on Base.",
-      "date": "2026-12-16T13:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
-      "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
-      "desc": "The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to resolve disagreements between Chainlink and LayerZero.",
-      "date": "2026-12-16T11:00:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -802,52 +791,12 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
-      "date": "2026-12-15T21:47:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-      "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
-      "date": "2026-12-15T21:10:26.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
       "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
       "desc": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
       "date": "2026-12-15T18:46:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-      "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-      "desc": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
-      "date": "2026-12-15T17:29:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-      "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
-      "desc": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
-      "date": "2026-12-15T17:15:36.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
