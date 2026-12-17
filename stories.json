@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2026-12-17T06:16:57.500Z",
+  "generatedAt": "2026-12-17T08:13:59.741Z",
   "sourceCount": 18,
   "successCount": 17,
   "filteredOut": 243,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 9,
+  "dupsMerged": 8,
   "items": [
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+      "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+      "desc": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+      "date": "2026-12-17T07:16:27.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -112,6 +123,26 @@
       ],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Binance Custodian Seeks Return of $1.17B in Frozen USDC",
+      "link": "https://thedefiant.io/news/hacks/binance-custodian-seeks-return-of-1-17b-in-frozen-usdc",
+      "desc": "The custodian says about $342 million never left its addresses. A November court order set a Jan. 29 status conference in the forfeiture case.",
+      "date": "2026-12-17T07:24:04.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Goldman Grants Musk a Waiver for SpaceX Share Gift",
+      "link": "https://thedefiant.io/frontier/markets/goldman-grants-musk-a-waiver-for-spacex-share-gift",
+      "desc": "The exception takes effect Dec. 18 and applies to Musk’s personal donation, not SpaceX’s separate pledge of newly issued shares.",
+      "date": "2026-12-17T06:19:51.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -270,16 +301,6 @@
       "termBoost": 0
     },
     {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-bca10add?mod=rss_markets_main",
-      "desc": "Find insight on bitcoin, Lloyds Banking Group and more in the latest Market Talks covering Financial Services.",
-      "date": "2026-12-16T21:52:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
@@ -351,11 +372,6 @@
           "source": "THE BLOCK",
           "sourceId": "block",
           "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714"
-        },
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/nfts-and-web3/coinbase-launches-pok-mon-card-packs-on-base"
         }
       ],
       "termBoost": 0
@@ -693,16 +709,6 @@
       "link": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.",
       "date": "2026-12-15T17:38:26.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
-      "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-      "desc": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
-      "date": "2026-12-15T17:37:29.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
