@@ -1,13 +1,41 @@
 {
-  "generatedAt": "2026-12-17T10:10:09.067Z",
+  "generatedAt": "2026-12-17T12:13:02.465Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 244,
+  "filteredOut": 243,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 8,
   "items": [
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
+      "date": "2026-12-17T11:39:11.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/blockchains/solana-draft-outlines-quantum-resistant-finality"
+        }
+      ],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+      "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+      "date": "2026-12-17T09:26:02.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "block",
       "sourceName": "THE BLOCK",
@@ -26,17 +54,6 @@
       "link": "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
       "desc": "The four-upgrade plan targets Feb. 5 for end-to-end quantum resistance, but LayerZero’s roadmap doesn’t specify what Gingerbread activates.",
       "date": "2026-12-17T02:19:39.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Solana Draft Outlines Quantum-Resistant Finality",
-      "link": "https://thedefiant.io/news/blockchains/solana-draft-outlines-quantum-resistant-finality",
-      "desc": "The proposal would give exchanges a new way to verify that a block is final without changing how users sign transactions.",
-      "date": "2026-12-16T23:20:24.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -119,6 +136,46 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bullish Says $4.2 Billion Equiniti Deal Clears Regulators",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/bullish-says-4-2-billion-equiniti-deal-clears-regulators",
+      "desc": "The exchange expects to close Jan. 6. The purchase would bring the transfer agent that already keeps Bullish’s shareholder records in-house.",
+      "date": "2026-12-17T11:59:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "THORChain’s Bitcoin and Ethereum Swaps Remain Intermittent",
+      "link": "https://thedefiant.io/news/defi/thorchain-s-bitcoin-and-ethereum-swaps-remain-intermittent",
+      "desc": "The Dec. 11 upgrade reopened bonding, but THORChain says another update will address recurring payout backlogs.",
+      "date": "2026-12-17T11:18:25.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+      "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
+      "date": "2026-12-17T10:51:54.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Microsoft Investigates 365 Sign-In Problems in Europe",
+      "link": "https://thedefiant.io/frontier/infrastructure/microsoft-investigates-365-sign-in-problems-in-europe",
+      "desc": "Teams and OneDrive are among the affected apps. Microsoft said automatic retries may be easing the disruption, but it had not confirmed a full recovery.",
+      "date": "2026-12-17T10:18:24.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
@@ -147,9 +204,9 @@
       "date": "2026-12-15T20:46:03.000Z",
       "alsoAt": [
         {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903"
         }
       ],
       "priorityTerm": true,
@@ -392,22 +449,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Coinbase Rolls Out Tokens Tracking 11 iShares Funds",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/coinbase-rolls-out-tokens-tracking-11-ishares-funds",
-      "desc": "Eligible investors outside the US can trade the tokens around the clock on Base where liquidity is available. The tokens are not shares in the underlying iShares funds.",
-      "date": "2026-12-16T19:27:44.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
@@ -546,6 +587,16 @@
     {
       "source": "block",
       "sourceName": "THE BLOCK",
+      "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
+      "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+      "desc": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV, SOXX, and IAU, offering eligible non-U.S. investors 24/7 trading on Base.",
+      "date": "2026-12-16T13:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
       "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
       "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
       "desc": "The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to resolve disagreements between Chainlink and LayerZero.",
@@ -634,16 +685,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
-      "link": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
-      "desc": "The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers.",
-      "date": "2026-12-15T21:56:53.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "WisdomTree secures SEC relief for tokenized ETF shares",
@@ -714,16 +755,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Google Cloud shuts down blockchain node services amid institutional push",
-      "link": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.",
-      "date": "2026-12-15T17:38:26.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
@@ -780,26 +811,6 @@
       "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
       "desc": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
       "date": "2026-12-15T13:38:39.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-      "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
-      "desc": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
-      "date": "2026-12-15T11:11:07.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-      "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-      "desc": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
-      "date": "2026-12-15T10:40:27.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
