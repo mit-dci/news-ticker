@@ -1,13 +1,46 @@
 {
-  "generatedAt": "2026-12-17T18:10:40.662Z",
+  "generatedAt": "2026-12-17T20:10:17.585Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 244,
+  "filteredOut": 239,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 9,
+  "dupsMerged": 11,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Safe Labs Proposes Post-Quantum Co-Signer for Wallets",
+      "link": "https://thedefiant.io/news/security/safe-labs-proposes-post-quantum-co-signer-for-wallets",
+      "desc": "The draft targets March 2027 and would let a separate signer hold up covered transactions without changing who owns the wallet.",
+      "date": "2026-12-17T19:23:56.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Circle Launches Post-Quantum Wallet Registry on Arc",
+      "link": "https://thedefiant.io/news/blockchains/circle-launches-post-quantum-wallet-registry-on-arc",
+      "desc": "Wallet teams can record a new key without moving funds, but registration does not make USDC quantum-safe or guarantee recovery.",
+      "date": "2026-12-17T19:15:27.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+      "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+      "desc": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
+      "date": "2026-12-17T19:08:48.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -32,17 +65,6 @@
       "link": "https://thedefiant.io/news/security/binance-sets-dates-for-post-quantum-security-upgrades",
       "desc": "The exchange aims to finish selected system upgrades by Jan. 31 and has pledged at least $10 million to help blockchains prepare for quantum threats.",
       "date": "2026-12-17T16:50:28.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ethereum’s PQ Orbit Devnet Reaches Post-Quantum Finality",
-      "link": "https://thedefiant.io/news/blockchains/ethereum-s-pq-orbit-devnet-reaches-post-quantum-finality",
-      "desc": "The test shows how Ethereum could switch to quantum-resistant validator signatures sooner: by limiting how many validators vote at a time.",
-      "date": "2026-12-17T16:04:36.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -91,17 +113,6 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
-      "link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
-      "desc": "▶Bitcoin Magazine Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives. This post Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-12-16T21:30:12.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
@@ -113,6 +124,16 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Liquidations Drive Aave to a Monthly Revenue Record",
+      "link": "https://thedefiant.io/news/defi/liquidations-drive-aave-to-a-monthly-revenue-record",
+      "desc": "A Dec. 17 breakdown put the lending protocol’s revenue at $17.56 million for the month so far, with about four-fifths tied to liquidations.",
+      "date": "2026-12-17T20:08:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
@@ -122,6 +143,136 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "desc": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+      "date": "2026-12-17T20:05:41.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
+      "date": "2026-12-17T20:05:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "EigenLayer Draft Lays Out Native ETH Withdrawal Plan",
+      "link": "https://thedefiant.io/news/defi/eigenlayer-draft-lays-out-native-eth-withdrawal-plan",
+      "desc": "The proposal would base payouts from the existing queue on the ETH held in each EigenPod. Owners would have to retire their pods to withdraw ETH not covered by restaking shares.",
+      "date": "2026-12-17T19:18:24.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Sherrod Brown Picked to Lead Senate Agriculture Panel",
+      "link": "https://thedefiant.io/news/regulation/sherrod-brown-picked-to-lead-senate-agriculture-panel",
+      "desc": "The Ohio Democrat is in line to set the agenda for the panel that oversees the CFTC. The CLARITY Act remains stalled in the outgoing Senate.",
+      "date": "2026-12-17T19:13:33.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds",
+      "link": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
+      "desc": "Bitcoin Magazine Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds A solo miner running a Bitaxe, an open-source home mining device, found Bitcoin block 980,373 through Public Pool at 12:56 a.m. ET on Wednesday and collected the full reward of 3.13790601 BTC, worth about $141,000 at the time, against odds of about 1 in 402 million per block. The reward is the 3.125 BTC block subsidy plus […] This post Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-17T19:09:08.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Colorado Judge Drops USDT Freeze Requirement for Tether",
+      "link": "https://thedefiant.io/news/regulation/colorado-judge-drops-usdt-freeze-requirement-for-tether",
+      "desc": "The judge found that the plaintiffs had not shown the court could compel the USDT issuer to act. The original order targeted an estimated $526 million across USDT and USDC.",
+      "date": "2026-12-17T18:46:46.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "desc": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
+      "date": "2026-12-17T18:46:03.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
+      "date": "2026-12-17T18:45:33.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Mistral 5 Debuts With Open-Weight Nano and Flash Models",
+      "link": "https://thedefiant.io/frontier/ai/mistral-5-debuts-with-open-weight-nano-and-flash-models",
+      "desc": "Both previews handle up to 1 million tokens of context. Nano’s standard per-token rates on Mistral’s API are half of Flash’s, and some businesses need a separate license to self-host.",
+      "date": "2026-12-17T18:42:18.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva",
+      "link": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
+      "desc": "▶Bitcoin Magazine Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin community feels like it is in an existential crisis. This post Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-17T18:35:29.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Lovable Adds Native iPhone and Android App Building",
+      "link": "https://thedefiant.io/frontier/ai/lovable-adds-native-iphone-and-android-app-building",
+      "desc": "The beta can send an iPhone app to Apple for review, but Android developers must upload their builds to Google Play themselves.",
+      "date": "2026-12-17T18:23:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "US Bank completes first stablecoin-enabled fund subscription",
+      "link": "https://www.finextra.com/pressarticle/112003/us-bank-completes-first-stablecoin-enabled-fund-subscription?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "US Bank today announced it has completed its first live stablecoin-enabled fund subscription for an institutional investor. The transaction demonstrates a new way for investors to use digital assets to access traditional investment products.",
+      "date": "2026-12-17T18:22:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Meta Opens Muse’s Realtime Voice Model to Developers",
+      "link": "https://thedefiant.io/frontier/ai/meta-opens-muse-s-realtime-voice-model-to-developers",
+      "desc": "The API costs two cents per connected minute, including silence, and can keep a conversation going while another model or an app’s own agent handles a request.",
+      "date": "2026-12-17T18:15:28.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -321,42 +472,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Lutnick Calls Bessent ‘Wrong’ in Megaspeed Exchange",
-      "link": "https://thedefiant.io/frontier/regulation/lutnick-calls-bessent-wrong-in-megaspeed-exchange",
-      "desc": "Bessent said four agencies had long favored adding the Singapore company to the US export blacklist. The listing took effect Nov. 23.",
-      "date": "2026-12-17T15:46:16.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Galaxy Opposes Sky Rules Package and 25M USDS Transfer",
-      "link": "https://thedefiant.io/news/defi/galaxy-opposes-sky-rules-package-and-25m-usds-transfer",
-      "desc": "The firm that led the $103 million SKY purchase wants Sky to review the rule changes individually and consider a revised debt repayment plan on its regular schedule.",
-      "date": "2026-12-17T15:23:15.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
       "link": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
       "desc": "KuCoin Global plans to challenge an EU transaction ban and has advised affected users to withdraw funds before Jan. 7.",
       "date": "2026-12-17T15:17:39.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Alpöge’s Claude-Aided Math Proofs Pass Independent Checks",
-      "link": "https://thedefiant.io/frontier/ai/alp-ge-s-claude-aided-math-proofs-pass-independent-checks",
-      "desc": "A petition urging mathematicians to stop collaborating with Anthropic’s Levent Alpöge drew 306 public signatures after a dispute over how the proofs were released.",
-      "date": "2026-12-17T15:16:05.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -371,42 +492,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Lutnick Says He Expects Alice Huang to Be Indicted",
-      "link": "https://thedefiant.io/frontier/regulation/lutnick-says-he-expects-alice-huang-to-be-indicted",
-      "desc": "The commerce secretary made the prediction at a Senate hearing on chip export controls. Huang is not a defendant in the Dec. 8 indictment involving Megaspeed.",
-      "date": "2026-12-17T15:07:04.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
       "link": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
       "desc": "Bitcoin Magazine SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws The SEC’s Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no one can change what lenders earn. This post SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-17T14:58:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "MoonPay Restores Crypto Buying, but Not Direct Card Payments",
-      "link": "https://thedefiant.io/news/cefi/moonpay-restores-crypto-buying-but-not-direct-card-payments",
-      "desc": "Saved cards won’t appear at checkout, but customers can still pay by card through Apple Pay and Google Pay where supported, MoonPay said.",
-      "date": "2026-12-17T14:42:26.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Rocket Lab Closes Deal for Iridium’s Satellite Network",
-      "link": "https://thedefiant.io/frontier/infrastructure/rocket-lab-closes-deal-for-iridium-s-satellite-network",
-      "desc": "The deal gives Rocket Lab an operating network of 66 satellites. Nasdaq halted Iridium shares after their last trading session on Dec. 16.",
-      "date": "2026-12-17T14:37:21.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -429,23 +520,17 @@
       "date": "2026-12-17T14:21:00.000Z",
       "alsoAt": [
         {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/robinhood-seeks-us-trust-bank-charter-for-crypto-custody"
+        },
+        {
           "source": "THE BLOCK",
           "sourceId": "block",
           "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
         }
       ],
       "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
-      "date": "2026-12-16T01:55:33.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
     },
     {
       "source": "bitcoinmag",
@@ -587,7 +672,13 @@
       "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
       "date": "2026-12-17T00:44:15.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/regulation/sec-staff-say-some-defi-lending-isn-t-a-securities-sale"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -621,32 +712,12 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
-      "link": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
-      "desc": "▶Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets. This post Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-12-16T21:00:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
       "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
       "date": "2026-12-16T20:20:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC",
-      "link": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
-      "desc": "Bitcoin Magazine Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC Senate Democrats chose Sherrod Brown to lead the Agriculture Committee on Wednesday, handing the gavel over the CFTC to a former Banking chair whom crypto PACs spent about $64 million against in 2026. This post Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-16T20:15:35.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -711,16 +782,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
-      "desc": "Three exploits on Initia since late October have resulted in roughly $6.8 million in losses.",
-      "date": "2026-12-16T16:07:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
@@ -777,26 +838,6 @@
       "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Turkish news agency İhlas Haber Ajansı listed Sirer’s X handle among accounts allegedly used by suspects to direct users to prediction markets.",
       "date": "2026-12-16T03:29:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
-      "date": "2026-12-15T22:02:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-      "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-      "desc": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
-      "date": "2026-12-15T18:46:03.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
