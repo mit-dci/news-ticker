@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T08:13:59.741Z",
+  "generatedAt": "2026-12-17T10:10:09.067Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 243,
+  "filteredOut": 244,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
@@ -77,6 +77,17 @@
     {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
+      "date": "2026-12-16T08:07:29.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
       "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
       "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.",
@@ -108,6 +119,26 @@
       "termBoost": 3
     },
     {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+      "link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
+      "desc": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
+      "date": "2026-12-17T09:56:37.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Conflux Details Mining Flaw Behind 30-Hour Finality Halt",
+      "link": "https://thedefiant.io/news/blockchains/conflux-details-mining-flaw-behind-30-hour-finality-halt",
+      "desc": "An emergency upgrade restored final confirmations on Dec. 14. Conflux says the repair reshuffled some unfinalized blocks but preserved all finalized transactions.",
+      "date": "2026-12-17T09:11:25.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
@@ -118,7 +149,7 @@
         {
           "source": "COINTELEGRAPH",
           "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+          "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
       "priorityTerm": true,
@@ -374,26 +405,6 @@
           "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714"
         }
       ],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ink Targets Q1 2027 Token Launch, Plans Public Sale",
-      "link": "https://thedefiant.io/news/tokens/ink-targets-q1-2027-token-launch-plans-public-sale",
-      "desc": "The Ink Foundation kept the planned supply at 1 billion tokens and named Kraken parent Payward as its first partner.",
-      "date": "2026-12-16T19:20:52.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Morpho Vaults Can Now Fund Fixed-Rate Midnight Loans",
-      "link": "https://thedefiant.io/news/defi/morpho-vaults-can-now-fund-fixed-rate-midnight-loans",
-      "desc": "Vaults can quote across markets without setting aside money for each offer. When a Blue-funded offer fills, only the amount needed for that fill moves.",
-      "date": "2026-12-16T19:15:34.000Z",
-      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -769,26 +780,6 @@
       "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
       "desc": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
       "date": "2026-12-15T13:38:39.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
-      "link": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.",
-      "date": "2026-12-15T13:17:47.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Ledger traces private key vulnerability to operating system bug",
-      "link": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.",
-      "date": "2026-12-15T12:49:58.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
