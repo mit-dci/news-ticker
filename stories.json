@@ -1,13 +1,46 @@
 {
-  "generatedAt": "2026-12-17T14:10:04.403Z",
+  "generatedAt": "2026-12-17T16:10:45.540Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 242,
+  "filteredOut": 240,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 7,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ethereum’s PQ Orbit Devnet Reaches Post-Quantum Finality",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-s-pq-orbit-devnet-reaches-post-quantum-finality",
+      "desc": "The test shows how Ethereum could switch to quantum-resistant validator signatures sooner: by limiting how many validators vote at a time.",
+      "date": "2026-12-17T16:04:36.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "MoneyGram Authorizes a $1 Stellar Transfer With a Post-Quantum Key",
+      "link": "https://thedefiant.io/news/blockchains/moneygram-authorizes-a-1-stellar-transfer-with-a-post-quantum-key",
+      "desc": "The signature that approved the transfer used ML-DSA-87, held in an iPhone Secure Enclave on a Crossmint device. The transaction itself was still signed with the elliptic-curve scheme Stellar has always used, and the keys behind MoneyGram’s stablecoin are unchanged.",
+      "date": "2026-12-17T14:30:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Avalanche Tests Quantum-Resistant Signing for Safe Wallets",
+      "link": "https://thedefiant.io/news/blockchains/avalanche-tests-quantum-resistant-signing-for-safe-wallets",
+      "desc": "Quill would let compatible wallets opt in without moving funds. A release on Avalanche’s C-Chain still faces an independent audit and a validator vote.",
+      "date": "2026-12-17T14:17:31.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "block",
       "sourceName": "THE BLOCK",
@@ -37,13 +70,7 @@
       "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
       "date": "2026-12-17T11:39:11.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/blockchains/solana-draft-outlines-quantum-resistant-finality"
-        }
-      ],
+      "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -70,15 +97,14 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "LayerZero Sets Dec. 18 for First Fork in Zero’s Post-Quantum Plan",
-      "link": "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
-      "desc": "The four-upgrade plan targets Feb. 5 for end-to-end quantum resistance, but LayerZero’s roadmap doesn’t specify what Gingerbread activates.",
-      "date": "2026-12-17T02:19:39.000Z",
+      "source": "coincenter",
+      "sourceName": "COIN CENTER",
+      "title": "Why we’re launching Project CTRL",
+      "link": "https://coincenter.org/why-were-launching-project-ctrl/",
+      "desc": "Today I’m pleased to announce Project CTRL, a new initiative of Coin Center dedicated to defending the freedom to build, distribute, and use technologies that enable personal privacy and autonomy. The post Why we’re launching Project CTRL appeared first on Coin Center.",
+      "date": "2026-12-17T15:44:51.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
+      "termBoost": 0
     },
     {
       "source": "bitcoinmag",
@@ -136,6 +162,152 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Chainflip Finishes Upgrade, but Its Own Swaps Stay Paused",
+      "link": "https://thedefiant.io/news/hacks/chainflip-finishes-upgrade-but-its-own-swaps-stay-paused",
+      "desc": "The exchange plans to reconnect five networks before Ethereum and Bitcoin. Its swap app still routes trades through SwapKit.",
+      "date": "2026-12-17T16:08:04.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Lutnick Calls Bessent ‘Wrong’ in Megaspeed Exchange",
+      "link": "https://thedefiant.io/frontier/regulation/lutnick-calls-bessent-wrong-in-megaspeed-exchange",
+      "desc": "Bessent said four agencies had long favored adding the Singapore company to the US export blacklist. The listing took effect Nov. 23.",
+      "date": "2026-12-17T15:46:16.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Galaxy Opposes Sky Rules Package and 25M USDS Transfer",
+      "link": "https://thedefiant.io/news/defi/galaxy-opposes-sky-rules-package-and-25m-usds-transfer",
+      "desc": "The firm that led the $103 million SKY purchase wants Sky to review the rule changes individually and consider a revised debt repayment plan on its regular schedule.",
+      "date": "2026-12-17T15:23:15.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+      "link": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
+      "desc": "KuCoin Global plans to challenge an EU transaction ban and has advised affected users to withdraw funds before Jan. 7.",
+      "date": "2026-12-17T15:17:39.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Alpöge’s Claude-Aided Math Proofs Pass Independent Checks",
+      "link": "https://thedefiant.io/frontier/ai/alp-ge-s-claude-aided-math-proofs-pass-independent-checks",
+      "desc": "A petition urging mathematicians to stop collaborating with Anthropic’s Levent Alpöge drew 306 public signatures after a dispute over how the proofs were released.",
+      "date": "2026-12-17T15:16:05.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Kraken parent Payward launches xPO to tokenize shares in private companies",
+      "link": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+      "desc": "Kraken's parent unveils xPO, a platform for 1:1 share-backed tokens of private companies, with the first three offerings due in January 2027.",
+      "date": "2026-12-17T15:09:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Lutnick Says He Expects Alice Huang to Be Indicted",
+      "link": "https://thedefiant.io/frontier/regulation/lutnick-says-he-expects-alice-huang-to-be-indicted",
+      "desc": "The commerce secretary made the prediction at a Senate hearing on chip export controls. Huang is not a defendant in the Dec. 8 indictment involving Megaspeed.",
+      "date": "2026-12-17T15:07:04.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
+      "link": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
+      "desc": "Bitcoin Magazine SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws The SEC’s Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no one can change what lenders earn. This post SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-17T14:58:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "MoonPay Restores Crypto Buying, but Not Direct Card Payments",
+      "link": "https://thedefiant.io/news/cefi/moonpay-restores-crypto-buying-but-not-direct-card-payments",
+      "desc": "Saved cards won’t appear at checkout, but customers can still pay by card through Apple Pay and Google Pay where supported, MoonPay said.",
+      "date": "2026-12-17T14:42:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Rocket Lab Closes Deal for Iridium’s Satellite Network",
+      "link": "https://thedefiant.io/frontier/infrastructure/rocket-lab-closes-deal-for-iridium-s-satellite-network",
+      "desc": "The deal gives Rocket Lab an operating network of 66 satellites. Nasdaq halted Iridium shares after their last trading session on Dec. 16.",
+      "date": "2026-12-17T14:37:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "How Bloomberg’s Treasury Data Reaches Canton Network",
+      "link": "https://thedefiant.io/converge/infrastructure/how-bloomberg-s-treasury-data-reaches-canton-network",
+      "desc": "Under a collaboration announced in February, Kaiko documents how licensed firms can request Bloomberg prices and bond reference data onchain.",
+      "date": "2026-12-17T14:27:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
+      "link": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
+      "desc": "Bitcoin Magazine Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds Brazil’s Senate approved PL 4.932/2023 on Tuesday, a bill that keeps customer cash and bitcoin at crypto firms apart from company assets and sends them back to customers if a firm fails. This post Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-17T14:25:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "PJM Warns of Summer 2027 Outage Risk as Data Centers Grow",
+      "link": "https://thedefiant.io/frontier/infrastructure/pjm-warns-of-summer-2027-outage-risk-as-data-centers-grow",
+      "desc": "Parts of Maryland, Washington, D.C., and Northern Virginia face the greatest risk. A separate proposal would let PJM require some new large power users to cut demand earlier in an emergency.",
+      "date": "2026-12-17T14:23:52.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "finextra",
+      "sourceName": "FINEXTRA",
+      "title": "Robinhood files for OCC national trust bank charter in crypto custody move",
+      "link": "https://www.finextra.com/newsarticle/48911/robinhood-files-for-occ-national-trust-bank-charter-in-crypto-custody-move?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "desc": "Trading app Robinhood is the latest fintech to file an application with the US ​Office of the Comptroller of ‌the Currency to establish a national trust bank.",
+      "date": "2026-12-17T14:21:00.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
@@ -153,7 +325,13 @@
       "link": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
       "desc": "Bitcoin Magazine CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers CleanSpark (CLSK) sold about 7,442 BTC since Sept. 30 for about $372 million to fund data center development, leaving it with 7,543 BTC as of Dec. 15, with most of those coins covered by put protection near $45,000. This post CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-17T13:53:40.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -327,16 +505,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Conflux Details Mining Flaw Behind 30-Hour Finality Halt",
-      "link": "https://thedefiant.io/news/blockchains/conflux-details-mining-flaw-behind-30-hour-finality-halt",
-      "desc": "An emergency upgrade restored final confirmations on Dec. 14. Conflux says the repair reshuffled some unfinalized blocks but preserved all finalized transactions.",
-      "date": "2026-12-17T09:11:25.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
@@ -352,36 +520,6 @@
       ],
       "priorityTerm": true,
       "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Binance Custodian Seeks Return of $1.17B in Frozen USDC",
-      "link": "https://thedefiant.io/news/hacks/binance-custodian-seeks-return-of-1-17b-in-frozen-usdc",
-      "desc": "The custodian says about $342 million never left its addresses. A November court order set a Jan. 29 status conference in the forfeiture case.",
-      "date": "2026-12-17T07:24:04.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Goldman Grants Musk a Waiver for SpaceX Share Gift",
-      "link": "https://thedefiant.io/frontier/markets/goldman-grants-musk-a-waiver-for-spacex-share-gift",
-      "desc": "The exception takes effect Dec. 18 and applies to Musk’s personal donation, not SpaceX’s separate pledge of newly issued shares.",
-      "date": "2026-12-17T06:19:51.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Notcoin More Than Doubles Ahead of Upbit Won Trading",
-      "link": "https://thedefiant.io/news/markets/notcoin-more-than-doubles-ahead-of-upbit-won-trading",
-      "desc": "NOT was still up 113% on Binance nearly three hours after Upbit’s listing notice. Bitcoin gained 0.46% over the same stretch.",
-      "date": "2026-12-17T05:18:28.000Z",
-      "alsoAt": [],
-      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -414,52 +552,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Brazil’s Senate Passes Crypto Customer Protection Bill",
-      "link": "https://thedefiant.io/news/regulation/brazil-s-senate-passes-crypto-customer-protection-bill",
-      "desc": "The measure heads to the president and would keep customers’ cash and crypto out of an exchange’s bankruptcy estate.",
-      "date": "2026-12-17T04:21:25.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Société Générale Uses EURCV in Treasury, Report Says",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says",
-      "desc": "The bank uses its euro stablecoin for internal transfers, The Big Whale reports. Ethereum records show three mints put 500 million EURCV in one wallet but do not link the mints to the rollout.",
-      "date": "2026-12-17T02:23:23.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "G20 Leaders’ Miami Declaration Leaves Out Crypto",
-      "link": "https://thedefiant.io/news/regulation/g20-leaders-miami-declaration-leaves-out-crypto",
-      "desc": "The US presidency put digital assets on its finance agenda, but the summit declaration gave regulators and standard-setters no new crypto mandate.",
-      "date": "2026-12-17T02:12:58.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Robinhood Pursues Crypto Custody With National Trust Bank Application",
-      "link": "https://www.pymnts.com/legal/bank-regulation/2026/robinhood-targets-crypto-custody-with-national-trust-bank-application/",
-      "desc": "Robinhood aims to form a national trust bank, according to a filing posted by the Office of the Comptroller of the Currency (OCC). The proposed Robinhood National Trust Bank would provide fiduciary crypto asset custody and related services such as customer-directed transactional services to Robinhood customers, according to the company’s application. PYMNTS reported in October […] The post Robinhood Pursues Crypto Custody With National Trust Bank Application appeared first on PYMNTS.com.",
-      "date": "2026-12-17T01:52:10.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "SEC staff says certain DeFi lending activities don’t require registration",
@@ -480,42 +572,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Meta’s Muse Video 2 Tops DesignArena’s Video Rankings",
-      "link": "https://thedefiant.io/frontier/ai/meta-s-muse-video-2-tops-designarena-s-video-rankings",
-      "desc": "Meta is rolling out the model in Muse and through its developer API. In DesignArena’s user-voted tests, its biggest lead came when it had several images to work from.",
-      "date": "2026-12-16T23:21:42.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
       "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
       "desc": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
       "date": "2026-12-16T22:35:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "X Opens Its Payments Service to All Eligible US Users",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/x-opens-its-payments-service-to-all-eligible-us-users",
-      "desc": "The service offers in-app transfers, direct deposit and a Visa debit card without a paid subscription.",
-      "date": "2026-12-16T22:16:52.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "ZKsync Swaps Tokenholder Approval for Upgrade Veto",
-      "link": "https://thedefiant.io/news/blockchains/zksync-swaps-tokenholder-approval-for-upgrade-veto",
-      "desc": "ZIP-21 gives an eight-seat council the power to advance standard upgrades. Delegates need 630 million ZK to veto one, and the Foundation has its own safety veto on Era.",
-      "date": "2026-12-16T21:55:31.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -710,42 +772,12 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
-      "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
-      "desc": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday.",
-      "date": "2026-12-16T06:34:54.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-      "desc": "In today's newsletter, share of bitcoin supply held at a loss hits 11-year high; senators step up scrutiny of World Liberty Financial's bank charter; and more.",
-      "date": "2026-12-16T05:40:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "ft",
       "sourceName": "FINANCIAL TIMES",
       "title": "UK fintech survivors show the value of hard-won self-knowledge",
       "link": "https://www.ft.com/content/3cfc59a2-83e5-4160-836f-aa9e9e0d2c22?syn-25a6b1a6=1",
       "desc": "Funding Circle, for example, has nearly doubled in value this year",
       "date": "2026-12-16T05:00:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal",
-      "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
-      "desc": "Last year, a jury convicted Storm of conspiracy to operate an unlicensed money-transmitting business, but failed to decide on other counts.",
-      "date": "2026-12-16T04:23:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -816,16 +848,6 @@
       "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
       "desc": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
       "date": "2026-12-15T17:15:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-      "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
-      "desc": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
-      "date": "2026-12-15T15:54:09.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
