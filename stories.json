@@ -1,13 +1,35 @@
 {
-  "generatedAt": "2026-12-18T10:09:59.711Z",
+  "generatedAt": "2026-12-18T12:14:27.784Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 239,
+  "filteredOut": 236,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 6,
+  "dupsMerged": 7,
   "items": [
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "desc": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
+      "date": "2026-12-18T11:40:30.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire"
+        },
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
+        }
+      ],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
@@ -70,17 +92,6 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Circle Launches Post-Quantum Wallet Registry on Arc",
-      "link": "https://thedefiant.io/news/blockchains/circle-launches-post-quantum-wallet-registry-on-arc",
-      "desc": "Wallet teams can record a new key without moving funds, but registration does not make USDC quantum-safe or guarantee recovery.",
-      "date": "2026-12-17T19:15:27.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
@@ -101,6 +112,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "bitcoinops",
+      "sourceName": "BITCOIN OPTECH",
+      "title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
+      "link": "https://bitcoinops.org/en/newsletters/2026/12/18/",
+      "desc": "The ninth annual Bitcoin Optech Year-in-Review special summarizes notable developments in Bitcoin during all of 2026.",
+      "date": "2026-12-18T00:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -136,23 +157,82 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
-      "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
-      "desc": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
-      "date": "2026-12-17T07:16:27.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "coincenter",
       "sourceName": "COIN CENTER",
       "title": "Why we’re launching Project CTRL",
       "link": "https://coincenter.org/why-were-launching-project-ctrl/",
       "desc": "Today I’m pleased to announce Project CTRL, a new initiative of Coin Center dedicated to defending the freedom to build, distribute, and use technologies that enable personal privacy and autonomy. The post Why we’re launching Project CTRL appeared first on Coin Center.",
       "date": "2026-12-17T15:44:51.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+      "date": "2026-12-18T12:00:07.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+      "desc": "Existing tax reporting requirements have hindered efforts to make trust-based yen stablecoins freely transferable between external wallets.",
+      "date": "2026-12-18T11:17:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
+      "date": "2026-12-18T11:03:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+      "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+      "desc": "Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.",
+      "date": "2026-12-18T10:42:08.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Chainflip Says Deposits and Withdrawals Are Back",
+      "link": "https://thedefiant.io/news/hacks/chainflip-says-deposits-and-withdrawals-are-back",
+      "desc": "The cross-chain exchange says it reconnected Bitcoin and Ethereum after the November vault hack. Its own swaps remain paused as it waits for liquidity providers to return.",
+      "date": "2026-12-18T10:41:53.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+      "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+      "desc": "The Commerce Secretary faced bipartisan anger at a Senate hearing on chip smuggling, as the attorney general distanced himself from it.",
+      "date": "2026-12-18T10:31:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Japan Proposes Dropping a Tax Filing for Stablecoin Trusts",
+      "link": "https://thedefiant.io/converge/regulation/japan-proposes-dropping-a-tax-filing-for-stablecoin-trusts",
+      "desc": "The ruling parties’ proposal would drop the beneficiary-by-beneficiary filing under Japan’s Inheritance Tax Act for qualifying trusts, removing one obstacle to circulating yen stablecoins on public blockchains.",
+      "date": "2026-12-18T10:29:51.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -327,22 +407,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin’s Waystone Proposal Drops the P-521 Tripwire",
-      "link": "https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire",
-      "desc": "The revised design recommends, rather than requires, a hash-based fallback for wallets. No activation is scheduled.",
-      "date": "2026-12-17T22:38:07.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
@@ -499,16 +563,6 @@
       "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
       "date": "2026-12-17T20:05:06.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "EigenLayer Draft Lays Out Native ETH Withdrawal Plan",
-      "link": "https://thedefiant.io/news/defi/eigenlayer-draft-lays-out-native-eth-withdrawal-plan",
-      "desc": "The proposal would base payouts from the existing queue on the ETH held in each EigenPod. Owners would have to retire their pods to withdraw ETH not covered by restaking shares.",
-      "date": "2026-12-17T19:18:24.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -733,16 +787,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
-      "link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
-      "desc": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
-      "date": "2026-12-17T09:56:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
@@ -813,32 +857,12 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-      "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
-      "date": "2026-12-16T18:17:25.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
       "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
       "desc": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial business dealings.",
       "date": "2026-12-16T17:15:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
-      "date": "2026-12-16T16:24:15.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
