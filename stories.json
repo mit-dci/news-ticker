@@ -1,13 +1,41 @@
 {
-  "generatedAt": "2026-12-18T04:12:10.506Z",
+  "generatedAt": "2026-12-18T06:17:06.648Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 236,
+  "filteredOut": 235,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 7,
+  "dupsMerged": 8,
   "items": [
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+      "desc": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
+      "date": "2026-12-18T05:40:00.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018"
+        }
+      ],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+      "date": "2026-12-18T04:43:46.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
@@ -15,17 +43,6 @@
       "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
       "date": "2026-12-17T21:44:08.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-      "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-      "desc": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
-      "date": "2026-12-17T20:22:00.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -125,6 +142,26 @@
       "link": "https://coincenter.org/why-were-launching-project-ctrl/",
       "desc": "Today I’m pleased to announce Project CTRL, a new initiative of Coin Center dedicated to defending the freedom to build, distribute, and use technologies that enable personal privacy and autonomy. The post Why we’re launching Project CTRL appeared first on Coin Center.",
       "date": "2026-12-17T15:44:51.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+      "desc": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
+      "date": "2026-12-18T06:12:39.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-18T06:00:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -235,7 +272,13 @@
       "link": "https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire",
       "desc": "The revised design recommends, rather than requires, a hash-based fallback for wallets. No activation is scheduled.",
       "date": "2026-12-17T22:38:07.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -255,16 +298,6 @@
       "link": "https://thedefiant.io/converge/regulation/block-to-pay-764-4-million-in-cash-app-case-after-credits",
       "desc": "The Justice Department agreed to defer prosecution for three years under a deal that requires Block to strengthen Cash App’s anti-money laundering controls and report on them annually.",
       "date": "2026-12-17T22:03:19.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-17T21:59:21.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -650,11 +683,6 @@
           "source": "THE DEFIANT",
           "sourceId": "defiant",
           "url": "https://thedefiant.io/converge/tradfi-and-fintech/robinhood-seeks-us-trust-bank-charter-for-crypto-custody"
-        },
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
         }
       ],
       "termBoost": 0
@@ -776,16 +804,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
-      "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-      "desc": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
-      "date": "2026-12-16T22:35:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
@@ -872,16 +890,6 @@
       "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
       "desc": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
       "date": "2026-12-16T13:01:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-      "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
-      "date": "2026-12-16T10:26:07.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
