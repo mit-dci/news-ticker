@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T22:08:27.827Z",
+  "generatedAt": "2026-12-18T00:25:32.947Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 240,
+  "filteredOut": 236,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 10,
+  "dupsMerged": 7,
   "items": [
     {
       "source": "cointelegraph",
@@ -64,23 +64,6 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Solana Moves Post-Quantum Finality Target to February",
-      "link": "https://thedefiant.io/news/blockchains/solana-moves-post-quantum-finality-target-to-february",
-      "desc": "Native transaction signatures are also targeted for February 2027. Replacing the signatures validators use to vote is still targeted for the end of 2027.",
-      "date": "2026-12-17T17:05:44.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887"
-        }
-      ],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
@@ -125,6 +108,17 @@
       "termBoost": 3
     },
     {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+      "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+      "desc": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+      "date": "2026-12-17T07:16:27.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
       "source": "coincenter",
       "sourceName": "COIN CENTER",
       "title": "Why we’re launching Project CTRL",
@@ -144,6 +138,86 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+      "date": "2026-12-18T00:18:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Can Crypto’s Washington Strategy Survive the Senate’s New Leadership?",
+      "link": "https://www.pymnts.com/cryptocurrency/2026/can-cryptos-washington-strategy-survive-the-senates-new-leadership/",
+      "desc": "The most expensive political investments the crypto industry made in 2026 might come back to haunt it in 2027. On Wednesday (Dec. 16), the Democrats named their U.S. Senate committee chairs for the next Congress, and the leadership changes could reset certain of the ways Washington has recently chosen to oversee cutting-edge elements of banking, […] The post Can Crypto’s Washington Strategy Survive the Senate’s New Leadership? appeared first on PYMNTS.com.",
+      "date": "2026-12-18T00:08:03.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Booking.com Taps Ebanx to Offer Installment Payments in Brazil",
+      "link": "https://www.pymnts.com/transportation/travel-payments/2026/booking-com-taps-ebanx-to-offer-installment-payments-in-brazil/",
+      "desc": "Booking.com will be offering Brazilian travelers using its online travel platform the option of installments as a way to pay, following its formation of a new strategic partnership with global FinTech company Ebanx, according to a Thursday (Dec. 17) press release. This partnership will enable Booking.com to offer this option in Brazil, a country in which 47% of online credit […] The post Booking.com Taps Ebanx to Offer Installment Payments in Brazil appeared first on PYMNTS.com.",
+      "date": "2026-12-17T23:52:19.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "FBI Warns of North Korean Job Scam Targeting Crypto Staff",
+      "link": "https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff",
+      "desc": "The bureau listed four domains tied to the fake company CITA Lab and asked anyone who had contact with it to come forward.",
+      "date": "2026-12-17T23:46:29.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "U.S. Bank Connects Stablecoins With Traditional Investment Products",
+      "link": "https://www.pymnts.com/cryptocurrency/2026/u-s-bank-connects-stablecoins-with-traditional-investment-products/",
+      "desc": "U.S. Bank has completed its first live stablecoin-enabled fund subscription for an institutional investor, demonstrating a new way for investors to use digital assets to access traditional investment products, the bank said in a Thursday (Dec. 17) press release. In this transaction, an investor used USDC stablecoin issued by Circle to subscribe to Victory Park […] The post U.S. Bank Connects Stablecoins With Traditional Investment Products appeared first on PYMNTS.com.",
+      "date": "2026-12-17T23:09:23.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "desc": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+      "date": "2026-12-17T22:41:13.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin’s Waystone Proposal Drops the P-521 Tripwire",
+      "link": "https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire",
+      "desc": "The revised design recommends, rather than requires, a hash-based fallback for wallets. No activation is scheduled.",
+      "date": "2026-12-17T22:38:07.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+      "link": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+      "desc": "▶Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. This post Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-17T22:27:14.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -476,22 +550,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Justin Drake Urges Quick Withdrawals From Tornado Cash",
-      "link": "https://thedefiant.io/news/security/justin-drake-urges-quick-withdrawals-from-tornado-cash",
-      "desc": "The Ethereum Foundation researcher separately urged large institutions holding others’ funds in wallets with exposed public keys to move those funds “relatively soon.” He also described an unpublished attack whose practical impact remains unverified.",
-      "date": "2026-12-17T17:02:42.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
@@ -528,6 +586,16 @@
       "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
       "desc": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.",
       "date": "2026-12-17T16:20:22.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
+      "link": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
+      "desc": "CleanSpark has sold about 7,442 BTC for $372M and received final ERCOT classifications for 585 MW across its Sealy and Brazoria campuses.",
+      "date": "2026-12-17T16:01:35.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -593,22 +661,6 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
-      "link": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
-      "desc": "Bitcoin Magazine CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers CleanSpark (CLSK) sold about 7,442 BTC since Sept. 30 for about $372 million to fund data center development, leaving it with 7,543 BTC as of Dec. 15, with most of those coins covered by put protection near $45,000. This post CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-17T13:53:40.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
@@ -665,6 +717,16 @@
       "link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
       "desc": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
       "date": "2026-12-17T09:56:37.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
+      "date": "2026-12-17T05:14:29.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -821,16 +883,6 @@
       "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
       "date": "2026-12-16T10:26:07.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-      "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
-      "date": "2026-12-16T08:43:09.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
