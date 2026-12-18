@@ -1,13 +1,35 @@
 {
-  "generatedAt": "2026-12-18T12:14:27.784Z",
+  "generatedAt": "2026-12-18T14:10:33.084Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 236,
+  "filteredOut": 238,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 7,
   "items": [
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+      "desc": "Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said.",
+      "date": "2026-12-18T14:00:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
+      "link": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
+      "desc": "Bitcoin Magazine JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target JPMorgan analysts said bitcoin positioning gauges reached record bearish levels amid quantum fears, before Reuters reported that CEO Jamie Dimon told bank CEOs the bank targets July 1, 2027, for post-quantum encryption. This post JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-18T13:54:50.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "decrypt",
       "sourceName": "DECRYPT",
@@ -81,17 +103,6 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Safe Labs Proposes Post-Quantum Co-Signer for Wallets",
-      "link": "https://thedefiant.io/news/security/safe-labs-proposes-post-quantum-co-signer-for-wallets",
-      "desc": "The draft targets March 2027 and would let a separate signer hold up covered transactions without changing who owns the wallet.",
-      "date": "2026-12-17T19:23:56.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
@@ -135,17 +146,6 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
-      "desc": "Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.",
-      "date": "2026-12-17T11:08:57.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Zcash activates quantum-resistant payments in latest network upgrade",
@@ -163,6 +163,46 @@
       "link": "https://coincenter.org/why-were-launching-project-ctrl/",
       "desc": "Today I’m pleased to announce Project CTRL, a new initiative of Coin Center dedicated to defending the freedom to build, distribute, and use technologies that enable personal privacy and autonomy. The post Why we’re launching Project CTRL appeared first on Coin Center.",
       "date": "2026-12-17T15:44:51.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+      "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
+      "date": "2026-12-18T13:51:47.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+      "desc": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
+      "date": "2026-12-18T13:18:36.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Starknet Foundation Plans Larger Validator Delegations",
+      "link": "https://thedefiant.io/news/blockchains/starknet-foundation-plans-larger-validator-delegations",
+      "desc": "Current recipients in the program will have to reapply, and selected validators could take up to 15% of their delegators’ staking rewards.",
+      "date": "2026-12-18T13:00:20.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+      "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+      "desc": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
+      "date": "2026-12-18T12:55:58.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -717,16 +757,6 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
-      "link": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
-      "desc": "Bitcoin Magazine Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds Brazil’s Senate approved PL 4.932/2023 on Tuesday, a bill that keeps customer cash and bitcoin at crypto firms apart from company assets and sends them back to customers if a firm fails. This post Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-17T14:25:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "finextra",
       "sourceName": "FINEXTRA",
       "title": "Robinhood files for OCC national trust bank charter in crypto custody move",
@@ -737,32 +767,12 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-      "desc": "Justin Drake said seven Ethereum Foundation researchers had identified a \"much more devastating attack\" on elliptic curve cryptography.",
-      "date": "2026-12-17T13:31:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "finextra",
       "sourceName": "FINEXTRA",
       "title": "Paystand unlocks commercial stablecoin adoption across B2B payment network",
       "link": "https://www.finextra.com/pressarticle/112000/paystand-unlocks-commercial-stablecoin-adoption-across-b2b-payment-network?utm_medium=rssfinextra&utm_source=finextrafeed",
       "desc": "Paystand, the world's leading agentic B2B payments network, today announced the launch of an Operating Account powered by its own stablecoin, USDb, for more than 1,000 enterprise companies moving over $10 billion annually.",
       "date": "2026-12-17T13:27:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Ebanx partners with Booking.com to expand payment access for Brazilian travellers",
-      "link": "https://www.finextra.com/pressarticle/111995/ebanx-partners-with-bookingcom-to-expand-payment-access-for-brazilian-travellers?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Ebanx, a global fintech company specialising in payments for emerging markets, today announced a strategic partnership with Booking.com, one of the world's leading online travel platforms, to bring instalment solutions to Brazilian travellers.",
-      "date": "2026-12-17T13:15:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -793,16 +803,6 @@
       "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
       "date": "2026-12-17T05:14:29.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "ft",
-      "sourceName": "FINANCIAL TIMES",
-      "title": "Adyen is fintech’s answer to the luxury ‘dupe’ trend",
-      "link": "https://www.ft.com/content/4d775c22-bf77-4dc3-a53a-e5d28714ce05?syn-25a6b1a6=1",
-      "desc": "Dutch payments platform benefits from giant rival Stripe’s plans to stay private",
-      "date": "2026-12-17T05:00:09.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -847,16 +847,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
-      "date": "2026-12-16T18:54:11.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
@@ -873,16 +863,6 @@
       "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
       "desc": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
       "date": "2026-12-16T16:18:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-      "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-      "desc": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
-      "date": "2026-12-16T13:01:02.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
