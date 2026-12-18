@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:11:17.430Z",
+  "generatedAt": "2026-12-18T18:12:53.803Z",
   "sourceCount": 18,
   "successCount": 17,
   "filteredOut": 240,
@@ -8,6 +8,28 @@
   ],
   "dupsMerged": 8,
   "items": [
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+      "desc": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.",
+      "date": "2026-12-18T16:53:55.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ethereum Schedules Post-Quantum Account Migration for Hegotá",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-schedules-post-quantum-account-migration-for-hegot",
+      "desc": "Users could opt to revoke the original key’s power to authorize transactions at the protocol level without changing addresses. Hegotá has no mainnet activation date.",
+      "date": "2026-12-18T16:32:27.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "block",
       "sourceName": "THE BLOCK",
@@ -27,28 +49,6 @@
       "desc": "Bitcoin Magazine JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target JPMorgan analysts said bitcoin positioning gauges reached record bearish levels amid quantum fears, before Reuters reported that CEO Jamie Dimon told bank CEOs the bank targets July 1, 2027, for post-quantum encryption. This post JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-18T13:54:50.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "desc": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
-      "date": "2026-12-18T11:40:30.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/security/bitcoin-s-waystone-proposal-drops-the-p-521-tripwire"
-        },
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
-        }
-      ],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -114,17 +114,6 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
-      "desc": "Avalanche's Quill enable existing smart contract wallets to use quantum-resistant signatures.",
-      "date": "2026-12-17T14:00:00.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "bitcoinops",
       "sourceName": "BITCOIN OPTECH",
       "title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
@@ -157,19 +146,190 @@
       "termBoost": 3
     },
     {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+      "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+      "desc": "Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a \"serial liar.\" USD1 supply has fallen ~51% in two months.",
+      "date": "2026-12-18T18:06:12.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+      "desc": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
+      "date": "2026-12-18T17:52:03.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/security/coinbase-drops-id-vendor-au10tix-after-data-breach"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
+      "date": "2026-12-18T17:40:44.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "3Jane Turns to Weekly Auctions for USD3 Redemptions",
+      "link": "https://thedefiant.io/news/defi/3jane-turns-to-weekly-auctions-for-usd3-redemptions",
+      "desc": "The first round is slated to allocate $5.56 million to $7.78 million on Dec. 25, pending audits. Holders who accept the deepest discounts get priority.",
+      "date": "2026-12-18T17:34:23.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Google’s Gemini Helium Ties Opus 5.5 for Less in Benchmark",
+      "link": "https://thedefiant.io/frontier/ai/google-s-gemini-helium-ties-opus-5-5-for-less-in-benchmark",
+      "desc": "Artificial Analysis found that Helium’s default setting matched Gemini 4 Hydrogen’s top score at about 37% lower cost per benchmark task.",
+      "date": "2026-12-18T17:25:18.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Swedish Police Warn Crypto Holders After Robbery Spate",
+      "link": "https://thedefiant.io/news/security/swedish-police-warn-crypto-holders-after-robbery-spate",
+      "desc": "Police say they have arrested more than 60 suspects and are contacting people on leaked lists. Casa co-founder Jameson Lopp says the warnings reached people whose data was exposed in a Ledger leak.",
+      "date": "2026-12-18T17:22:51.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "IOTA EVM to Shut Down Jan. 31 as Withdrawals Reopen",
+      "link": "https://thedefiant.io/news/blockchains/iota-evm-to-shut-down-jan-31-as-withdrawals-reopen",
+      "desc": "Holders must start native IOTA withdrawals before shutdown. The IOTA Foundation says it will continue paying valid claims afterward.",
+      "date": "2026-12-18T17:21:32.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "CFTC Prediction Market Plan Worries Wall Street Firms",
+      "link": "https://thedefiant.io/converge/regulation/cftc-prediction-market-plan-worries-wall-street-firms",
+      "desc": "Clearinghouse members that aren’t futures commission merchants would have to fully fund directly cleared trades and route orders through a broker designated by the clearinghouse.",
+      "date": "2026-12-18T17:21:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Hydration Says It Cleared Bad Debt From Dec. 3 Exploit",
+      "link": "https://thedefiant.io/news/hacks/hydration-says-it-cleared-bad-debt-from-dec-3-exploit",
+      "desc": "The Polkadot DeFi chain says depositors took no loss. Its post-mortem estimates the attacker’s proceeds at $2.23 million.",
+      "date": "2026-12-18T17:18:37.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "JPMorgan, BofA Join $412M Loan for New York Chip Plant",
+      "link": "https://thedefiant.io/frontier/technology/jpmorgan-bofa-join-412m-loan-for-new-york-chip-plant",
+      "desc": "Japan’s state-owned lender confirmed the initial financing for GlobalFoundries’ Malta factory. The project could reach $21 billion if a second plant is built.",
+      "date": "2026-12-18T17:13:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+      "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+      "desc": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
+      "date": "2026-12-18T17:08:44.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ethereum Sets Jan. 26 for Glamsterdam in Released Specs",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-sets-jan-26-for-glamsterdam-in-released-specs",
+      "desc": "Node operators still need compatible software, and the Ethereum Foundation advises app teams to test the new gas rules before activation.",
+      "date": "2026-12-18T17:02:25.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
+      "link": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
+      "desc": "Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptography proposal removed its most contentious piece and showed institutions that developers chose consensus over speed. This post UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-18T16:55:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Lido DAO Asked to Cover 2,038 ETH After Reported Rescue",
+      "link": "https://thedefiant.io/news/defi/lido-dao-asked-to-cover-2-038-eth-after-reported-rescue",
+      "desc": "Onchain records show the block payment entered Lido’s staking rewards. The requester wants token holders to consider a separate payout from the DAO treasury.",
+      "date": "2026-12-18T16:44:52.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
+      "link": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
+      "desc": "Bitcoin Magazine Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire Several Bitcoin developers published Waystone, a revised proposal for upgrading Bitcoin’s cryptography. This post Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-18T16:30:00.000Z",
+      "alsoAt": [
+        {
+          "source": "DECRYPT",
+          "sourceId": "decrypt",
+          "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone"
+        },
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "SafeDAO Forum Post Proposes New Treasury Defense Rules",
+      "link": "https://thedefiant.io/news/security/safedao-forum-post-proposes-new-treasury-defense-rules",
+      "desc": "Two answers can block the same unauthorized transaction, but choosing the one that loses can cost a volunteer their own ETH.",
+      "date": "2026-12-18T16:29:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
       "link": "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy",
       "desc": "Bitcoin Magazine Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal Block (XYZ) was charged with a willful violation of the Bank Secrecy Act at Cash App and agreed to a three-year deferred prosecution agreement with a $964.4 million penalty. This post Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-18T15:45:00.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/converge/regulation/block-to-pay-764-4-million-in-cash-app-case-after-credits"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -413,52 +573,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "THORChain Says It Halted Ethereum Double-Spend Attempt",
-      "link": "https://thedefiant.io/news/hacks/thorchain-says-it-halted-ethereum-double-spend-attempt",
-      "desc": "The cross-chain exchange said the attacker deposited more than they withdrew. Ethereum swaps still pause when payouts back up.",
-      "date": "2026-12-18T07:17:31.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Micron Shares Slide Despite Forecast Above Estimates",
-      "link": "https://thedefiant.io/frontier/ai/micron-shares-slide-despite-forecast-above-estimates",
-      "desc": "The memory chipmaker’s sales, margin and earnings outlook topped analyst estimates reported by Bloomberg. Micron says its high-bandwidth memory is sold out for 2027.",
-      "date": "2026-12-18T06:23:41.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
       "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
       "desc": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
       "date": "2026-12-18T06:12:39.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bank of Japan Raises Overnight Rate Target to Around 1.5%",
-      "link": "https://thedefiant.io/news/markets/bank-of-japan-raises-overnight-rate-target-to-around-1-5",
-      "desc": "The board voted 7–2 for a hike that can squeeze yen-funded trades and spill into crypto if investors sell assets to raise cash.",
-      "date": "2026-12-18T03:13:29.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Node.js 26.15.1 Fixes Critical Flaw in JSON Parsing",
-      "link": "https://thedefiant.io/frontier/technology/node-js-26-15-1-fixes-critical-flaw-in-json-parsing",
-      "desc": "The project says the bug can crash older Node.js 26 releases and let attackers run code in some setups. Versions 24.x and 22.x are unaffected.",
-      "date": "2026-12-18T02:11:14.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -473,32 +593,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Thinking Machines Opens Inkling Interaction Preview",
-      "link": "https://thedefiant.io/frontier/ai/thinking-machines-opens-inkling-interaction-preview",
-      "desc": "The voice model led an independent test of simulated support calls with an Inkling 2 backend. The free US playground uses a different setup.",
-      "date": "2026-12-18T01:40:35.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
       "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
       "date": "2026-12-18T00:18:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "FBI Warns of North Korean Job Scam Targeting Crypto Staff",
-      "link": "https://thedefiant.io/news/security/fbi-warns-of-north-korean-job-scam-targeting-crypto-staff",
-      "desc": "The bureau listed four domains tied to the fake company CITA Lab and asked anyone who had contact with it to come forward.",
-      "date": "2026-12-17T23:46:29.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -519,46 +619,6 @@
       "link": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
       "desc": "▶Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. This post Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green.",
       "date": "2026-12-17T22:27:14.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "FTC, DOJ Say ‘Reverse Acquihires’ Can Require Filings",
-      "link": "https://thedefiant.io/frontier/regulation/ftc-doj-say-reverse-acquihires-can-require-filings",
-      "desc": "A nonexclusive technology license can count as part of an asset acquisition when key employees move with it, the US antitrust agencies said.",
-      "date": "2026-12-17T21:24:52.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Micron Trims First-Half Capex Plan to About $24 Billion",
-      "link": "https://thedefiant.io/frontier/technology/micron-trims-first-half-capex-plan-to-about-24-billion",
-      "desc": "The chipmaker still expects to spend more in the second half of fiscal 2027 as construction picks up. Its high-bandwidth memory is already sold out for calendar 2027.",
-      "date": "2026-12-17T21:21:15.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Micron Adds $36 Billion to Its Stock Buyback Program",
-      "link": "https://thedefiant.io/frontier/markets/micron-adds-36-billion-to-its-stock-buyback-program",
-      "desc": "The memory chipmaker said it had about $52 billion left for future buybacks after repurchasing roughly $19 billion of stock since Dec. 9.",
-      "date": "2026-12-17T21:17:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aave Launches Tool to Move Deposits and Loans to V4",
-      "link": "https://thedefiant.io/news/defi/aave-launches-tool-to-move-deposits-and-loans-to-v4",
-      "desc": "Borrowers can move part of a position without changing its mix of collateral and debt, and preview their new rate and liquidation risk before signing.",
-      "date": "2026-12-17T21:17:27.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -633,16 +693,6 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva",
-      "link": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
-      "desc": "▶Bitcoin Magazine Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin community feels like it is in an existential crisis. This post Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-12-17T18:35:29.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "finextra",
       "sourceName": "FINEXTRA",
       "title": "US Bank completes first stablecoin-enabled fund subscription",
@@ -683,16 +733,6 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
-      "link": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
-      "desc": "Bitcoin Magazine European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin The European Central Bank raised its deposit rate to 2.75% on Thursday as staff lifted their inflation forecasts, while the Bank of England held at 4% but said a further increase “as soon as February is possible.” This post European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-17T16:55:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
@@ -729,16 +769,6 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
       "desc": "KuCoin Global plans to challenge an EU transaction ban and has advised affected users to withdraw funds before Jan. 7.",
       "date": "2026-12-17T15:17:39.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Kraken parent Payward launches xPO to tokenize shares in private companies",
-      "link": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
-      "desc": "Kraken's parent unveils xPO, a platform for 1:1 share-backed tokens of private companies, with the first three offerings due in January 2027.",
-      "date": "2026-12-17T15:09:30.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -809,36 +839,6 @@
       "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
       "date": "2026-12-16T23:54:23.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-      "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
-      "date": "2026-12-16T21:19:53.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-      "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-      "desc": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial business dealings.",
-      "date": "2026-12-16T17:15:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-      "desc": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
-      "date": "2026-12-16T16:18:09.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
