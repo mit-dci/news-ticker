@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T08:11:59.893Z",
+  "generatedAt": "2026-12-19T10:09:06.267Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 239,
+  "filteredOut": 240,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
@@ -112,6 +112,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Panoptic Halts V2 Options Markets After Funds Drained",
+      "link": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
+      "desc": "Security firm SlowMist estimated losses at about $404,500. Ethereum records show a wallet linked to the incident deposited 231.1 ETH into Tornado Cash.",
+      "date": "2026-12-19T08:55:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -356,17 +366,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-      "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
-      "date": "2026-12-17T09:26:02.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Pluralis Runs DeepSeek V4 Pro Across Seven Countries",
@@ -443,16 +442,6 @@
       "link": "https://thedefiant.io/news/security/lightning-labs-urges-lnd-upgrade-citing-security-fixes",
       "desc": "Lightning Labs says v0.22 is now the only LND release line it will support. The update also adds opt-in support for reusable payment offers.",
       "date": "2026-12-18T20:15:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Nvidia Pushed to Ease US Chip Export Curbs, Times Reports",
-      "link": "https://thedefiant.io/frontier/regulation/nvidia-pushed-to-ease-us-chip-export-curbs-times-reports",
-      "desc": "The report describes how the chip designer focused on staff it saw as obstacles. Separately, senators are seeking testimony from Nvidia’s board chair and export oversight directors.",
-      "date": "2026-12-18T19:41:18.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
