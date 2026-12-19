@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2026-12-19T04:10:58.992Z",
+  "generatedAt": "2026-12-19T06:15:23.017Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 240,
+  "filteredOut": 239,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 7,
   "items": [
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+      "desc": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+      "date": "2026-12-19T05:30:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
@@ -15,17 +26,6 @@
       "link": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
       "desc": "▶Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade. This post Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades first appeared on Bitcoin Magazine and is written by Patrick Green.",
       "date": "2026-12-18T19:16:12.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ethereum Proposes Post-Quantum Accounts Without Wallet Code",
-      "link": "https://thedefiant.io/news/blockchains/ethereum-proposes-post-quantum-accounts-without-wallet-code",
-      "desc": "The draft would let holders retire their old signing key without changing their Ethereum address.",
-      "date": "2026-12-18T19:14:21.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -123,6 +123,36 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "3Jane Turns to Auctions as Re Works to Reopen Redemptions",
+      "link": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
+      "desc": "USD3 holders will bid for cash by offering to redeem at a discount. Re says it will restore instant reUSD withdrawals as it frees up reinsurance capital.",
+      "date": "2026-12-19T05:19:14.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Prime Intellect Releases INTELLECT-4 With Open Weights",
+      "link": "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
+      "desc": "The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch recipe calls for multiple data-center GPUs.",
+      "date": "2026-12-19T05:16:54.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
+      "link": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
+      "desc": "Gemini agents wrote machine-checked proofs for selected security properties of Signal’s one-to-one messaging code, not the full app.",
+      "date": "2026-12-19T04:20:36.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -433,16 +463,6 @@
       "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
       "desc": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
       "date": "2026-12-18T19:36:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bloomberg Links CITA Lab to $6.3 Billion Binance Hack",
-      "link": "https://thedefiant.io/news/hacks/bloomberg-links-cita-lab-to-6-3-billion-binance-hack",
-      "desc": "Binance told Bloomberg the fake employer targeted one of its engineers. The FBI named CITA Lab in a recruitment scam warning that did not mention the exchange.",
-      "date": "2026-12-18T19:31:27.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -794,16 +814,6 @@
       "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
       "desc": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated for a framework […]",
       "date": "2026-12-17T17:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-      "desc": "S&P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
-      "date": "2026-12-17T16:28:17.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
