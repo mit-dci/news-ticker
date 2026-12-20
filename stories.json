@@ -1,21 +1,27 @@
 {
-  "generatedAt": "2026-12-19T22:08:20.027Z",
+  "generatedAt": "2026-12-20T00:25:58.330Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 255,
+  "filteredOut": 257,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 6,
+  "dupsMerged": 7,
   "items": [
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Canton Network Activates Post-Quantum Signing on Mainnet",
-      "link": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
-      "desc": "Validators had to update their software, but switching signing keys is optional. Canton plans to add post-quantum encryption in 2027.",
-      "date": "2026-12-19T20:43:42.000Z",
-      "alsoAt": [],
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "desc": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+      "date": "2026-12-19T23:08:53.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet"
+        }
+      ],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -245,16 +251,6 @@
       "link": "https://thedefiant.io/frontier/ai/alp-ge-says-claude-interrupted-riemann-proof-cleanup",
       "desc": "The Anthropic mathematician apologized for rushing a separate batch of coded proof files to an MIT verifier. The way those files were shared helped prompt a petition urging colleagues to stop working with him.",
       "date": "2026-12-19T00:40:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinops",
-      "sourceName": "BITCOIN OPTECH",
-      "title": "Bitcoin Optech Newsletter #436: 2026 Year-in-Review Special",
-      "link": "https://bitcoinops.org/en/newsletters/2026/12/18/",
-      "desc": "The ninth annual Bitcoin Optech Year-in-Review special summarizes notable developments in Bitcoin during all of 2026.",
-      "date": "2026-12-18T00:00:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -676,26 +672,6 @@
       "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
       "date": "2026-12-18T01:45:14.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
-      "date": "2026-12-18T00:18:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-      "desc": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
-      "date": "2026-12-17T22:41:13.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
