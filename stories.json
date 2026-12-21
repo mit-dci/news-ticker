@@ -1,13 +1,25 @@
 {
-  "generatedAt": "2026-12-21T02:15:12.223Z",
+  "generatedAt": "2026-12-21T04:12:57.821Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 290,
+  "successCount": 16,
+  "filteredOut": 260,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429"
+    "COINDESK: COINDESK: HTTP 429",
+    "FINEXTRA: FINEXTRA: HTTP 403"
   ],
-  "dupsMerged": 2,
+  "dupsMerged": 0,
   "items": [
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+      "date": "2026-12-21T03:52:03.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "block",
       "sourceName": "THE BLOCK",
@@ -81,15 +93,69 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
       "desc": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
       "date": "2026-12-19T23:08:53.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet"
-        }
-      ],
+      "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Binance Sets KuCoin Transfer Ban; Hyperliquid Announces Web-App Block",
+      "link": "https://thedefiant.io/news/regulation/binance-sets-kucoin-transfer-ban-hyperliquid-announces-web-app-block",
+      "desc": "Binance warned it could hold transfers for review. Hyperliquid’s notice did not explain how affected traders could close positions or withdraw collateral.",
+      "date": "2026-12-21T03:39:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Specter Estimates $4.97M Loss in Suspected TAC Bridge Hack",
+      "link": "https://thedefiant.io/news/hacks/specter-estimates-4-97m-loss-in-suspected-tac-bridge-hack",
+      "desc": "An Ethereum wallet linked to the Dec. 20 bridge outflows held about $1 million in ether.",
+      "date": "2026-12-21T03:38:44.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Metis Estimates 12,025-METIS Bridge Shortfall Under Full Redemption",
+      "link": "https://thedefiant.io/news/hacks/metis-estimates-12-025-metis-bridge-shortfall-under-full-redemption",
+      "desc": "Metis told users to keep records of pending transfers and not resubmit them while the official bridge remains suspended.",
+      "date": "2026-12-21T03:38:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "US Bank Converts USDC to Dollars in Its First Live Stablecoin Fund Subscription",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/us-bank-converts-usdc-to-dollars-in-its-first-live-stablecoin-fund-subscription",
+      "desc": "The bank converted one institutional investor’s USDC into dollars and processed the purchase through Victory Park Capital’s existing fund subscription process.",
+      "date": "2026-12-21T03:37:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Kakao Pay and Coinbase Explore a Won Stablecoin",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/kakao-pay-and-coinbase-explore-a-won-stablecoin",
+      "desc": "The South Korean payments firm will study how to make a won-linked token usable abroad, drawing on Coinbase’s experience with stablecoin payments.",
+      "date": "2026-12-21T03:28:56.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitway’s BTW Token Tumbles 56% in Just Over Eight Days",
+      "link": "https://thedefiant.io/news/tokens/bitway-s-btw-token-tumbles-56-in-just-over-eight-days",
+      "desc": "BTW fell 41% in about 24 hours. CoinGecko put its market value at $1.37 billion, while CoinMarketCap counted more than four times as many tokens in circulation.",
+      "date": "2026-12-21T03:14:40.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "decrypt",
@@ -101,6 +167,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "wsj",
+      "sourceName": "WALL STREET JOURNAL",
+      "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
+      "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
+      "desc": "The fight over the estate of Ondo Finance founder Nate Allman has pitted his family, former colleagues and friends against one another.",
+      "date": "2026-12-21T02:21:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "pymnts",
@@ -214,16 +290,6 @@
       "termBoost": 0
     },
     {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
-      "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
-      "desc": "The fight over the estate of Ondo Finance founder Nate Allman has pitted his family, former colleagues and friends against one another.",
-      "date": "2026-12-20T14:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Metaplanet Delays Capital Vote After Missing Quorum",
@@ -280,13 +346,7 @@
       "link": "https://thedefiant.io/frontier/ai/anthropic-to-block-pretraining-research-on-next-opus",
       "desc": "The blocks will apply by default even to work on small language models. Claude’s apps will switch flagged requests to an older model, while API developers can opt in to that fallback.",
       "date": "2026-12-20T01:13:49.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -316,16 +376,6 @@
       "link": "https://thedefiant.io/news/hacks/velo-halts-bridge-with-partner-after-unauthorized-transfers",
       "desc": "Velo Labs says 829.2 million VELO moved from a partner’s Stellar account. It’s checking whether reserves cover tokens already bridged to other chains.",
       "date": "2026-12-20T00:41:18.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Raiffeisen Tests USDC for Corporate Cross-Border Payments",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/raiffeisen-tests-usdc-for-corporate-cross-border-payments",
-      "desc": "In a live pilot with Infobip, the bank sent US dollar-denominated payments from Austria to Canada and Poland, where recipients were paid in local currency.",
-      "date": "2026-12-20T00:32:10.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -366,46 +416,6 @@
       "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
       "desc": "▶Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates. This post Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum first appeared on Bitcoin Magazine and is written by Patrick Green.",
       "date": "2026-12-19T16:00:11.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Panoptic Halts V2 Options Markets After Funds Drained",
-      "link": "https://thedefiant.io/news/hacks/panoptic-halts-v2-options-markets-after-funds-drained",
-      "desc": "Security firm SlowMist estimated losses at about $404,500. Ethereum records show a wallet linked to the incident deposited 231.1 ETH into Tornado Cash.",
-      "date": "2026-12-19T08:55:43.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "3Jane Turns to Auctions as Re Works to Reopen Redemptions",
-      "link": "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
-      "desc": "USD3 holders will bid for cash by offering to redeem at a discount. Re says it will restore instant reUSD withdrawals as it frees up reinsurance capital.",
-      "date": "2026-12-19T05:19:14.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Prime Intellect Releases INTELLECT-4 With Open Weights",
-      "link": "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
-      "desc": "The model was trained to delegate subtasks and write summaries that let agent software resume long jobs. Developers can self-host it with vLLM, but the launch recipe calls for multiple data-center GPUs.",
-      "date": "2026-12-19T05:16:54.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "DeepMind Extends Security Proofs for an Arm Build of libsignal",
-      "link": "https://thedefiant.io/frontier/ai/deepmind-extends-security-proofs-for-an-arm-build-of-libsignal",
-      "desc": "Gemini agents wrote machine-checked proofs for selected security properties of Signal’s one-to-one messaging code, not the full app.",
-      "date": "2026-12-19T04:20:36.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
