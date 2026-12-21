@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T10:10:56.831Z",
+  "generatedAt": "2026-12-21T12:14:35.180Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 286,
+  "filteredOut": 283,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 1,
+  "dupsMerged": 2,
   "items": [
     {
       "source": "defiant",
@@ -48,17 +48,6 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
       "desc": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
       "date": "2026-12-20T18:12:08.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Hyperliquid Tests Post-Quantum Signatures on HyperCore",
-      "link": "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
-      "desc": "Testers can add a second key to an existing address and use both keys to sign orders and transfers. Mainnet signing stays unchanged.",
-      "date": "2026-12-20T16:58:36.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -106,6 +95,52 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Gala Games Warns Against Trading GALA on Solana",
+      "link": "https://thedefiant.io/news/hacks/gala-games-warns-against-trading-gala-on-solana",
+      "desc": "Bitget listed GALA deposits and withdrawals on Ethereum as disabled on Dec. 21, while Kraken warned that both could be delayed or temporarily unavailable.",
+      "date": "2026-12-21T10:37:53.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "US Senate confirms four new SEC, CFTC commissioners",
+      "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
+      "date": "2026-12-21T10:32:11.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/regulation/senate-confirms-four-commissioners-for-sec-and-cftc"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+      "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
+      "date": "2026-12-21T10:22:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
+      "date": "2026-12-21T10:08:20.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -184,16 +219,6 @@
       "link": "https://thedefiant.io/news/blockchains/bob-plans-march-20-chain-halt-setting-tbtc-deadline",
       "desc": "Threshold Network says tBTC left on BOB after the shutdown cannot be recovered. BOB’s own token and DAO are moving to Ethereum.",
       "date": "2026-12-21T05:00:42.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Senate Confirms Four Commissioners for SEC and CFTC",
-      "link": "https://thedefiant.io/news/regulation/senate-confirms-four-commissioners-for-sec-and-cftc",
-      "desc": "Once the new commissioners take office, the SEC will have four members and the CFTC three, leaving vacancies at both agencies.",
-      "date": "2026-12-21T04:51:12.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
