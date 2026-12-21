@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T18:12:08.841Z",
+  "generatedAt": "2026-12-21T20:10:37.083Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 269,
+  "filteredOut": 270,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 3,
+  "dupsMerged": 4,
   "items": [
     {
       "source": "bitcoinmag",
@@ -108,6 +108,16 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Aave Votes on Borrowing Speed Limits for Ethereum Core",
+      "link": "https://thedefiant.io/news/defi/aave-votes-on-borrowing-speed-limits-for-ethereum-core",
+      "desc": "Automated top-ups could occur at most once every 30 minutes per asset. Deposit limits would stay unchanged.",
+      "date": "2026-12-21T19:57:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
@@ -117,6 +127,36 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
+      "date": "2026-12-21T19:25:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Google Launches Antigravity App for iOS and Android",
+      "link": "https://thedefiant.io/frontier/ai/google-launches-antigravity-app-for-ios-and-android",
+      "desc": "Developers can start cloud jobs without a laptop or steer agents on a paired computer. Google’s documentation lists both modes on the free tier.",
+      "date": "2026-12-21T19:04:27.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Congress Passes War and Death Contracts Bill for Registered Markets",
+      "link": "https://thedefiant.io/news/regulation/congress-passes-war-and-death-contracts-bill-for-registered-markets",
+      "desc": "The bill heads to the president after a House voice vote. It would put restrictions in federal law and add an explicit test for contracts that hinge on a person’s death.",
+      "date": "2026-12-21T18:50:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -321,7 +361,13 @@
       "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmine-says-it-reached-its-5-ether-supply-target",
       "desc": "The company bought 6,548 ETH in its 76th straight week of purchases but did not confirm a halt after reaching the level Tom Lee had described as a cap.",
       "date": "2026-12-21T13:44:40.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -458,16 +504,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Venus Proposes Winding Down Lending on Three Chains",
-      "link": "https://thedefiant.io/news/defi/venus-proposes-winding-down-lending-on-three-chains",
-      "desc": "The protocol is asking users on Arbitrum, zkSync Era and Base to withdraw and repay loans ahead of a proposed pause on new deposits and borrowing.",
-      "date": "2026-12-21T09:48:21.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitget secures MiCA license in Austria, eyes European expansion",
@@ -494,36 +530,6 @@
       "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
       "desc": "The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access.",
       "date": "2026-12-21T06:59:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "SlowMist Warns of Wider Use of Two iPhone Exploits",
-      "link": "https://thedefiant.io/news/security/slowmist-warns-of-wider-use-of-two-iphone-exploits",
-      "desc": "The firm’s security chief cited banking sites and food-delivery apps. Apple has issued fixes for the known exploits.",
-      "date": "2026-12-21T05:54:34.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "30.8 Million SKY Transfer Tests New Disclosure Rule",
-      "link": "https://thedefiant.io/news/defi/30-8-million-sky-transfer-tests-new-disclosure-rule",
-      "desc": "Sky Frontier Foundation sent the tokens to an address not listed for it in Sky’s rulebook, just over three hours before the vote approving the rule closed.",
-      "date": "2026-12-21T05:12:12.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale",
-      "link": "https://thedefiant.io/news/hacks/doge-gay-bridge-exploit-yields-1-353-eth-in-one-sale",
-      "desc": "The Ethereum trade involved about 100 billion newly minted tokens. The bridge’s wrapped DOGE is distinct from native Dogecoin.",
-      "date": "2026-12-21T05:05:21.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -584,26 +590,6 @@
       "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
       "desc": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
       "date": "2026-12-19T21:47:34.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-      "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-      "desc": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
-      "date": "2026-12-19T18:32:21.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
-      "link": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
-      "desc": "▶Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post America’s Energy Bottleneck is Forcing a Race for the Arctic first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-12-19T18:30:04.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
