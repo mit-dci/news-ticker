@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T20:10:37.083Z",
+  "generatedAt": "2026-12-21T22:09:29.544Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 270,
+  "filteredOut": 269,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
@@ -97,6 +97,16 @@
       "termBoost": 3
     },
     {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+      "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+      "desc": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
+      "date": "2026-12-21T21:46:39.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -106,6 +116,56 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Nvidia GB300 Leads Kimi K3.1 Pro Power Efficiency Test",
+      "link": "https://thedefiant.io/frontier/ai/nvidia-gb300-leads-kimi-k3-1-pro-power-efficiency-test",
+      "desc": "SambaNova’s SN50 led on decode efficiency in one configuration, but its mixed-chip system trailed Nvidia’s on total throughput per megawatt.",
+      "date": "2026-12-21T20:53:40.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Anthropic Launches Claude 5.6 With Wider Research Blocks",
+      "link": "https://thedefiant.io/frontier/ai/anthropic-launches-claude-5-6-with-wider-research-blocks",
+      "desc": "Opus 5.6 led Anthropic’s released models in its tests of offensive cyber capability. New filters can send legitimate research requests to older models.",
+      "date": "2026-12-21T20:42:46.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Mistral Upgrades Voxtral Speech Models at the Same Price",
+      "link": "https://thedefiant.io/frontier/ai/mistral-upgrades-voxtral-speech-models-at-the-same-price",
+      "desc": "Two Voxtral 3.1 models beat ElevenLabs’ Scribe v3 on a 21-language transcription test. Mistral offers the upgrade through EU- and US-hosted APIs.",
+      "date": "2026-12-21T20:41:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+      "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
+      "date": "2026-12-21T20:38:35.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Stripe-Owned Bridge Gets OCC Clearance to Launch Bank",
+      "link": "https://www.pymnts.com/news/banking/2026/stripe-owned-bridge-gets-occ-clearance-launch-bank/",
+      "desc": "Stripe’s Bridge National Trust Bank received permission to begin operations, according to a Monday (Dec. 21) press release. Bridge is now a federally chartered national trust bank under the supervision of the Office of the Comptroller of the Currency, per the release. “Bridge National Trust Bank will offer US dollar-backed stablecoin issuance and custodial wallets […] The post Stripe-Owned Bridge Gets OCC Clearance to Launch Bank appeared first on PYMNTS.com.",
+      "date": "2026-12-21T20:14:42.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -192,7 +252,7 @@
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
       "date": "2026-12-21T17:42:56.000Z",
       "alsoAt": [],
@@ -391,26 +451,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Zcash’s Sapling Pool Shrinks 41%, Mostly Before NU8",
-      "link": "https://thedefiant.io/news/blockchains/zcash-s-sapling-pool-shrinks-41-mostly-before-nu8",
-      "desc": "Only about 3% of the 30-day decline came after Zcash closed Sapling to new deposits. The newer Ironwood pool grew to 4.42 million ZEC.",
-      "date": "2026-12-21T13:21:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Hong Kong Tightens Rules on Crypto Broker Withdrawals",
-      "link": "https://thedefiant.io/converge/regulation/hong-kong-tightens-rules-on-crypto-broker-withdrawals",
-      "desc": "Licensed brokers that fall short of the withdrawal safeguards must stop offering the service. The securities regulator said clients lost assets in multiple attacks on brokers over the past year.",
-      "date": "2026-12-21T13:08:47.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
@@ -437,16 +477,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Amazon Backs 960-Megawatt Nuclear Plan at Beaver Valley",
-      "link": "https://thedefiant.io/frontier/technology/amazon-backs-960-megawatt-nuclear-plan-at-beaver-valley",
-      "desc": "Amazon will help fund development of 12 proposed reactors in Pennsylvania. A separate 20-year power contract covers the plant’s two existing units.",
-      "date": "2026-12-21T12:14:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
@@ -456,16 +486,6 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Gala Games Warns Against Trading GALA on Solana",
-      "link": "https://thedefiant.io/news/hacks/gala-games-warns-against-trading-gala-on-solana",
-      "desc": "Bitget listed GALA deposits and withdrawals on Ethereum as disabled on Dec. 21, while Kraken warned that both could be delayed or temporarily unavailable.",
-      "date": "2026-12-21T10:37:53.000Z",
-      "alsoAt": [],
-      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -580,16 +600,6 @@
       "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
       "date": "2026-12-20T14:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-      "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-      "desc": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
-      "date": "2026-12-19T21:47:34.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
