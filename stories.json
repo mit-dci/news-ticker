@@ -1,13 +1,30 @@
 {
-  "generatedAt": "2026-12-22T04:12:08.238Z",
+  "generatedAt": "2026-12-22T06:17:58.836Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 265,
+  "filteredOut": 264,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 4,
+  "dupsMerged": 5,
   "items": [
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+      "desc": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
+      "date": "2026-12-22T04:45:00.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264"
+        }
+      ],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -84,6 +101,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-22T06:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Notional to Shut Down, With App Access Ending March 1",
+      "link": "https://thedefiant.io/news/defi/notional-to-shut-down-with-app-access-ending-march-1",
+      "desc": "NOTE stakers will still be able to redeem directly through Etherscan after the app closes. Users with leftover V1 balances can already claim them that way.",
+      "date": "2026-12-22T04:43:44.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -179,16 +216,6 @@
       "link": "https://thedefiant.io/frontier/technology/spacex-s-starship-deploys-24-starlink-v3-satellites",
       "desc": "Flight 16 was Starship’s third delivery of next-generation Starlink satellites, each designed for about 10 times the downlink capacity of its predecessor.",
       "date": "2026-12-21T22:40:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-21T22:20:25.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -431,16 +458,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aero Overtakes PancakeSwap in 30-Day Spot DEX Volume",
-      "link": "https://thedefiant.io/news/defi/aero-overtakes-pancakeswap-in-30-day-spot-dex-volume",
-      "desc": "Uniswap ranked first, while trading on Base accounted for about three-quarters of Aero’s volume.",
-      "date": "2026-12-21T16:22:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
@@ -569,16 +586,6 @@
       "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
       "date": "2026-12-21T09:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
-      "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
-      "desc": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
-      "date": "2026-12-21T08:26:17.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
