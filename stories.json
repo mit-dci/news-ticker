@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2026-12-22T10:10:31.453Z",
+  "generatedAt": "2026-12-22T12:15:18.213Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 264,
+  "successCount": 16,
+  "filteredOut": 240,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429"
+    "COINDESK: COINDESK: HTTP 429",
+    "DECRYPT: DECRYPT: HTTP 503"
   ],
-  "dupsMerged": 5,
+  "dupsMerged": 4,
   "items": [
     {
       "source": "block",
@@ -92,12 +93,42 @@
       "termBoost": 3
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-      "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-      "desc": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
-      "date": "2026-12-22T10:05:07.000Z",
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ecuador’s Assembly Passes Reform With Stablecoin Provision",
+      "link": "https://thedefiant.io/converge/regulation/ecuador-s-assembly-passes-reform-with-stablecoin-provision",
+      "desc": "The financial reform would let a new instant-payment system handle dollar stablecoins while keeping final settlement in US dollars. Presidential review comes next.",
+      "date": "2026-12-22T12:13:34.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
+      "date": "2026-12-22T11:40:44.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Aave Labs Proposes Legacy Status for Older Releases",
+      "link": "https://thedefiant.io/news/defi/aave-labs-proposes-legacy-status-for-older-releases",
+      "desc": "The proposal would formally designate V1, V2 and V3 releases before V3.8 as legacy, outside routine DAO maintenance, and authorize service providers to enforce the DAO’s license rights.",
+      "date": "2026-12-22T11:18:59.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Eclipse announces wind-down 2 years after mainnet launch",
+      "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.",
+      "date": "2026-12-22T10:53:12.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -263,17 +294,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-      "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
-      "date": "2026-12-20T11:53:00.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "BitGo Wins $100 Million Ruling in Galaxy Merger Fight",
@@ -386,42 +406,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Google Launches Antigravity App for iOS and Android",
-      "link": "https://thedefiant.io/frontier/ai/google-launches-antigravity-app-for-ios-and-android",
-      "desc": "Developers can start cloud jobs without a laptop or steer agents on a paired computer. Google’s documentation lists both modes on the free tier.",
-      "date": "2026-12-21T19:04:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Congress Passes War and Death Contracts Bill for Registered Markets",
-      "link": "https://thedefiant.io/news/regulation/congress-passes-war-and-death-contracts-bill-for-registered-markets",
-      "desc": "The bill heads to the president after a House voice vote. It would put restrictions in federal law and add an explicit test for contracts that hinge on a person’s death.",
-      "date": "2026-12-21T18:50:17.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
       "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
       "date": "2026-12-21T18:26:41.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "JCB Tests Stablecoin Payments at Tokyo’s Matsuya Ginza",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/jcb-tests-stablecoin-payments-at-tokyo-s-matsuya-ginza",
-      "desc": "The trial runs through Feb. 28, 2027, on selected floors. Customers can spend USDC or JPYC, but the department store gets paid in yen.",
-      "date": "2026-12-21T18:07:43.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -476,32 +466,12 @@
       "termBoost": 0
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-      "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-      "desc": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
-      "date": "2026-12-21T14:28:41.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
       "link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
       "desc": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
       "date": "2026-12-21T14:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-      "desc": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-      "date": "2026-12-21T13:35:36.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -548,13 +518,7 @@
       "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
       "date": "2026-12-21T10:32:11.000Z",
-      "alsoAt": [
-        {
-          "source": "DECRYPT",
-          "sourceId": "decrypt",
-          "url": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -598,16 +562,6 @@
       "termBoost": 0
     },
     {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
-      "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
-      "desc": "The fight over the estate of Ondo Finance founder Nate Allman has pitted his family, former colleagues and friends against one another.",
-      "date": "2026-12-21T02:21:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bis",
       "sourceName": "BIS",
       "title": "Stablecoin 101: a sectoral analysis across regulatory regimes",
@@ -624,16 +578,6 @@
       "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
       "desc": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
       "date": "2026-12-20T21:13:10.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-      "desc": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
-      "date": "2026-12-20T15:01:04.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
