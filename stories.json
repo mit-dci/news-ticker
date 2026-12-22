@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2026-12-21T22:09:29.544Z",
+  "generatedAt": "2026-12-22T00:25:33.795Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 269,
+  "filteredOut": 266,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 4,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Aptos Enables Quantum-Resistant Signing on Mainnet",
+      "link": "https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet",
+      "desc": "The opt-in upgrade lets users replace the key that authorizes transactions without moving funds or changing their address.",
+      "date": "2026-12-21T23:04:54.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
@@ -37,17 +48,6 @@
       "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.",
       "date": "2026-12-21T13:51:00.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "FPT Signs Deal to Buy Pasqal Quantum Computer for Vietnam",
-      "link": "https://thedefiant.io/frontier/technology/fpt-signs-deal-to-buy-pasqal-quantum-computer-for-vietnam",
-      "desc": "The 140-qubit system is expected to start running in 2027, but FPT would take ownership in 2033 only after full payment and any required approvals.",
-      "date": "2026-12-21T13:47:39.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -86,6 +86,26 @@
       "termBoost": 3
     },
     {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Coinbase Says Some Customer Data Exposed in Breach at Vendor AU10TIX",
+      "link": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-some-customer-data-exposed-in-breach-at-vendor-au10tix/",
+      "desc": "Coinbase notified a “small group” of its customers who may have been impacted by a security incident at one of its third-party identity verification providers, AU10TIX, the company said in a Friday (Dec. 18) post on X. The incident was limited to AU10TIX’s systems, and it involved customer data associated with Coinbase as well as other AU10TIX clients. […] The post Coinbase Says Some Customer Data Exposed in Breach at Vendor AU10TIX appeared first on PYMNTS.com.",
+      "date": "2026-12-21T23:58:54.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+      "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+      "date": "2026-12-21T23:56:36.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Microsoft accelerates post-quantum encryption development: Reuters",
@@ -95,6 +115,52 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "BitGo Wins $100 Million Ruling in Galaxy Merger Fight",
+      "link": "https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight",
+      "desc": "A Delaware judge found Galaxy Digital had no right to walk away when it did and awarded BitGo the value of the breakup fee the firms had negotiated, plus interest.",
+      "date": "2026-12-21T23:30:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "SpaceX’s Starship Deploys 24 Starlink V3 Satellites",
+      "link": "https://thedefiant.io/frontier/technology/spacex-s-starship-deploys-24-starlink-v3-satellites",
+      "desc": "Flight 16 was Starship’s third delivery of next-generation Starlink satellites, each designed for about 10 times the downlink capacity of its predecessor.",
+      "date": "2026-12-21T22:40:45.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2026-12-21T22:20:25.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+      "link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
+      "desc": "▶Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-21T22:00:12.000Z",
+      "alsoAt": [
+        {
+          "source": "BITCOIN MAGAZINE",
+          "sourceId": "bitcoinmag",
+          "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2"
+        }
+      ],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -158,16 +224,6 @@
       "termBoost": 0
     },
     {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Stripe-Owned Bridge Gets OCC Clearance to Launch Bank",
-      "link": "https://www.pymnts.com/news/banking/2026/stripe-owned-bridge-gets-occ-clearance-launch-bank/",
-      "desc": "Stripe’s Bridge National Trust Bank received permission to begin operations, according to a Monday (Dec. 21) press release. Bridge is now a federally chartered national trust bank under the supervision of the Office of the Comptroller of the Currency, per the release. “Bridge National Trust Bank will offer US dollar-backed stablecoin issuance and custodial wallets […] The post Stripe-Owned Bridge Gets OCC Clearance to Launch Bank appeared first on PYMNTS.com.",
-      "date": "2026-12-21T20:14:42.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Aave Votes on Borrowing Speed Limits for Ethereum Core",
@@ -215,6 +271,16 @@
       "link": "https://thedefiant.io/news/regulation/congress-passes-war-and-death-contracts-bill-for-registered-markets",
       "desc": "The bill heads to the president after a House voice vote. It would put restrictions in federal law and add an explicit test for contracts that hinge on a person’s death.",
       "date": "2026-12-21T18:50:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
+      "date": "2026-12-21T18:26:41.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -395,16 +461,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-21T14:08:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
@@ -412,22 +468,6 @@
       "desc": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
       "date": "2026-12-21T14:00:00.000Z",
       "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "BitMine Says It Reached Its 5% Ether Supply Target",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmine-says-it-reached-its-5-ether-supply-target",
-      "desc": "The company bought 6,548 ETH in its 76th straight week of purchases but did not confirm a halt after reaching the level Tom Lee had described as a cap.",
-      "date": "2026-12-21T13:44:40.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
       "termBoost": 0
     },
     {
@@ -475,17 +515,6 @@
       "date": "2026-12-21T12:14:52.000Z",
       "alsoAt": [],
       "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-      "desc": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
-      "date": "2026-12-19T23:08:53.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
     },
     {
       "source": "cointelegraph",
