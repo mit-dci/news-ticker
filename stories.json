@@ -1,21 +1,38 @@
 {
-  "generatedAt": "2026-12-22T20:10:08.079Z",
+  "generatedAt": "2026-12-22T22:09:18.714Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 254,
+  "filteredOut": 256,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 7,
   "items": [
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Anthropic Posts Quantum Notes on Bitcoin and Zcash",
-      "link": "https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash",
-      "desc": "Claude reviews an earlier Bitcoin signature plan and tests ways to preserve private Zcash payments. Neither note is a formal proposal or changes either network.",
-      "date": "2026-12-22T20:01:58.000Z",
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
+      "link": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
+      "desc": "Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes and targets post-quantum private transfers on Bitcoin. This post Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-22T21:45:00.000Z",
       "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
+      "link": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
+      "desc": "Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked “By Claude,” including a review that said disabling Bitcoin’s everyday signature option could let one party freeze funds in a payment channel. This post Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-22T21:02:05.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash"
+        }
+      ],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -114,6 +131,66 @@
       "termBoost": 3
     },
     {
+      "source": "bitcoinops",
+      "sourceName": "BITCOIN OPTECH",
+      "title": "Bitcoin Optech Newsletter #436 Recap Podcast",
+      "link": "https://bitcoinops.org/en/podcast/2026/12/22/",
+      "desc": "Mark “Murch” Erhardt and Mike Schmidt discuss Newsletter #436: 2026 Year-in-Review Special.",
+      "date": "2026-12-22T00:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "wsj",
+      "sourceName": "WALL STREET JOURNAL",
+      "title": "Financial Services Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-106feace?mod=rss_markets_main",
+      "desc": "Find insight on Bitcoin, Commerzbank and more in the latest Market Talks covering Financial Services.",
+      "date": "2026-12-22T21:55:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Boba Network Plans February Shutdown for Its Layer 2",
+      "link": "https://thedefiant.io/news/blockchains/boba-network-plans-february-shutdown-for-its-layer-2",
+      "desc": "Boba says its standard bridge has a seven-day waiting period. It plans to move its Hybrid Compute technology to Base for a prediction-market app.",
+      "date": "2026-12-22T20:49:11.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "BoursoBank Gets MiCA Clearance to Route Crypto Orders",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/boursobank-gets-mica-clearance-to-route-crypto-orders",
+      "desc": "The French online bank can take customers’ buy and sell orders and send them to a third party. The clearance does not cover custody or trade execution by the bank.",
+      "date": "2026-12-22T20:46:27.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Gemini expands prediction market business as crypto trading slows",
+      "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+      "date": "2026-12-22T20:29:20.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
+      "link": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
+      "desc": "Bitcoin Magazine Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins Bridge National Trust Bank won final approval from the OCC to issue dollar-backed stablecoins and offer custodial wallets, with Bridge planning to move its issuance to the bank. This post Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-22T20:24:03.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "SpaceX Catches Both Stages of Starship on Flight 16",
@@ -154,36 +231,6 @@
       "termBoost": 0
     },
     {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Digital Euro Could Reshape Europe’s Payments Landscape",
-      "link": "https://www.pymnts.com/cbdc/2026/digital-euro-could-reshape-europes-payments-landscape/",
-      "desc": "The European Union’s agreement on a legislative framework for a digital euro could have far-reaching implications for banks, payment service providers and FinTech companies, requiring changes to their technology infrastructure, compliance programs and business models. While the introduction of a digital euro is not yet assured, financial institutions should begin assessing how they would accommodate […] The post Digital Euro Could Reshape Europe’s Payments Landscape appeared first on PYMNTS.com.",
-      "date": "2026-12-22T18:50:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Kraken Parent Payward Sets January Launch for Tokenized Private Company Shares",
-      "link": "https://www.pymnts.com/news/investment-tracker/2026/kraken-parent-payward-sets-january-launch-tokenized-private-company-shares/",
-      "desc": "Kraken parent company Payward’s new way for private companies to raise money from people around the world, xPO, is set to be used for the first time in January, the company said in a Tuesday (Dec. 22) blog post. Global FinTech company Virgo is expected to open its sale Jan. 4, and crypto investment and […] The post Kraken Parent Payward Sets January Launch for Tokenized Private Company Shares appeared first on PYMNTS.com.",
-      "date": "2026-12-22T17:56:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Circle Makes $300 Million Bet on Trading Platform Variational",
-      "link": "https://www.pymnts.com/partnerships/2026/circle-makes-300-million-dollar-bet-trading-platform-variational/",
-      "desc": "Stablecoin issuer Circle is committing $300 million to a partnership with blockchain-based derivatives trading platform Variational Research, according to a Tuesday (Dec. 22) press release. The collaboration will bring Variational’s trading app, Omni, onto Circle’s Arc blockchain, per the release. The companies also plan to build an institutional trading platform. “Every trade on Omni already […] The post Circle Makes $300 Million Bet on Trading Platform Variational appeared first on PYMNTS.com.",
-      "date": "2026-12-22T17:39:17.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "ApeChain Launches App for Switch to Chainlink CCIP",
@@ -194,32 +241,12 @@
       "termBoost": 0
     },
     {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-106feace?mod=rss_markets_main",
-      "desc": "Find insight on Bitcoin, Commerzbank and more in the latest Market Talks covering Financial Services.",
-      "date": "2026-12-22T17:26:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "EMURGO and Yoroi Retire as Cardano Voting Delegates",
       "link": "https://thedefiant.io/news/blockchains/emurgo-and-yoroi-retire-as-cardano-voting-delegates",
       "desc": "The two delegates had 553.6 million ADA in voting power in the last snapshot before they retired. Affected holders need a new governance choice to withdraw staking rewards.",
       "date": "2026-12-22T17:16:39.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Crypto Markets Have a Growing Blockchain Problem Heading Into 2027",
-      "link": "https://www.pymnts.com/cryptocurrency/2026/crypto-markets-have-growing-blockchain-problem-heading-into-2027/",
-      "desc": "Cryptocurrency, like any teenager, is learning that it needs to fund its own lifestyle as it grows up. And as blockchain finds its commercial footing in mainstream financial services, the crypto market that financed its development faces an uncertain future. “Most crypto tokens were noise and speculation. That phase is over,” Coinbase CEO Brian Armstrong […] The post Crypto Markets Have a Growing Blockchain Problem Heading Into 2027 appeared first on PYMNTS.com.",
-      "date": "2026-12-22T16:24:49.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -442,26 +469,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ecuador’s Assembly Passes Reform With Stablecoin Provision",
-      "link": "https://thedefiant.io/converge/regulation/ecuador-s-assembly-passes-reform-with-stablecoin-provision",
-      "desc": "The financial reform would let a new instant-payment system handle dollar stablecoins while keeping final settlement in US dollars. Presidential review comes next.",
-      "date": "2026-12-22T12:13:34.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aave Labs Proposes Legacy Status for Older Releases",
-      "link": "https://thedefiant.io/news/defi/aave-labs-proposes-legacy-status-for-older-releases",
-      "desc": "The proposal would formally designate V1, V2 and V3 releases before V3.8 as legacy, outside routine DAO maintenance, and authorize service providers to enforce the DAO’s license rights.",
-      "date": "2026-12-22T11:18:59.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Eclipse announces wind-down 2 years after mainnet launch",
@@ -535,16 +542,10 @@
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
-      "link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
+      "link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
       "desc": "▶Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "date": "2026-12-21T22:00:12.000Z",
-      "alsoAt": [
-        {
-          "source": "BITCOIN MAGAZINE",
-          "sourceId": "bitcoinmag",
-          "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2"
-        }
-      ],
+      "date": "2026-12-21T23:46:24.000Z",
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -700,16 +701,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-      "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
-      "date": "2026-12-21T12:14:52.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
@@ -726,16 +717,6 @@
       "link": "https://www.bis.org/publications/paper-179-stablecoin-101-a-sectoral-analysis-across-regulatory-regimes",
       "desc": "When a dollar becomes a stablecoin it does not vanish; it lands on some balance sheet, and which one depends on what the issuer is allowed to hold against the token. In this paper we follow the issuance of one stablecoin through the balance sheets of households, banks, dealers, money market funds, the treasury and the central bank under the regulatory frameworks of the United States, the European Union and the United Kingdom.",
       "date": "2026-12-21T00:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-      "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-      "desc": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
-      "date": "2026-12-20T21:13:10.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
