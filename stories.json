@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T02:13:58.697Z",
+  "generatedAt": "2026-12-22T04:12:08.238Z",
   "sourceCount": 18,
   "successCount": 17,
   "filteredOut": 265,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 3,
+  "dupsMerged": 4,
   "items": [
     {
       "source": "defiant",
@@ -86,6 +86,26 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "OKX CEO Disputes Report of 10 Exchange Security Flaws",
+      "link": "https://thedefiant.io/news/security/okx-ceo-disputes-report-of-10-exchange-security-flaws",
+      "desc": "The exchange says it blocked earlier attempts involving third-party marketing software and that those attempts did not affect customer assets or personal data.",
+      "date": "2026-12-22T03:48:38.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitmax Shares Hit Limit as It Plans Full Bitcoin Exit",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-shares-hit-limit-as-it-plans-full-bitcoin-exit",
+      "desc": "The South Korean company aims to exchange all 551.5 bitcoin for Tether by the end of December, reversing its strategy of holding bitcoin for the long term.",
+      "date": "2026-12-22T03:01:49.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
@@ -143,7 +163,13 @@
       "link": "https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight",
       "desc": "A Delaware judge found Galaxy Digital had no right to walk away when it did and awarded BitGo the value of the breakup fee the firms had negotiated, plus interest.",
       "date": "2026-12-21T23:30:02.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -411,36 +437,6 @@
       "link": "https://thedefiant.io/news/defi/aero-overtakes-pancakeswap-in-30-day-spot-dex-volume",
       "desc": "Uniswap ranked first, while trading on Base accounted for about three-quarters of Aero’s volume.",
       "date": "2026-12-21T16:22:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "EU to Review Nvidia’s $12.9 Billion Hugging Face Deal",
-      "link": "https://thedefiant.io/frontier/regulation/eu-to-review-nvidia-s-12-9-billion-hugging-face-deal",
-      "desc": "Nvidia itself asked Brussels to take the case. The chipmaker cannot close the deal until the European Commission clears it.",
-      "date": "2026-12-21T16:12:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Chainflip Restarts Cross-Chain Swaps After Vault Hack",
-      "link": "https://thedefiant.io/news/hacks/chainflip-restarts-cross-chain-swaps-after-vault-hack",
-      "desc": "The exchange dropped its temporary SwapKit routing and lifted its $10,000 swap cap. Recovery fund enrollment is still slated for January.",
-      "date": "2026-12-21T15:33:51.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Swift Reiterates Blockchain Ledger Is Ready for Early Use",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/swift-reiterates-blockchain-ledger-is-ready-for-early-use",
-      "desc": "On Nov. 25, Swift said 17 institutions had already used the ledger. Its year-end review did not announce wider access.",
-      "date": "2026-12-21T15:08:48.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
