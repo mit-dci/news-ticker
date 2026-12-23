@@ -1,12 +1,14 @@
 {
-  "generatedAt": "2026-12-23T02:14:28.169Z",
+  "generatedAt": "2026-12-23T04:14:15.337Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 261,
+  "successCount": 15,
+  "filteredOut": 212,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429"
+    "COINDESK: COINDESK: HTTP 429",
+    "DECRYPT: DECRYPT: HTTP 504",
+    "FINEXTRA: FINEXTRA: HTTP 403"
   ],
-  "dupsMerged": 5,
+  "dupsMerged": 4,
   "items": [
     {
       "source": "defiant",
@@ -59,17 +61,6 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ethereum Picks PQ-Orbit to Lead Its Izar Upgrade",
-      "link": "https://thedefiant.io/news/blockchains/ethereum-picks-pq-orbit-to-lead-its-izar-upgrade",
-      "desc": "The plan would switch validator votes to quantum-resistant signatures, but only votes from a core group would count toward finality.",
-      "date": "2026-12-22T16:24:24.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
@@ -107,6 +98,36 @@
       ],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Alibaba’s HappyOyster Adds Live Text Control and 720p",
+      "link": "https://thedefiant.io/frontier/ai/alibaba-s-happyoyster-adds-live-text-control-and-720p",
+      "desc": "The upgrade extends sessions from two minutes to 10. Alibaba documents API access in Singapore, Beijing and Virginia.",
+      "date": "2026-12-23T03:08:23.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Sacks Says Nvidia Drone Chips Fell Under Iran Embargo",
+      "link": "https://thedefiant.io/frontier/regulation/sacks-says-nvidia-drone-chips-fell-under-iran-embargo",
+      "desc": "The New York Times reported that Iran acquired Jetson Orin and Thor chips but did not specify which models US intelligence recovered.",
+      "date": "2026-12-23T02:49:14.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "OCC Weighs Changes to Stablecoin Expense Backstop",
+      "link": "https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop",
+      "desc": "Stablecoin issuers can ask for a different backstop in their license applications, but the Jan. 18 approval requirement still stands.",
+      "date": "2026-12-23T02:27:48.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -347,36 +368,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Anthropic Lets Claude Save and Reuse Website Logins",
-      "link": "https://thedefiant.io/frontier/ai/anthropic-lets-claude-save-and-reuse-website-logins",
-      "desc": "Users approve sign-ins with a passkey by default. An opt-in setting lets Claude sign in to a site without asking each time.",
-      "date": "2026-12-22T16:16:55.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Figure Unveils Lab Where 400 Robots Train as a Fleet",
-      "link": "https://thedefiant.io/frontier/ai/figure-unveils-lab-where-400-robots-train-as-a-fleet",
-      "desc": "The humanoids wash dishes and load dishwashers in mock kitchens, sending their successes and failures back to train the software that controls the fleet.",
-      "date": "2026-12-22T16:06:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-      "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-      "desc": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
-      "date": "2026-12-22T16:01:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit",
@@ -390,26 +381,6 @@
           "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Jupiter DAO Votes on Halving or Ending Staking Rewards",
-      "link": "https://thedefiant.io/news/defi/jupiter-dao-votes-on-halving-or-ending-staking-rewards",
-      "desc": "An extension would pay out 100 million JUP already counted as circulating supply. The smaller reward pool is meant to discourage traders from staking JUP while betting against it.",
-      "date": "2026-12-22T15:23:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-      "desc": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
-      "date": "2026-12-22T15:18:13.000Z",
-      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -429,16 +400,6 @@
       "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
       "date": "2026-12-22T14:04:58.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-      "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-      "desc": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
-      "date": "2026-12-22T12:56:57.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -463,32 +424,12 @@
       "termBoost": 0
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-      "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-      "desc": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
-      "date": "2026-12-22T10:05:07.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
       "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
       "date": "2026-12-22T09:27:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "MoonPay launches MoonPay Cards, offering stablecoin payments",
-      "link": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, has announced MoonPay Cards, adding card programs to its stablecoin products for businesses.",
-      "date": "2026-12-22T09:00:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -593,16 +534,6 @@
       "termBoost": 0
     },
     {
-      "source": "finextra",
-      "sourceName": "FINEXTRA",
-      "title": "Raiffeisen Bank International pilots cross-border stablecoin payments",
-      "link": "https://www.finextra.com/newsarticle/48920/raiffeisen-bank-international-pilots-cross-border-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "desc": "Raiffeisen Bank International (RBI) has successfully completed live stablecoin transactions from Austria to Canada and Poland.",
-      "date": "2026-12-21T16:34:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
@@ -623,48 +554,12 @@
       "termBoost": 0
     },
     {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-      "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-      "desc": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
-      "date": "2026-12-21T14:28:41.000Z",
-      "alsoAt": [
-        {
-          "source": "DECRYPT",
-          "sourceId": "decrypt",
-          "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
       "link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
       "desc": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
       "date": "2026-12-21T14:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-      "desc": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-      "date": "2026-12-21T13:35:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-      "desc": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
-      "date": "2026-12-21T12:48:18.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
