@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T00:25:33.642Z",
+  "generatedAt": "2026-12-23T02:14:28.169Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 259,
+  "filteredOut": 261,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
@@ -118,6 +118,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Geth Ships Mainnet Support for Ethereum’s Glamsterdam",
+      "link": "https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam",
+      "desc": "Version 1.17.12 covers the execution side of the Jan. 26 upgrade. Node operators still need compatible consensus software, and stakers must update their validator clients too.",
+      "date": "2026-12-23T01:32:52.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -403,32 +413,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Texas Senator Seeks Fast Repeal of Data Center Tax Break",
-      "link": "https://thedefiant.io/frontier/regulation/texas-senator-seeks-fast-repeal-of-data-center-tax-break",
-      "desc": "Texas projects $6.6 billion in data center tax breaks over two fiscal years. Two bills differ on whether projects already certified would lose the exemption early.",
-      "date": "2026-12-22T15:14:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Circle backs Variational with $300 million as Omni moves to Arc",
       "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
       "desc": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
       "date": "2026-12-22T15:07:29.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Metis Reopens Ethereum Bridge With Reserve Gap Unfilled",
-      "link": "https://thedefiant.io/news/hacks/metis-reopens-ethereum-bridge-with-reserve-gap-unfilled",
-      "desc": "Metis estimates a shortfall of about 12,025 METIS under full METIS redemption. That includes three unpaid withdrawals whose tokens had already been burned.",
-      "date": "2026-12-22T14:54:28.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -665,16 +655,6 @@
       "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
       "desc": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
       "date": "2026-12-21T13:35:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-      "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
-      "date": "2026-12-21T13:28:07.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
