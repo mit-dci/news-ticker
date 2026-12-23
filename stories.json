@@ -1,19 +1,30 @@
 {
-  "generatedAt": "2026-12-23T12:14:27.818Z",
+  "generatedAt": "2026-12-23T14:10:28.106Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 261,
+  "filteredOut": 260,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 3,
+  "dupsMerged": 2,
   "items": [
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
+      "date": "2026-12-23T12:30:44.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "How to survive a merry little crypto interrogation this Christmas",
       "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, to Wall Street and gambling.",
+      "desc": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
       "date": "2026-12-23T11:00:00.000Z",
       "alsoAt": [],
       "priorityTerm": true,
@@ -59,13 +70,7 @@
       "link": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
       "desc": "Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked “By Claude,” including a review that said disabling Bitcoin’s everyday signature option could let one party freeze funds in a payment channel. This post Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-22T21:02:05.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/security/anthropic-posts-quantum-notes-on-bitcoin-and-zcash"
-        }
-      ],
+      "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -101,6 +106,76 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "ZKsync Era Adds Hash-Based Proof After BN254 Warning",
+      "link": "https://thedefiant.io/news/security/zksync-era-adds-hash-based-proof-after-bn254-warning",
+      "desc": "Matter Labs’ own Prividium chain also adopted Airbender Prime. The new verifier’s external audit and formal verification assessment are still pending.",
+      "date": "2026-12-23T13:43:45.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+      "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+      "desc": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
+      "date": "2026-12-23T13:16:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "California Proposes $2.5 Million Waymo Fine Over Minors",
+      "link": "https://thedefiant.io/frontier/technology/california-proposes-2-5-million-waymo-fine-over-minors",
+      "desc": "Waymo said it would seek a hearing. State enforcement staff allege 387 violations, mostly tied to trips booked through accounts opened by minors.",
+      "date": "2026-12-23T13:03:48.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
+      "date": "2026-12-23T12:54:54.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "SOL Strategies Posts C$102.1M Loss, Discloses Waived Default",
+      "link": "https://thedefiant.io/news/tokens/sol-strategies-posts-c-102-1m-loss-discloses-waived-default",
+      "desc": "The Solana treasury company reported a C$32.7 million working capital shortfall. The waiver deal gives its lender a new option to require early repayment.",
+      "date": "2026-12-23T12:52:15.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+      "desc": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
+      "date": "2026-12-23T12:40:51.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Aster Opens Vote on Burning ASTER Bought With Protocol Fees",
+      "link": "https://thedefiant.io/news/defi/aster-opens-vote-on-burning-aster-bought-with-protocol-fees",
+      "desc": "The proposal would end fixed weekly staking rewards and offer a four-year option that locks both the stake and its rewards until maturity.",
+      "date": "2026-12-23T12:14:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -269,17 +344,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
-      "desc": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
-      "date": "2026-12-21T13:01:10.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "bitcoinops",
       "sourceName": "BITCOIN OPTECH",
       "title": "Bitcoin Optech Newsletter #436 Recap Podcast",
@@ -370,16 +434,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "BoursoBank Gets MiCA Clearance to Route Crypto Orders",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/boursobank-gets-mica-clearance-to-route-crypto-orders",
-      "desc": "The French online bank can take customers’ buy and sell orders and send them to a third party. The clearance does not cover custody or trade execution by the bank.",
-      "date": "2026-12-22T20:46:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Gemini expands prediction market business as crypto trading slows",
@@ -396,16 +450,6 @@
       "link": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
       "desc": "Bitcoin Magazine Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins Bridge National Trust Bank won final approval from the OCC to issue dollar-backed stablecoins and offer custodial wallets, with Bridge planning to move its issuance to the bank. This post Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-22T20:24:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "SpaceX Catches Both Stages of Starship on Flight 16",
-      "link": "https://thedefiant.io/frontier/technology/spacex-catches-both-stages-of-starship-on-flight-16",
-      "desc": "The upper stage returned from orbit to the same Texas launch tower that caught its booster a day earlier. Catching both is a step toward flying them again.",
-      "date": "2026-12-22T19:53:02.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -653,36 +697,6 @@
           "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what"
         }
       ],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
-      "link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
-      "desc": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
-      "date": "2026-12-21T14:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-      "desc": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-      "date": "2026-12-21T13:35:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-      "desc": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
-      "date": "2026-12-21T12:48:18.000Z",
-      "alsoAt": [],
       "termBoost": 0
     }
   ]
