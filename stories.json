@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2026-12-23T10:10:16.844Z",
+  "generatedAt": "2026-12-23T12:14:27.818Z",
   "sourceCount": 18,
   "successCount": 17,
   "filteredOut": 261,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 2,
+  "dupsMerged": 3,
   "items": [
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "How to survive a merry little crypto interrogation this Christmas",
+      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, to Wall Street and gambling.",
+      "date": "2026-12-23T11:00:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -90,6 +101,42 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+      "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
+      "date": "2026-12-23T11:46:08.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/hacks/paribu-halts-withdrawals-after-hot-wallet-incident"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "SpaceX on Track for $250B in Nvidia Chips in 2027: NYT",
+      "link": "https://thedefiant.io/frontier/ai/spacex-on-track-for-250b-in-nvidia-chips-in-2027-nyt",
+      "desc": "The Times reported discounts on some SpaceX purchases but did not say whether its 2027 estimate includes hardware covered by an existing Apollo-backed lease.",
+      "date": "2026-12-23T11:01:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+      "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
+      "date": "2026-12-23T10:44:56.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "bitcoinmag",
@@ -253,16 +300,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Paribu Halts Withdrawals After Hot Wallet Incident",
-      "link": "https://thedefiant.io/news/hacks/paribu-halts-withdrawals-after-hot-wallet-incident",
-      "desc": "The Turkish exchange also paused lira and crypto deposits but kept trading open. Founder Yasin Oral said customer funds were safe.",
-      "date": "2026-12-22T23:20:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
@@ -319,16 +356,6 @@
       "link": "https://thedefiant.io/frontier/ai/anthropic-brings-3d-design-and-simulation-to-claude",
       "desc": "The 3D Builds beta lets Pro, Max, and Ultra subscribers test how parts move before printing or assembling them.",
       "date": "2026-12-22T22:17:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "wsj",
-      "sourceName": "WALL STREET JOURNAL",
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-106feace?mod=rss_markets_main",
-      "desc": "Find insight on Bitcoin, Commerzbank and more in the latest Market Talks covering Financial Services.",
-      "date": "2026-12-22T21:55:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -569,36 +596,6 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
       "desc": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
       "date": "2026-12-21T21:46:39.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-      "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
-      "date": "2026-12-21T20:38:35.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
-      "date": "2026-12-21T19:25:26.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
-      "date": "2026-12-21T18:26:41.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
