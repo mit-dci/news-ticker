@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T18:11:56.880Z",
+  "generatedAt": "2026-12-23T20:10:08.237Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 260,
+  "filteredOut": 259,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
@@ -95,6 +95,56 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Aave Activates Dynamic Borrow Caps on Ethereum Core",
+      "link": "https://thedefiant.io/news/defi/aave-activates-dynamic-borrow-caps-on-ethereum-core",
+      "desc": "The first automated cuts lowered borrowing limits for USDC, USDT and wrapped ether. Borrowers who exhaust the room under a cap may have to wait for it to refill.",
+      "date": "2026-12-23T19:50:15.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+      "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+      "desc": "Federal agencies overseeing digital assets and prediction markets could soon find themselves on the defensive in 2027.",
+      "date": "2026-12-23T19:31:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Coinbase to Suspend Trading in BLUR, DOLO and Three Others",
+      "link": "https://thedefiant.io/news/cefi/coinbase-to-suspend-trading-in-blur-dolo-and-three-others",
+      "desc": "The five dollar markets are already in limit-only mode. Coinbase says customers will still be able to withdraw the tokens after trading stops Jan. 22.",
+      "date": "2026-12-23T19:29:48.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Treasury Sets Rules for State-Licensed Stablecoin Issuers",
+      "link": "https://thedefiant.io/converge/regulation/treasury-sets-rules-for-state-licensed-stablecoin-issuers",
+      "desc": "Treasury says temporary relief from the new issuer-approval requirement starts Jan. 18 and lasts up to 12 months for certain state-approved firms.",
+      "date": "2026-12-23T18:50:03.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
+      "date": "2026-12-23T18:08:28.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -194,7 +244,13 @@
       "link": "https://thedefiant.io/news/infrastructure/cielo-to-shut-down-multichain-wallet-tracking-and-trading",
       "desc": "The web and Telegram service will wind down through Dec. 31, but users have until Jan. 20 to withdraw funds and export wallets and data.",
       "date": "2026-12-23T15:24:07.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -284,13 +340,7 @@
       "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
       "date": "2026-12-23T11:46:08.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/hacks/paribu-halts-withdrawals-after-hot-wallet-incident"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -374,16 +424,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2026-12-23T05:57:22.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "US Commerce Left Dozens Off Trade Blacklist, WSJ Says",
@@ -460,26 +500,6 @@
       "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses.",
       "date": "2026-12-22T23:02:28.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Tops Its Recent Range at $49,500 as Ether Rallies",
-      "link": "https://thedefiant.io/news/markets/bitcoin-tops-its-recent-range-at-49-500-as-ether-rallies",
-      "desc": "Ether stopped just short of its prior-week high. Bets on falling prices accounted for most of the dollar value of bitcoin and ether liquidations in a four-hour CoinGlass snapshot.",
-      "date": "2026-12-22T22:58:17.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "BitMine Discloses $188 Million in Fiscal 2026 Compensation for Tom Lee",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmine-discloses-188-million-in-fiscal-2026-compensation-for-tom-lee",
-      "desc": "Stock awards made up most of the reported pay. The same proxy put BitMine’s ether holdings at about $9.28 billion against a $20.44 billion cost basis as of Dec. 20.",
-      "date": "2026-12-22T22:57:12.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -680,16 +700,6 @@
       "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
       "date": "2026-12-22T03:36:21.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
-      "date": "2026-12-22T00:25:54.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
