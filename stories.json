@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T14:10:24.622Z",
+  "generatedAt": "2026-12-24T16:10:56.378Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 263,
+  "filteredOut": 266,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 2,
+  "dupsMerged": 1,
   "items": [
     {
       "source": "block",
@@ -53,17 +53,6 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "OKX’s X Layer Adds Post-Quantum Signature Checks",
-      "link": "https://thedefiant.io/news/blockchains/okx-s-x-layer-adds-post-quantum-signature-checks",
-      "desc": "Smart contracts can now verify two standardized post-quantum signature types, but ordinary transactions still use conventional signatures.",
-      "date": "2026-12-23T14:40:28.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
@@ -84,6 +73,46 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
+      "link": "https://thedefiant.io/news/hacks/onyx-halts-bridge-after-exploit-involving-over-6b-xcn",
+      "desc": "Onyx says it kept about 99.85% of the affected XCN from leaving and will reimburse confirmed losses tied to the assets that reached Ethereum.",
+      "date": "2026-12-24T15:50:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Anthropic Shares Hit Record $160.86 in Christmas Eve Trading",
+      "link": "https://thedefiant.io/frontier/markets/anthropic-shares-hit-record-160-86-in-christmas-eve-trading",
+      "desc": "The Claude developer cleared its Dec. 18 intraday high by $4.87, extending Wednesday’s rebound and outpacing the Nasdaq-100.",
+      "date": "2026-12-24T15:48:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Gunzilla Games Pauses GUNZ Chain, Citing Cyberattack",
+      "link": "https://thedefiant.io/news/security/gunzilla-games-pauses-gunz-chain-citing-cyberattack",
+      "desc": "The studio also suspended Off The Grid and the GUNZ testnet. It said service would return in phases after security checks.",
+      "date": "2026-12-24T14:14:14.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "DTCC Says Over 100 Securities Are Eligible for Tokenization",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization",
+      "desc": "The roster has grown from 34 at launch. Participating firms can convert eligible positions they hold at DTC into tokens that move only between registered wallets.",
+      "date": "2026-12-24T14:10:37.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "decrypt",
@@ -372,6 +401,16 @@
       "termBoost": 0
     },
     {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
+      "date": "2026-12-23T19:00:13.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Treasury Sets Rules for State-Licensed Stablecoin Issuers",
@@ -462,48 +501,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Axelar Sets Earlier Deadline to Bridge Out of Scroll",
-      "link": "https://thedefiant.io/news/infrastructure/axelar-sets-earlier-deadline-to-bridge-out-of-scroll",
-      "desc": "Holders must move assets they brought to Scroll through Axelar before Dec. 31, two weeks ahead of the broader bridge wind-down deadline.",
-      "date": "2026-12-23T15:35:10.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Cielo to Shut Down Multichain Wallet Tracking and Trading",
-      "link": "https://thedefiant.io/news/infrastructure/cielo-to-shut-down-multichain-wallet-tracking-and-trading",
-      "desc": "The web and Telegram service will wind down through Dec. 31, but users have until Jan. 20 to withdraw funds and export wallets and data.",
-      "date": "2026-12-23T15:24:07.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
       "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
       "desc": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
       "date": "2026-12-23T14:34:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "ZKsync Era Adds Hash-Based Proof After BN254 Warning",
-      "link": "https://thedefiant.io/news/security/zksync-era-adds-hash-based-proof-after-bn254-warning",
-      "desc": "Matter Labs’ own Prividium chain also adopted Airbender Prime. The new verifier’s external audit and formal verification assessment are still pending.",
-      "date": "2026-12-23T13:43:45.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -634,36 +637,6 @@
       "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
       "date": "2026-12-22T19:09:44.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-      "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-      "desc": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
-      "date": "2026-12-22T16:01:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-      "desc": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
-      "date": "2026-12-22T15:18:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Circle backs Variational with $300 million as Omni moves to Arc",
-      "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
-      "desc": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
-      "date": "2026-12-22T15:07:29.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
