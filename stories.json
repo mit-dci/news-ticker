@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T00:25:36.109Z",
+  "generatedAt": "2026-12-24T02:14:21.564Z",
   "sourceCount": 18,
   "successCount": 17,
   "filteredOut": 258,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 1,
+  "dupsMerged": 2,
   "items": [
     {
       "source": "block",
@@ -86,6 +86,22 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Evernode Plans Shutdown and Relaunch After Hack",
+      "link": "https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack",
+      "desc": "The hosting network warned against buying EVR and said it would base a replacement token on balances from before the attack.",
+      "date": "2026-12-24T01:46:00.000Z",
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
@@ -95,6 +111,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Drift Hack Suit Tests Circle’s Duty to Freeze USDC",
+      "link": "https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc",
+      "desc": "A federal judge kept both claims alive and asked Massachusetts’ highest court when a crypto firm may owe a duty of care to people who aren’t its customers.",
+      "date": "2026-12-24T01:14:35.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -535,16 +561,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "OCC Weighs Changes to Stablecoin Expense Backstop",
-      "link": "https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop",
-      "desc": "Stablecoin issuers can ask for a different backstop in their license applications, but the Jan. 18 approval requirement still stands.",
-      "date": "2026-12-23T02:27:48.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
@@ -695,32 +711,12 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-      "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
-      "date": "2026-12-22T09:27:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "finextra",
       "sourceName": "FINEXTRA",
       "title": "MoonPay launches MoonPay Cards, offering stablecoin payments",
       "link": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
       "desc": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, has announced MoonPay Cards, adding card programs to its stablecoin products for businesses.",
       "date": "2026-12-22T09:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
-      "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
-      "date": "2026-12-22T07:55:40.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
