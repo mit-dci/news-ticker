@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-25T16:11:11.581Z",
+  "generatedAt": "2026-12-25T18:12:09.863Z",
   "sourceCount": 18,
-  "successCount": 16,
-  "filteredOut": 238,
+  "successCount": 17,
+  "filteredOut": 271,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429",
-    "FINEXTRA: FINEXTRA: HTTP 403"
+    "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 2,
   "items": [
@@ -19,6 +18,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+      "date": "2026-12-25T18:00:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -127,17 +136,6 @@
       "date": "2026-12-25T09:00:05.000Z",
       "alsoAt": [],
       "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’",
-      "link": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions",
-      "desc": "Bitcoin Magazine House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ The chairs and ranking members of the House Financial Services and Intelligence committees called the shift to post-quantum cryptography a “no-fail mission” for the economy and national security. This post House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-23T16:38:08.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
     },
     {
       "source": "block",
@@ -582,36 +580,6 @@
       "link": "https://thedefiant.io/converge/regulation/treasury-sets-rules-for-state-licensed-stablecoin-issuers",
       "desc": "Treasury says temporary relief from the new issuer-approval requirement starts Jan. 18 and lasts up to 12 months for certain state-approved firms.",
       "date": "2026-12-23T18:50:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
-      "date": "2026-12-23T18:08:28.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-      "date": "2026-12-23T17:40:18.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-      "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-      "date": "2026-12-23T17:14:51.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
