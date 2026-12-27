@@ -1,12 +1,10 @@
 {
-  "generatedAt": "2026-12-27T14:08:55.250Z",
+  "generatedAt": "2026-12-27T16:10:05.394Z",
   "sourceCount": 18,
-  "successCount": 15,
-  "filteredOut": 252,
+  "successCount": 17,
+  "filteredOut": 299,
   "errors": [
-    "THE BLOCK: THE BLOCK: HTTP 429",
-    "COINDESK: COINDESK: HTTP 429",
-    "FINEXTRA: FINEXTRA: HTTP 403"
+    "COINDESK: COINDESK: HTTP 429"
   ],
   "dupsMerged": 0,
   "items": [
@@ -20,6 +18,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Jupiter DAO Extends Staking Rewards at Half the Rate",
+      "link": "https://thedefiant.io/news/defi/jupiter-dao-extends-staking-rewards-at-half-the-rate",
+      "desc": "The DAO will use 100 million JUP already in its treasury to fund 2027 payouts. Jupiter says the cut is meant to discourage traders from staking JUP while shorting it.",
+      "date": "2026-12-27T15:26:04.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+      "desc": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
+      "date": "2026-12-27T15:01:03.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -222,12 +240,22 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "NYT Reports on China’s Hunt for Taiwan’s Chip Know-How",
-      "link": "https://thedefiant.io/frontier/technology/nyt-reports-on-china-s-hunt-for-taiwan-s-chip-know-how",
-      "desc": "The Times describes alleged efforts to recruit engineers and divert Nvidia chips as a US chip export bill awaits presidential action.",
-      "date": "2026-12-27T05:06:25.000Z",
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "desc": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+      "date": "2026-12-26T19:09:56.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+      "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "desc": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
+      "date": "2026-12-26T18:12:39.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -278,16 +306,6 @@
       "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
       "date": "2026-12-25T18:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
-      "date": "2026-12-25T16:04:58.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
