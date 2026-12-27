@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T08:12:23.605Z",
+  "generatedAt": "2026-12-27T10:09:02.426Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 293,
+  "filteredOut": 296,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 2,
+  "dupsMerged": 1,
   "items": [
     {
       "source": "defiant",
@@ -18,6 +18,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "FSL Pledges Jan. 4 Payouts After MOOAR Cyberattack",
+      "link": "https://thedefiant.io/news/hacks/fsl-pledges-jan-4-payouts-after-mooar-cyberattack",
+      "desc": "The company behind STEPN says affected users don’t need to file a claim and warns against links asking them to connect a wallet.",
+      "date": "2026-12-27T08:21:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -206,16 +216,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Anthropic’s Biology Catalog Flags Patent Applications",
-      "link": "https://thedefiant.io/frontier/ai/anthropic-s-biology-catalog-flags-patent-applications",
-      "desc": "Eight of the 270 Claude Conjectures carry patent application notices. Under separate grant terms, applicants waive claims based on similarities to independent work.",
-      "date": "2026-12-27T05:03:47.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
@@ -312,13 +312,7 @@
       "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
       "desc": "▶Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by Patrick Green.",
       "date": "2026-12-25T14:00:05.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -338,26 +332,6 @@
       "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
       "date": "2026-12-25T13:31:41.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-      "date": "2026-12-25T09:42:25.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "’Twas the Night Before Christmas at PYMNTS",
-      "link": "https://www.pymnts.com/opinion/2026/twas-the-night-before-christmas-pymnts/",
-      "desc": "(2026) ’Twas the night before Christmas, and all through the bank, Not a FinTech was stirring, its last funding round sank. The digital wallets were loaded with care, In hopes that St. Nicholas soon would be there. The bankers were nestled all snug in their beds, With visions of IPOs dancing in their heads. And […] The post ’Twas the Night Before Christmas at PYMNTS appeared first on PYMNTS.com.",
-      "date": "2026-12-25T09:00:05.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
