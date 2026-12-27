@@ -1,20 +1,227 @@
 {
-  "generatedAt": "2026-12-27T04:11:44.245Z",
+  "generatedAt": "2026-12-27T06:15:44.935Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 313,
+  "filteredOut": 292,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 1,
+  "dupsMerged": 2,
   "items": [
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-      "desc": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-      "date": "2026-12-26T19:09:56.000Z",
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Zcash Foundation Urges FROST Users to Move Their ZEC",
+      "link": "https://thedefiant.io/news/blockchains/zcash-foundation-urges-frost-users-to-move-their-zec",
+      "desc": "The first planned post-quantum upgrade for shielded ZEC isn’t expected to support FROST. The foundation’s two recommended alternatives preserve either privacy or shared control, not both.",
+      "date": "2026-12-27T05:15:10.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Early Repayments Traced After Butter Network Exploit",
+      "link": "https://thedefiant.io/news/hacks/early-repayments-traced-after-butter-network-exploit",
+      "desc": "TraceFast counted about $9,100 in early refunds. The bot operators say they’ll revisit rejected claims only for tokens their bot moved through Butter’s router, and only with timely filing and a valid signature from the affected wallet.",
+      "date": "2026-12-27T06:15:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "zkLink Nova to Shut Down Jan. 25 With Five Exit Routes",
+      "link": "https://thedefiant.io/news/blockchains/zklink-nova-to-shut-down-jan-25-with-five-exit-routes",
+      "desc": "zkLink urges users to finish withdrawing before the shutdown. Its bridge portal warns that transfers may take longer during network recovery.",
+      "date": "2026-12-27T06:08:01.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "X Layer Mints Left a Data Backlog, Study Finds",
+      "link": "https://thedefiant.io/news/blockchains/x-layer-mints-left-a-data-backlog-study-finds",
+      "desc": "Three Chainlink messages took about 42 to 65 minutes to arrive. The analysis found that one spent about 45 minutes waiting for its block data to reach Ethereum.",
+      "date": "2026-12-27T06:06:47.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin Heads for Its First Back-to-Back Losing Years",
+      "link": "https://thedefiant.io/news/markets/bitcoin-heads-for-its-first-back-to-back-losing-years",
+      "desc": "Bitcoin was down 43.7% for 2026 on Coinbase as of Dec. 27. It needs to close the year at $87,497.94 or higher to avoid a second straight annual loss.",
+      "date": "2026-12-27T05:56:04.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Sky Proposes Returning 50.3 Million USDS to Its Reserve",
+      "link": "https://thedefiant.io/news/defi/sky-proposes-returning-50-3-million-usds-to-its-reserve",
+      "desc": "The transfer is back as a standalone proposal after a bundled vote failed. Moving the four accounts’ full balances would still require a later executive vote.",
+      "date": "2026-12-27T05:55:46.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "New York’s DEC Permit Pause Reaches 20 MW Data Centers",
+      "link": "https://thedefiant.io/frontier/regulation/new-york-s-dec-permit-pause-reaches-20-mw-data-centers",
+      "desc": "The one-year bar on new DEC approvals took effect Dec. 23. It exempts facilities that began construction on or before that date.",
+      "date": "2026-12-27T05:47:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "SBI to Open Ethereum Transfers for Yen Stablecoin JPYSC",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/sbi-to-open-ethereum-transfers-for-yen-stablecoin-jpysc",
+      "desc": "Starting Jan. 6, individuals and companies with SBI VC Trade accounts will be able to move JPYSC to and from external wallets. The exchange will screen every withdrawal.",
+      "date": "2026-12-27T05:41:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "China Draft Would Count Making Rigs as Crypto Mining",
+      "link": "https://thedefiant.io/news/regulation/china-draft-would-count-making-rigs-as-crypto-mining",
+      "desc": "China already bars rig makers from selling the machines domestically. The proposal would also count making, storing and repairing them as mining.",
+      "date": "2026-12-27T05:34:57.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Starknet Opens Poll on Proposed Layer 1 Security Design",
+      "link": "https://thedefiant.io/news/blockchains/starknet-opens-poll-on-proposed-layer-1-security-design",
+      "desc": "The non-binding poll covers Bitcoin merge mining and block finality. Starknet’s live Layer 2 still settles on Ethereum.",
+      "date": "2026-12-27T05:33:01.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Etherscan to End MegaETH Explorer and API Support Dec. 31",
+      "link": "https://thedefiant.io/news/infrastructure/etherscan-to-end-megaeth-explorer-and-api-support-dec-31",
+      "desc": "MegaETH lists Blockscout and Explore Mega as other mainnet explorers. Etherscan advises users to save private labels and contract verification details before the cutoff.",
+      "date": "2026-12-27T05:20:04.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Manta Pacific Restarts, but Bithumb Transfers Stay Paused",
+      "link": "https://thedefiant.io/news/blockchains/manta-pacific-restarts-but-bithumb-transfers-stay-paused",
+      "desc": "Manta Network said user funds were safe after the outage. Bithumb kept MANTA trading open but said it would restore deposits and withdrawals once the network was stable.",
+      "date": "2026-12-27T05:19:19.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Antarctic Wallet Says It Shut Down Servers After Hack",
+      "link": "https://thedefiant.io/news/hacks/antarctic-wallet-says-it-shut-down-servers-after-hack",
+      "desc": "The crypto wallet operator pledged to cover any losses from its reserve account but gave no date for restoring access.",
+      "date": "2026-12-27T05:18:32.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Citadel Securities Challenges SEC’s Trade-Through Repeal",
+      "link": "https://thedefiant.io/converge/regulation/citadel-securities-challenges-sec-s-trade-through-repeal",
+      "desc": "The petition does not by itself delay the repeal, set for June 2027. Securitize says the change would give tokenized-stock venues more room to compete.",
+      "date": "2026-12-27T05:14:29.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Curve Says Attack Drained About $55,000 From Legacy Pool",
+      "link": "https://thedefiant.io/news/hacks/curve-says-attack-drained-about-55-000-from-legacy-pool",
+      "desc": "Curve said it has protected the other affected pools and that subsequent attack attempts have failed. Its disclosure did not tie the loss to an earlier attempt described by founder Michael Egorov.",
+      "date": "2026-12-27T05:13:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Lido Begins Launchnodes Validator Exits After Breach",
+      "link": "https://thedefiant.io/news/security/lido-begins-launchnodes-validator-exits-after-breach",
+      "desc": "Lido estimates about 421 ETH in missed rewards and downtime penalties across its validator pool if the offline validators stay down through the migration. It plans to ask Launchnodes to reimburse stakers.",
+      "date": "2026-12-27T05:11:08.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "NYT Reports on China’s Hunt for Taiwan’s Chip Know-How",
+      "link": "https://thedefiant.io/frontier/technology/nyt-reports-on-china-s-hunt-for-taiwan-s-chip-know-how",
+      "desc": "The Times describes alleged efforts to recruit engineers and divert Nvidia chips as a US chip export bill awaits presidential action.",
+      "date": "2026-12-27T05:06:25.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "WSJ: North Korean Hackers Breached Binance Staff Computers",
+      "link": "https://thedefiant.io/news/hacks/wsj-north-korean-hackers-breached-binance-staff-computers",
+      "desc": "Binance said it addressed the intrusions at the time and found no evidence of lost funds. The Journal found no evidence the breaches helped enable October’s theft.",
+      "date": "2026-12-27T05:05:50.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Anthropic’s Biology Catalog Flags Patent Applications",
+      "link": "https://thedefiant.io/frontier/ai/anthropic-s-biology-catalog-flags-patent-applications",
+      "desc": "Eight of the 270 Claude Conjectures carry patent application notices. Under separate grant terms, applicants waive claims based on similarities to independent work.",
+      "date": "2026-12-27T05:03:47.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Teku Ships Required Update for Ethereum’s Jan. 7 Fork",
+      "link": "https://thedefiant.io/news/blockchains/teku-ships-required-update-for-ethereum-s-jan-7-fork",
+      "desc": "Ethereum is set to pause penalties for conflicting validator votes ahead of Glamsterdam. Penalties for proposing conflicting blocks will stay in force.",
+      "date": "2026-12-27T05:01:41.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Variational Sets Jan. 20 Launch for VAR Token on Arc",
+      "link": "https://thedefiant.io/news/tokens/variational-sets-jan-20-launch-for-var-token-on-arc",
+      "desc": "Eligible points holders have until 7 p.m. ET on Jan. 6 to register in Omni and sign the airdrop terms for launch-day delivery.",
+      "date": "2026-12-27T04:53:55.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
