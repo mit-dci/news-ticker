@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T08:15:42.837Z",
+  "generatedAt": "2026-12-28T10:10:30.007Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 291,
+  "filteredOut": 288,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 0,
+  "dupsMerged": 1,
   "items": [
     {
       "source": "defiant",
@@ -15,7 +15,13 @@
       "link": "https://thedefiant.io/converge/regulation/south-korea-maps-post-quantum-shift-for-crypto-firms",
       "desc": "The FSC also proposed tighter wallet standards where technically feasible and wants exchanges to assess quantum risk in token listing reviews.",
       "date": "2026-12-28T07:49:03.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910"
+        }
+      ],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -40,6 +46,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
+      "date": "2026-12-28T10:02:14.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+      "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+      "desc": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
+      "date": "2026-12-28T09:45:58.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -152,16 +178,6 @@
       "termBoost": 0
     },
     {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Coinbase Confirms Hack Amid Reports of $80 Million Theft",
-      "link": "https://www.pymnts.com/cybersecurity/2026/coinbase-latest-crypto-exchange-targeted-by-hackers/",
-      "desc": "Coinbase, America’s largest cryptocurrency exchange, has become the latest digital assets business targeted by hackers. Jeff Lunglhofer, Coinbase’s chief security officer, wrote in a Friday (Dec. 25) social media post that a “small amount” of corporate cash had been taken in the hack, though there had been no impact to customer funds. “We’ve patched the […] The post Coinbase Confirms Hack Amid Reports of $80 Million Theft appeared first on PYMNTS.com.",
-      "date": "2026-12-27T23:12:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "USDC Falls Below Half of Solana’s Stablecoin Market",
@@ -238,6 +254,16 @@
       "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
       "desc": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
       "date": "2026-12-27T15:01:03.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Mark Valek: The Sovereign Debt Crisis Is Just Beginning",
+      "link": "https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning",
+      "desc": "▶Bitcoin Magazine Mark Valek: The Sovereign Debt Crisis Is Just Beginning Mark Valek, partner at Incrementum and co-author of the In Gold We Trust report, explains why the sovereign debt crisis is still in its early stages. This post Mark Valek: The Sovereign Debt Crisis Is Just Beginning first appeared on Bitcoin Magazine and is written by Mark Mason.",
+      "date": "2026-12-27T15:00:07.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
