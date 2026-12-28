@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2026-12-28T18:12:03.158Z",
+  "generatedAt": "2026-12-28T20:10:00.961Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 273,
+  "filteredOut": 272,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 5,
+  "dupsMerged": 7,
   "items": [
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+      "link": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+      "desc": "▶Bitcoin Magazine Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin Hyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discredit Bitcoin, an innovation the government can't control. This post Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "date": "2026-12-28T17:30:23.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -72,13 +83,48 @@
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
-      "title": "Google Starts Rolling Out Gemini Cryptography Limits",
-      "link": "https://thedefiant.io/frontier/ai/google-starts-rolling-out-gemini-cryptography-limits",
-      "desc": "Google says the safeguards start with Carbon and Neon. Security reviews and post-quantum upgrades are still supported, but the company warns of occasional false refusals.",
-      "date": "2026-12-27T20:40:58.000Z",
+      "title": "LlamaRisk Proposes Unwinding osETH and rsETH Loops on Aave",
+      "link": "https://thedefiant.io/news/defi/llamarisk-proposes-unwinding-oseth-and-rseth-loops-on-aave",
+      "desc": "On Dec. 25, osETH and rsETH backed $476.9 million in debt, nearly all of it in wrapped ether, according to LlamaRisk.",
+      "date": "2026-12-28T19:49:32.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
+      "date": "2026-12-28T19:40:06.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/blockchains/hpp-mainnet-to-shut-down-feb-28-as-apps-move-to-base"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
+      "date": "2026-12-28T19:17:10.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+      "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+      "desc": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
+      "date": "2026-12-28T18:56:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -183,7 +229,13 @@
       "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
       "date": "2026-12-28T13:48:41.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -385,16 +437,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "HPP Mainnet to Shut Down Feb. 28 as Apps Move to Base",
-      "link": "https://thedefiant.io/news/blockchains/hpp-mainnet-to-shut-down-feb-28-as-apps-move-to-base",
-      "desc": "HPP recommends starting withdrawals by Feb. 19. The team says it will send four assets left on its network to the same wallet addresses on Base.",
-      "date": "2026-12-28T07:05:15.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
@@ -465,26 +507,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "WalletConnect Warns of Phishing After Data Breach",
-      "link": "https://thedefiant.io/news/security/walletconnect-warns-of-phishing-after-data-breach",
-      "desc": "The breach exposed personal details of some Pay users and records tied to two dashboards. WalletConnect said it found no evidence that any wallet connection or transaction was compromised.",
-      "date": "2026-12-27T20:47:06.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Binance to End Deposits and Withdrawals via Scroll",
-      "link": "https://thedefiant.io/news/blockchains/binance-to-end-deposits-and-withdrawals-via-scroll",
-      "desc": "The exchange plans to move SCR deposits and withdrawals to Ethereum and says SCR trading will continue during the migration.",
-      "date": "2026-12-27T20:46:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
@@ -531,26 +553,6 @@
       "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
       "date": "2026-12-27T12:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-      "desc": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-      "date": "2026-12-26T19:09:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
-      "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-      "desc": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
-      "date": "2026-12-26T18:12:39.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
