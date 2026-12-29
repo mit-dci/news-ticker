@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T02:22:25.840Z",
+  "generatedAt": "2026-12-29T04:20:57.743Z",
   "sourceCount": 18,
   "successCount": 17,
   "filteredOut": 267,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 5,
+  "dupsMerged": 4,
   "items": [
     {
       "source": "bitcoinmag",
@@ -53,19 +53,13 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "South Korea Maps Post-Quantum Shift for Crypto Firms",
-      "link": "https://thedefiant.io/converge/regulation/south-korea-maps-post-quantum-shift-for-crypto-firms",
-      "desc": "The FSC also proposed tighter wallet standards where technically feasible and wants exchanges to assess quantum risk in token listing reviews.",
-      "date": "2026-12-28T07:49:03.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910"
-        }
-      ],
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+      "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+      "desc": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
+      "date": "2026-12-28T09:51:23.000Z",
+      "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
     },
@@ -79,6 +73,36 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Winbond Reports Cyberattack on Its Information Systems",
+      "link": "https://thedefiant.io/frontier/technology/winbond-reports-cyberattack-on-its-information-systems",
+      "desc": "The Taiwanese memory chipmaker said the intrusion had not materially affected operations or finances. It was still investigating whether any data was exposed.",
+      "date": "2026-12-29T02:54:56.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "South Korea Puts North Korean Crypto Theft at About $7B",
+      "link": "https://thedefiant.io/news/hacks/south-korea-puts-north-korean-crypto-theft-at-about-7b",
+      "desc": "South Korea’s spy agency named Binance in its 2026 tally and warned that North Korea would keep hacking for money in 2027.",
+      "date": "2026-12-29T02:40:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Hedera Schedules Maintenance, Not a Block Stream Switch",
+      "link": "https://thedefiant.io/news/blockchains/hedera-schedules-maintenance-not-a-block-stream-switch",
+      "desc": "Hedera’s main network already runs v0.79.4. The operator guide puts the switch to a single signed data feed on Jan. 27 with v0.80.",
+      "date": "2026-12-29T02:38:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -485,16 +509,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Anthropic Says It Turned Off Claude Desktop Device Check",
-      "link": "https://thedefiant.io/frontier/ai/anthropic-says-it-turned-off-claude-desktop-device-check",
-      "desc": "A Windows analysis found the check could inspect system settings. Anthropic says the test targeted bulk account operators and resellers and did not read chats.",
-      "date": "2026-12-28T11:09:47.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
@@ -511,16 +525,6 @@
       "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
       "date": "2026-12-28T10:02:14.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Slides Back Below $48,000 After Holiday Rally",
-      "link": "https://thedefiant.io/news/markets/bitcoin-slides-back-below-48-000-after-holiday-rally",
-      "desc": "The Coinbase low was nearly 6% below the Christmas Day high but still well above the Dec. 5 trough.",
-      "date": "2026-12-28T07:43:56.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
