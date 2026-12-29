@@ -1,14 +1,12 @@
 {
-  "generatedAt": "2026-12-29T20:10:57.469Z",
+  "generatedAt": "2026-12-29T22:08:12.015Z",
   "sourceCount": 18,
-  "successCount": 15,
-  "filteredOut": 214,
+  "successCount": 17,
+  "filteredOut": 253,
   "errors": [
-    "THE BLOCK: THE BLOCK: HTTP 429",
-    "COINDESK: COINDESK: HTTP 429",
-    "FINEXTRA: FINEXTRA: HTTP 403"
+    "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 6,
+  "dupsMerged": 8,
   "items": [
     {
       "source": "defiant",
@@ -66,6 +64,67 @@
       "termBoost": 3
     },
     {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+      "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+      "desc": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
+      "date": "2026-12-28T09:51:23.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Zcash Holders Reject 44 of 55 Funding Requests",
+      "link": "https://thedefiant.io/news/blockchains/zcash-holders-reject-44-of-55-funding-requests",
+      "desc": "Voters approved $1.77 million, led by grants for voting software and the Vizor wallet, but turned down $950,000 for core protocol work.",
+      "date": "2026-12-29T21:42:01.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+      "desc": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
+      "date": "2026-12-29T21:36:03.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+      "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
+      "date": "2026-12-29T21:25:13.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "BRICS Bank Plans a Distributed-Ledger Financing Platform",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/brics-bank-plans-a-distributed-ledger-financing-platform",
+      "desc": "The New Development Bank’s $35 billion high case is for total financing approvals through 2031, not a target for the platform.",
+      "date": "2026-12-29T21:08:15.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Google, IBM, Nomura and Three Others to Leave Hedera Council",
+      "link": "https://thedefiant.io/news/blockchains/google-ibm-nomura-and-three-others-to-leave-hedera-council",
+      "desc": "Five of the six were scheduled to finish their terms at year-end. The council’s website now lists 28 members.",
+      "date": "2026-12-29T20:40:19.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Lean Code for Langlands Claim Passes Initial Checks",
@@ -119,6 +178,16 @@
           "url": "https://thedefiant.io/news/regulation/argentina-bars-crypto-payments-for-investment-citizenship"
         }
       ],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+      "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+      "desc": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
+      "date": "2026-12-29T18:54:26.000Z",
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -318,22 +387,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "ZachXBT Links About $100M in Bitcoin to Extortion",
-      "link": "https://thedefiant.io/news/security/zachxbt-links-about-100m-in-bitcoin-to-extortion",
-      "desc": "The blockchain investigator says he helped freeze about $1 million across several crypto services, including a 14 BTC order.",
-      "date": "2026-12-29T16:18:55.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "vLLM-Omni Adds MiniCPM-o 5.5 With Native Duplex Tool Calling",
-      "link": "https://thedefiant.io/frontier/ai/vllm-omni-adds-minicpm-o-5-5-with-native-duplex-tool-calling",
-      "desc": "The model’s weights are public under Apache 2.0. The vLLM-Omni guide uses two 80 GB H100 GPUs to serve live speech and tool calls.",
-      "date": "2026-12-29T16:02:07.000Z",
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+      "desc": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
+      "date": "2026-12-29T16:17:58.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -369,6 +428,11 @@
           "source": "COINTELEGRAPH",
           "sourceId": "cointelegraph",
           "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936"
         }
       ],
       "termBoost": 0
@@ -390,7 +454,13 @@
       "link": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
       "desc": "Bitcoin Magazine Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years Putin signed a law on Dec. 28 setting criminal penalties for unregistered crypto miners and mining infrastructure operators, with an effective date of Jan. 7, 2027. This post Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-29T13:45:00.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -446,13 +516,7 @@
       "link": "https://bitcoinmagazine.com/news/nomura-nmr-agrees-to-sell-laser-digital",
       "desc": "Bitcoin Magazine Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership Nomura agreed on Monday to sell its entire stake in Laser Digital, a platform serving more than 100 clients, to Marex, with the sale expected to close in 2027. This post Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-29T12:39:25.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -486,12 +550,32 @@
       "termBoost": 0
     },
     {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+      "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+      "desc": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
+      "date": "2026-12-29T09:17:57.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
       "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
       "date": "2026-12-29T08:29:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+      "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+      "desc": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
+      "date": "2026-12-29T08:12:31.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -634,20 +718,36 @@
     {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
-      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-      "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
-      "date": "2026-12-28T10:36:35.000Z",
+      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+      "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
+      "date": "2026-12-28T11:39:47.000Z",
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+      "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+      "desc": "The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.",
+      "date": "2026-12-28T07:01:42.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-      "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
-      "date": "2026-12-28T10:02:14.000Z",
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+      "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+      "desc": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
+      "date": "2026-12-28T02:09:09.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
