@@ -1,20 +1,22 @@
 {
-  "generatedAt": "2026-12-29T18:12:15.122Z",
+  "generatedAt": "2026-12-29T20:10:57.469Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 253,
+  "successCount": 15,
+  "filteredOut": 214,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429"
+    "THE BLOCK: THE BLOCK: HTTP 429",
+    "COINDESK: COINDESK: HTTP 429",
+    "FINEXTRA: FINEXTRA: HTTP 403"
   ],
-  "dupsMerged": 7,
+  "dupsMerged": 6,
   "items": [
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
-      "title": "Injective Opens Frontier, Its Post-Quantum Testnet",
-      "link": "https://thedefiant.io/news/blockchains/injective-opens-frontier-its-post-quantum-testnet",
-      "desc": "Users can try changing signing keys without moving assets or closing positions. Injective says all active Frontier validators supported both signature schemes at launch.",
-      "date": "2026-12-29T15:45:35.000Z",
+      "title": "Hadassah Plans to Host a 128-Qubit Quantum Computer",
+      "link": "https://thedefiant.io/frontier/technology/hadassah-plans-to-host-a-128-qubit-quantum-computer",
+      "desc": "The machine is intended for drug discovery research. A Hadassah researcher described the hospital’s 4,000-qubit figure as a later phase.",
+      "date": "2026-12-29T18:19:41.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -64,15 +66,70 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-      "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-      "desc": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
-      "date": "2026-12-28T09:51:23.000Z",
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Lean Code for Langlands Claim Passes Initial Checks",
+      "link": "https://thedefiant.io/frontier/ai/lean-code-for-langlands-claim-passes-initial-checks",
+      "desc": "An independent check found that the exported proofs matched the anonymous author’s formal statements. It did not establish that those statements capture the original conjectures.",
+      "date": "2026-12-29T20:00:34.000Z",
       "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
+      "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
+      "desc": "Bitcoin Magazine India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax India's Standing Committee on Finance presented its report on virtual digital assets to Parliament on Tuesday and asked the tax board to assess the 30% tax and 1% TDS. This post India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-29T19:50:17.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "UAE Targets Jan. 1 Start for Crypto Tax Data Collection",
+      "link": "https://thedefiant.io/news/regulation/uae-targets-jan-1-start-for-crypto-tax-data-collection",
+      "desc": "Covered exchanges and brokers are expected to ask new customers about their tax residency. The UAE plans to start sharing 2027 records with foreign tax authorities in 2028.",
+      "date": "2026-12-29T19:48:59.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "CEX.IO Halts Withdrawals After Detecting Unusual Activity",
+      "link": "https://thedefiant.io/news/cefi/cex-io-halts-withdrawals-after-detecting-unusual-activity",
+      "desc": "The crypto exchange says deposits will remain pending until processing resumes. Its status page still lists account logins and trading as operational.",
+      "date": "2026-12-29T19:34:12.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
+      "date": "2026-12-29T19:07:10.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/regulation/argentina-bars-crypto-payments-for-investment-citizenship"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Solana Sets $150.8M Monthly Onchain Card Record: Paymentscan",
+      "link": "https://thedefiant.io/news/tradfi-and-fintech/solana-sets-150-8m-monthly-onchain-card-record-paymentscan",
+      "desc": "Paymentscan’s December tally topped Solana’s October high by about 3.6%, though Base still led the chains the tracker covers.",
+      "date": "2026-12-29T18:14:20.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -81,16 +138,6 @@
       "link": "https://thedefiant.io/frontier/technology/robbyant-raises-6-billion-yuan-for-a-shared-robot-brain",
       "desc": "More than 20 investors backed the Series A, which will fund research and help bring Robbyant’s robot-control software to more businesses.",
       "date": "2026-12-29T18:11:54.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Argentina Bars Crypto Payments for Investment Citizenship",
-      "link": "https://thedefiant.io/news/regulation/argentina-bars-crypto-payments-for-investment-citizenship",
-      "desc": "The new rules require foreign-currency transfers through Argentine banks and set a $500,000 Treasury contribution for solo applicants.",
-      "date": "2026-12-29T18:08:46.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -281,68 +328,12 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-      "desc": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
-      "date": "2026-12-29T16:17:58.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "vLLM-Omni Adds MiniCPM-o 5.5 With Native Duplex Tool Calling",
       "link": "https://thedefiant.io/frontier/ai/vllm-omni-adds-minicpm-o-5-5-with-native-duplex-tool-calling",
       "desc": "The model’s weights are public under Apache 2.0. The vLLM-Omni guide uses two 80 GB H100 GPUs to serve live speech and tool calls.",
       "date": "2026-12-29T16:02:07.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Starknet Poll Favors Bitcoin Mining for New Chain",
-      "link": "https://thedefiant.io/news/blockchains/starknet-poll-favors-bitcoin-mining-for-new-chain",
-      "desc": "Bitcoin miners could earn STRK using the same computing work. The non-binding poll does not authorize a launch or change how Starknet settles transactions today.",
-      "date": "2026-12-29T15:30:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "South Korea Says North Korea Stole Record $6.9 Billion in Crypto",
-      "link": "https://www.pymnts.com/cybersecurity/2026/south-korea-says-north-korea-stole-record-6-9-billion-in-crypto/",
-      "desc": "A new report from South Korea’s intelligence agency accuses North Korea of stealing a record $6.95 billion in digital assets during 2026. That figure, from a report issued Tuesday (Dec. 29) by South Korea’s National Intelligence Service (NIS), includes the massive heist on cryptocurrency exchange Binance in October, in which hackers stole $6.3 billion. The report says cyber threats have entered […] The post South Korea Says North Korea Stole Record $6.9 Billion in Crypto appeared first on PYMNTS.com.",
-      "date": "2026-12-29T15:24:34.000Z",
-      "alsoAt": [
-        {
-          "source": "BITCOIN MAGAZINE",
-          "sourceId": "bitcoinmag",
-          "url": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Mercado Bitcoin Reopens Crypto Withdrawals After Hack",
-      "link": "https://thedefiant.io/news/hacks/mercado-bitcoin-reopens-crypto-withdrawals-after-hack",
-      "desc": "External wallet transfers resumed Dec. 17 for assets already back in trading. Customers have one daily withdrawal cap across all eligible tokens.",
-      "date": "2026-12-29T15:19:41.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Initia Shuts Down Layer 1, Plans INIT Move to Ethereum",
-      "link": "https://thedefiant.io/news/blockchains/initia-shuts-down-layer-1-plans-init-move-to-ethereum",
-      "desc": "Initia hopes to open asset claims later in January 2027. The foundation’s plan to cover the verified Dec. 16 shortfall depends on approval and available funding.",
-      "date": "2026-12-29T15:16:59.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -378,11 +369,6 @@
           "source": "COINTELEGRAPH",
           "sourceId": "cointelegraph",
           "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936"
         }
       ],
       "termBoost": 0
@@ -404,13 +390,7 @@
       "link": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
       "desc": "Bitcoin Magazine Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years Putin signed a law on Dec. 28 setting criminal penalties for unregistered crypto miners and mining infrastructure operators, with an effective date of Jan. 7, 2027. This post Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-29T13:45:00.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -430,6 +410,22 @@
       "link": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
       "desc": "Bitcoin Magazine Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve Kazakhstan's Deputy Prime Minister Zhaslan Madiyev announced the project on Tuesday, five months after the government approved rules trading capped electricity prices for mined coins. This post Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-29T13:15:00.000Z",
+      "alsoAt": [
+        {
+          "source": "DECRYPT",
+          "sourceId": "decrypt",
+          "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "bitcoinmag",
+      "sourceName": "BITCOIN MAGAZINE",
+      "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
+      "link": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
+      "desc": "Bitcoin Magazine North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns South Korea’s intelligence agency said North Korea took 9.3 trillion won from overseas crypto firms, including Binance, to evade international sanctions. This post North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "date": "2026-12-29T13:00:54.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -450,7 +446,13 @@
       "link": "https://bitcoinmagazine.com/news/nomura-nmr-agrees-to-sell-laser-digital",
       "desc": "Bitcoin Magazine Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership Nomura agreed on Monday to sell its entire stake in Laser Digital, a platform serving more than 100 clients, to Marex, with the sale expected to close in 2027. This post Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-29T12:39:25.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -484,32 +486,12 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
-      "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
-      "desc": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
-      "date": "2026-12-29T09:17:57.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
       "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
       "date": "2026-12-29T08:29:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
-      "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
-      "desc": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
-      "date": "2026-12-29T08:12:31.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -600,32 +582,12 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders",
-      "link": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders",
-      "desc": "Bitcoin Magazine The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders From The Global Issue: Inside Soweto West, Kibera, where a decade-old trust network — not a killer app — made a Bitcoin circular economy survive. This post The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders first appeared on Bitcoin Magazine and is written by Ronnie Mdawida.",
-      "date": "2026-12-28T16:57:19.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
       "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
       "desc": "The world's largest corporate Bitcoin holder raised $300 million selling common shares last week, spending most of the proceeds on preferred stock buybacks and keeping the rest in cash reserves.",
       "date": "2026-12-28T16:22:15.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
-      "link": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
-      "desc": "Bitcoin Magazine Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals Coinbase said a deposit processing bug let attackers take “a small amount” of its corporate cash on Christmas Day, while on-chain trackers counted $80 million to $86 million in withdrawals. This post Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-28T16:03:41.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -672,22 +634,6 @@
     {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
-      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-      "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
-      "date": "2026-12-28T11:39:47.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
       "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
       "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
@@ -702,46 +648,6 @@
       "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
       "date": "2026-12-28T10:02:14.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
-      "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
-      "desc": "The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.",
-      "date": "2026-12-28T07:01:42.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-      "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
-      "date": "2026-12-28T04:50:19.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
-      "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
-      "desc": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
-      "date": "2026-12-28T02:09:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-      "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-      "desc": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
-      "date": "2026-12-27T18:59:19.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
