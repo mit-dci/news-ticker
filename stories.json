@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T04:20:57.743Z",
+  "generatedAt": "2026-12-29T06:17:58.461Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 267,
+  "filteredOut": 265,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 4,
+  "dupsMerged": 5,
   "items": [
     {
       "source": "bitcoinmag",
@@ -73,6 +73,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "eCash Urges Users to Move Funds After Cashtab Breach",
+      "link": "https://thedefiant.io/news/hacks/ecash-urges-users-to-move-funds-after-cashtab-breach",
+      "desc": "Anyone who opened the Cashtab website during a nearly five-hour window on Dec. 27 should treat their recovery phrase as compromised, the project said.",
+      "date": "2026-12-29T06:02:07.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+      "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+      "date": "2026-12-29T04:57:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -171,7 +191,13 @@
       "link": "https://thedefiant.io/news/regulation/putin-signs-law-targeting-unregistered-crypto-mining",
       "desc": "The law also covers operators who provide mining infrastructure services without being on the operators’ register, if the activity meets an income or damage threshold. Only aggravated cases carry prison terms of up to five years.",
       "date": "2026-12-28T23:02:07.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -496,16 +522,6 @@
           "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905"
         }
       ],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Two Attacks Hit Swerve Finance’s Stablecoin Pool",
-      "link": "https://thedefiant.io/news/hacks/two-attacks-hit-swerve-finance-s-stablecoin-pool",
-      "desc": "SlowMist estimated the loss at about $112,840. ExVul warned liquidity providers not to put more funds into the pool.",
-      "date": "2026-12-28T11:10:07.000Z",
-      "alsoAt": [],
       "termBoost": 0
     },
     {
