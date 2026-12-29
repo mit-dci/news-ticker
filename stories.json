@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2026-12-29T08:14:23.583Z",
+  "generatedAt": "2026-12-29T10:10:29.396Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 265,
+  "filteredOut": 264,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 3,
+  "dupsMerged": 5,
   "items": [
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Lido plans January governance vote for post-quantum staking transition",
+      "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
+      "date": "2026-12-29T09:42:18.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
@@ -15,17 +26,6 @@
       "link": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
       "desc": "▶Bitcoin Magazine Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin Hyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discredit Bitcoin, an innovation the government can't control. This post Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green.",
       "date": "2026-12-28T17:30:23.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Lido Contributors Propose Post-Quantum Validator Keys",
-      "link": "https://thedefiant.io/news/defi/lido-contributors-propose-post-quantum-validator-keys",
-      "desc": "The plan would freeze operator onboarding and key uploads in both community staking modules. The contributors say stETH holders would not need to act.",
-      "date": "2026-12-28T15:58:29.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -75,6 +75,76 @@
       "termBoost": 3
     },
     {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Hong Kong Links Instant Payments to UnionPay QR Network",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/hong-kong-links-instant-payments-to-unionpay-qr-network",
+      "desc": "Nine banks joined the Dec. 14 rollout. The Hong Kong Monetary Authority puts the network’s reach at more than 100 million merchants in over 40 markets.",
+      "date": "2026-12-29T10:01:01.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin Treasuries Pass US Spot ETFs in SoSoValue Tally",
+      "link": "https://thedefiant.io/converge/markets/bitcoin-treasuries-pass-us-spot-etfs-in-sosovalue-tally",
+      "desc": "A drop in estimated fund holdings accounted for about 85% of the swing in the gap since late September.",
+      "date": "2026-12-29T09:44:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Pareto Urges Users to Revoke Old Idle Finance Approvals",
+      "link": "https://thedefiant.io/news/security/pareto-urges-users-to-revoke-old-idle-finance-approvals",
+      "desc": "The warning covers two Ethereum contracts deployed in 2020. Pareto says its own contracts are unaffected.",
+      "date": "2026-12-29T09:43:05.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Musk Disputes Report of Nvidia Chip Discounts for SpaceX",
+      "link": "https://thedefiant.io/frontier/ai/musk-disputes-report-of-nvidia-chip-discounts-for-spacex",
+      "desc": "Musk said SpaceX pays the same price as other buyers as far as he knows. His reply did not specifically address rebates or priority deliveries.",
+      "date": "2026-12-29T09:08:07.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Scam Sniffer Flags Suspected Theft at Brasil Bitcoin",
+      "link": "https://thedefiant.io/news/hacks/scam-sniffer-flags-suspected-theft-at-brasil-bitcoin",
+      "desc": "The crypto scam tracker reported more than $4 million in outflows across 15 blockchains. The exchange has not publicly confirmed a breach.",
+      "date": "2026-12-29T08:53:56.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "CertiK Links Swerve Exploit Wallet to About a Dozen Hacks",
+      "link": "https://thedefiant.io/news/hacks/certik-links-swerve-exploit-wallet-to-about-a-dozen-hacks",
+      "desc": "Two of the incidents involved losses above $1 million. The wallet sent what GoPlus identified as the first transaction in Monday’s Swerve Finance exploit.",
+      "date": "2026-12-29T08:53:48.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+      "date": "2026-12-29T08:29:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
@@ -101,7 +171,13 @@
       "link": "https://thedefiant.io/news/blockchains/okx-s-x-layer-tops-10-million-daily-transactions",
       "desc": "Transaction counts more than quadrupled from their recent average, and Uniswap accounted for most of the increase in decentralized trading volume.",
       "date": "2026-12-29T07:59:20.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/blockchains/bitcoin-tops-1-million-daily-transactions-for-first-time"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -231,7 +307,13 @@
       "link": "https://thedefiant.io/news/infrastructure/artemis-shuts-crypto-data-platform-in-token-terminal-handoff",
       "desc": "The dashboard, spreadsheet plug-in and data feeds closed Dec. 28, but Artemis says select protocol pages will stay online through April 2027.",
       "date": "2026-12-29T00:01:29.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -291,26 +373,6 @@
       "termBoost": 0
     },
     {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Dave’s Banking Plans Face Pushback From State AGs",
-      "link": "https://www.pymnts.com/legal/bank-regulation/2026/daves-banking-plans-face-pushback-from-state-ags/",
-      "desc": "Sixteen states want federal regulators to halt digital financial services company Dave’s plan to become a national bank. Calling the FinTech a “predatory lender,” the states’ attorneys general last week asked the Office of the Comptroller of the Currency (OCC) and the Federal Reserve Board to deny Dave’s request for a federal banking charter. “California, along with several […] The post Dave’s Banking Plans Face Pushback From State AGs appeared first on PYMNTS.com.",
-      "date": "2026-12-28T20:37:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Texas-Based Ark Bank Moves Closer to Becoming a Stablecoin Specialist",
-      "link": "https://www.pymnts.com/news/banking/2026/occ-gives-ark-bank-ok-to-issue-stablecoins/",
-      "desc": "Federal regulators have allowed Texas-based First National Bank of Cooper to transform into stablecoin-focused Ark Bank. The permission from the Office of the Comptroller of the Currency (OCC) granted earlier this month allows an Ark subsidiary to issue and redeem payment stablecoins, manage reserves and provide hosted wallets. The OCC’s approval also includes the stipulation that the bank will […] The post Texas-Based Ark Bank Moves Closer to Becoming a Stablecoin Specialist appeared first on PYMNTS.com.",
-      "date": "2026-12-28T20:17:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "LlamaRisk Proposes Unwinding osETH and rsETH Loops on Aave",
@@ -351,16 +413,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Azerbaijan’s Parliament Passes Bill Barring Crypto Payments",
-      "link": "https://thedefiant.io/news/regulation/azerbaijan-s-parliament-passes-bill-barring-crypto-payments",
-      "desc": "The bill sets rules for crypto trading and custody. Firms that hold crypto for customers could also transfer it, but could not offer trading.",
-      "date": "2026-12-28T17:44:53.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
@@ -377,16 +429,6 @@
       "link": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders",
       "desc": "Bitcoin Magazine The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders From The Global Issue: Inside Soweto West, Kibera, where a decade-old trust network — not a killer app — made a Bitcoin circular economy survive. This post The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders first appeared on Bitcoin Magazine and is written by Ronnie Mdawida.",
       "date": "2026-12-28T16:57:19.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Foxconn Says It Fired Staff in Nvidia Chip Theft Probe",
-      "link": "https://thedefiant.io/frontier/technology/foxconn-says-it-fired-staff-in-nvidia-chip-theft-probe",
-      "desc": "Hsinchu prosecutors told the Associated Press that about a dozen people had been detained in the Taiwan investigation. Foxconn did not say how many employees it dismissed.",
-      "date": "2026-12-28T16:47:06.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -411,32 +453,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "DeBank Says It Refunded Users After 'Hi' Messaging Bug",
-      "link": "https://thedefiant.io/news/security/debank-says-it-refunded-users-after-hi-messaging-bug",
-      "desc": "The crypto portfolio tracker said withdrawals had resumed after a bug involving $21,128 across 1,511 addresses.",
-      "date": "2026-12-28T15:55:58.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
       "link": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
       "desc": "Bitcoin Magazine Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC Strive bought 94 bitcoin at an average of $48,344 between Dec. 19 and Dec. 24, lifting its holdings to 44,444 BTC, and sold $26.7 million of Class A stock. This post Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-28T14:57:58.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Pentagon Decides to Drop CXMT From Chinese Military List",
-      "link": "https://thedefiant.io/frontier/regulation/pentagon-decides-to-drop-cxmt-from-chinese-military-list",
-      "desc": "The delisting will lift a Pentagon procurement barrier once it takes effect. It does not change Commerce export controls or a separate law that restricts certain federal purchases involving CXMT chips starting in December 2027.",
-      "date": "2026-12-28T14:13:51.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -454,26 +476,6 @@
           "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936"
         }
       ],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Metis Plans Automatic 1:1 Conversion for Regular Wallets",
-      "link": "https://thedefiant.io/news/tokens/metis-plans-automatic-1-1-conversion-for-regular-wallets",
-      "desc": "Eligible smart contracts would keep WrappedMetis. Metis urged DeFi teams to check whether their apps can handle native balances before the upgrade.",
-      "date": "2026-12-28T13:44:33.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ethena Adds USAT as a USDe Backing and Redemption Asset",
-      "link": "https://thedefiant.io/news/defi/ethena-adds-usat-as-a-usde-backing-and-redemption-asset",
-      "desc": "Ethena’s Risk Committee recommended a $100 million initial cap, citing thin trading liquidity and reliance on Anchorage Digital Bank for large redemptions.",
-      "date": "2026-12-28T13:37:34.000Z",
-      "alsoAt": [],
       "termBoost": 0
     },
     {
