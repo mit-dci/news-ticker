@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T18:12:00.874Z",
+  "generatedAt": "2026-12-30T20:10:42.714Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 252,
+  "filteredOut": 253,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 8,
+  "dupsMerged": 9,
   "items": [
     {
       "source": "cointelegraph",
@@ -18,6 +18,52 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "Banks Spend $2.27 on Prevention for Every Dollar Lost to Fraud",
+      "link": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/banks-spend-2-27-on-prevention-for-every-dollar-lost-to-fraud/",
+      "desc": "Financial institutions are facing a steeper cost curve as fraudsters bypass traditional security perimeters and turn customers’ own credentials against them, according to PYMNTS Intelligence. The report “Scams Get Personal: Why Banks Pay More to Fight Fraud,” based on a survey of 90 U.S. banking and FinTech executives, shows total fraud costs nearly doubled year over […] The post Banks Spend $2.27 on Prevention for Every Dollar Lost to Fraud appeared first on PYMNTS.com.",
+      "date": "2026-12-30T20:00:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Canadian Banknotes in Circulation Rise C$3.3B in a Week",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/canadian-banknotes-in-circulation-rise-c-3-3b-in-a-week",
+      "desc": "The increase followed Governor Tiff Macklem’s advice to keep cash on hand in case a cyberattack disrupts everyday payments.",
+      "date": "2026-12-30T19:17:43.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Fed Minutes Show Broad Support for Further Rate Hikes",
+      "link": "https://thedefiant.io/news/markets/fed-minutes-show-broad-support-for-further-rate-hikes",
+      "desc": "The December hike was unanimous. A couple of officials said larger increases could be warranted if inflation failed to make convincing progress toward 2%.",
+      "date": "2026-12-30T19:09:45.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/markets/fed-officials-see-case-for-more-hikes-minutes-show"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+      "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+      "desc": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.",
+      "date": "2026-12-30T18:46:04.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -198,6 +244,11 @@
           "source": "THE BLOCK",
           "sourceId": "block",
           "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
+        },
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
         }
       ],
       "termBoost": 0
@@ -345,46 +396,6 @@
       "link": "https://thedefiant.io/news/cefi/binance-says-security-reviews-continue-after-6-34b-hack",
       "desc": "The exchange says it rebuilt the systems affected by the breach. A separate move to new cold-wallet addresses is still under way.",
       "date": "2026-12-30T12:55:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "snarkJS Plans to Make BLS12-381 Its Default Curve",
-      "link": "https://thedefiant.io/news/security/snarkjs-plans-to-make-bls12-381-its-default-curve",
-      "desc": "The zero-knowledge toolkit still supports BN128 for existing projects. A public setup ceremony for its recommended replacement had logged 19 contributions by Dec. 30.",
-      "date": "2026-12-30T12:52:47.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ethereum Researcher Claims a Faster Attack on P-521",
-      "link": "https://thedefiant.io/news/cefi/ethereum-researcher-claims-a-faster-attack-on-p-521",
-      "desc": "Antonio Sanso reported an unverified estimate, not a practical break. Bitcoin’s Waystone and Hashstone proposals would both add P-521 as a signing option.",
-      "date": "2026-12-30T12:17:44.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Binance’s Stablecoin Outflow Streak Ends on Ethereum",
-      "link": "https://thedefiant.io/news/cefi/binance-s-stablecoin-outflow-streak-ends-on-ethereum",
-      "desc": "December’s net inflows of tracked Ethereum stablecoins offset about 17% of the $11 billion in net outflows from September through November.",
-      "date": "2026-12-30T12:11:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "BNB Chain Pushes New L1 Launch Target to Second Half of 2027",
-      "link": "https://thedefiant.io/news/blockchains/bnb-chain-pushes-new-l1-launch-target-to-second-half-of-2027",
-      "desc": "BNB Smart Chain is also targeting a block gas limit above 100 million, up from 80 million in a December mainnet sample.",
-      "date": "2026-12-30T12:06:24.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -615,13 +626,7 @@
       "link": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
       "desc": "Bitcoin Magazine Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline Vietnam licensed SCEX, which holds $384.8 million in charter capital, and the exchange set Jan. 5, 2027, as the start of services for investors. This post Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-29T14:15:00.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -707,16 +712,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-      "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
-      "date": "2026-12-29T10:35:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
@@ -743,16 +738,6 @@
       "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
       "desc": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart.",
       "date": "2026-12-28T22:12:01.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-      "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-      "desc": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
-      "date": "2026-12-28T18:56:30.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
