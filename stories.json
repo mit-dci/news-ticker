@@ -1,20 +1,31 @@
 {
-  "generatedAt": "2026-12-30T08:13:58.197Z",
+  "generatedAt": "2026-12-30T10:10:21.526Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 257,
+  "filteredOut": 256,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 5,
+  "dupsMerged": 4,
   "items": [
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
-      "title": "Hadassah Plans to Host a 128-Qubit Quantum Computer",
-      "link": "https://thedefiant.io/frontier/technology/hadassah-plans-to-host-a-128-qubit-quantum-computer",
-      "desc": "The machine is intended for drug discovery research. A Hadassah researcher described the hospital’s 4,000-qubit figure as a later phase.",
-      "date": "2026-12-29T18:19:41.000Z",
+      "title": "Bittensor Records Show Post-Quantum Key in TAO Transfer",
+      "link": "https://thedefiant.io/news/security/bittensor-records-show-post-quantum-key-in-tao-transfer",
+      "desc": "A wallet used a quantum-resistant key to move about 108,000 TAO, but the record does not show how the key was added. The network halt blocked wrapped TAO redemptions.",
+      "date": "2026-12-30T09:50:44.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bramble Adds Post-Quantum Signing to Starknet Accounts",
+      "link": "https://thedefiant.io/news/blockchains/bramble-adds-post-quantum-signing-to-starknet-accounts",
+      "desc": "Eligible users can turn on the experimental feature without changing addresses. A Dec. 30 forum post asks Starknet which method to standardize for deriving Falcon-512 keys.",
+      "date": "2026-12-30T09:14:23.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -31,12 +42,112 @@
       "termBoost": 3
     },
     {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
+      "date": "2026-12-30T10:01:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Telegram Eases TinyASR Licensing for Closed-Source Apps",
+      "link": "https://thedefiant.io/frontier/ai/telegram-eases-tinyasr-licensing-for-closed-source-apps",
+      "desc": "The Apache-licensed library and models can ship in closed-source apps. Telegram says the model packs cover 75 languages and script variants.",
+      "date": "2026-12-30T09:28:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Wrapped TAO Rebounds but Trails TAO as Bittensor Stalls",
+      "link": "https://thedefiant.io/news/defi/wrapped-tao-rebounds-but-trails-tao-as-bittensor-stalls",
+      "desc": "Wrapped TAO fell to about $13 in one Uniswap pool. Holders could still trade it on Ethereum, but the Bittensor halt kept them from receiving native TAO through the bridge.",
+      "date": "2026-12-30T09:24:08.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bithumb CEO and Former Chief Indicted in Loan Case",
+      "link": "https://thedefiant.io/news/cefi/bithumb-ceo-and-former-chief-indicted-in-loan-case",
+      "desc": "Prosecutors allege that former CEO Kim Dae-sik obtained 1.1 billion won from the South Korean crypto exchange without putting up collateral.",
+      "date": "2026-12-30T09:09:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Fake Android VPN Can Steal Wallet Keys, Kaspersky Says",
+      "link": "https://thedefiant.io/news/security/fake-android-vpn-can-steal-wallet-keys-kaspersky-says",
+      "desc": "The malware spread through deceptive download pages. The Nov. 5, 2026, Android security patch level or later includes a fix for the flaw that allows device takeover.",
+      "date": "2026-12-30T09:01:34.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+      "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+      "desc": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
+      "date": "2026-12-30T09:01:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Solana Heads for Worst Quarter on Binance Since FTX Collapse",
+      "link": "https://thedefiant.io/news/markets/solana-heads-for-worst-quarter-on-binance-since-ftx-collapse",
+      "desc": "SOL fell more than bitcoin or ether on Coinbase this quarter through Dec. 29. On Binance, it has already logged a record nine losing months in 2026.",
+      "date": "2026-12-30T08:45:09.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Vietnam Signs Oversight Pact for Its Crypto Market Pilot",
+      "link": "https://thedefiant.io/converge/regulation/vietnam-signs-oversight-pact-for-its-crypto-market-pilot",
+      "desc": "Vietnam’s deputy finance minister expects licensed trading and custody to begin in early 2027. SCEX, the first licensed exchange, plans to start services Jan. 5.",
+      "date": "2026-12-30T08:40:16.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Nvidia Falls to No. 4 as Apple Takes the Market Lead",
+      "link": "https://thedefiant.io/frontier/markets/nvidia-falls-to-no-4-as-apple-takes-the-market-lead",
+      "desc": "The chipmaker lost an estimated $1.17 trillion in market value from the end of 2025 through the Dec. 29 close. Alphabet and Microsoft also moved ahead.",
+      "date": "2026-12-30T08:18:24.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
       "link": "https://thedefiant.io/frontier/ai/alibaba-launches-qwen-image-3-5-for-long-chains-of-edits",
       "desc": "Alibaba says the model can preserve details outside the requested changes through more than 100 revisions. Creators can try it in Model Studio, and developers can use it via API.",
       "date": "2026-12-30T08:13:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+      "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
+      "date": "2026-12-30T08:09:35.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -233,17 +344,6 @@
       "termBoost": 0
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-      "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-      "desc": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
-      "date": "2026-12-28T09:51:23.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Zcash Holders Reject 44 of 55 Funding Requests",
@@ -274,36 +374,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "BRICS Bank Plans a Distributed-Ledger Financing Platform",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/brics-bank-plans-a-distributed-ledger-financing-platform",
-      "desc": "The New Development Bank’s $35 billion high case is for total financing approvals through 2031, not a target for the platform.",
-      "date": "2026-12-29T21:08:15.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Google, IBM, Nomura and Three Others to Leave Hedera Council",
-      "link": "https://thedefiant.io/news/blockchains/google-ibm-nomura-and-three-others-to-leave-hedera-council",
-      "desc": "Five of the six were scheduled to finish their terms at year-end. The council’s website now lists 28 members.",
-      "date": "2026-12-29T20:40:19.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Lean Code for Langlands Claim Passes Initial Checks",
-      "link": "https://thedefiant.io/frontier/ai/lean-code-for-langlands-claim-passes-initial-checks",
-      "desc": "An independent check found that the exported proofs matched the anonymous author’s formal statements. It did not establish that those statements capture the original conjectures.",
-      "date": "2026-12-29T20:00:34.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "bitcoinmag",
       "sourceName": "BITCOIN MAGAZINE",
       "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
@@ -314,39 +384,13 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "UAE Targets Jan. 1 Start for Crypto Tax Data Collection",
-      "link": "https://thedefiant.io/news/regulation/uae-targets-jan-1-start-for-crypto-tax-data-collection",
-      "desc": "Covered exchanges and brokers are expected to ask new customers about their tax residency. The UAE plans to start sharing 2027 records with foreign tax authorities in 2028.",
-      "date": "2026-12-29T19:48:59.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "CEX.IO Halts Withdrawals After Detecting Unusual Activity",
-      "link": "https://thedefiant.io/news/cefi/cex-io-halts-withdrawals-after-detecting-unusual-activity",
-      "desc": "The crypto exchange says deposits will remain pending until processing resumes. Its status page still lists account logins and trading as operational.",
-      "date": "2026-12-29T19:34:12.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Argentina rules out crypto payments for citizenship amid economic recession",
       "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
       "date": "2026-12-29T19:07:10.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/regulation/argentina-bars-crypto-payments-for-investment-citizenship"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -356,26 +400,6 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
       "desc": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
       "date": "2026-12-29T18:54:26.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Solana Sets $150.8M Monthly Onchain Card Record: Paymentscan",
-      "link": "https://thedefiant.io/news/tradfi-and-fintech/solana-sets-150-8m-monthly-onchain-card-record-paymentscan",
-      "desc": "Paymentscan’s December tally topped Solana’s October high by about 3.6%, though Base still led the chains the tracker covers.",
-      "date": "2026-12-29T18:14:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Robbyant Raises 6 Billion Yuan for a Shared Robot 'Brain'",
-      "link": "https://thedefiant.io/frontier/technology/robbyant-raises-6-billion-yuan-for-a-shared-robot-brain",
-      "desc": "More than 20 investors backed the Series A, which will fund research and help bring Robbyant’s robot-control software to more businesses.",
-      "date": "2026-12-29T18:11:54.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -457,6 +481,11 @@
       "desc": "Bitcoin Magazine Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline Vietnam licensed SCEX, which holds $384.8 million in charter capital, and the exchange set Jan. 5, 2027, as the start of services for investors. This post Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-29T14:15:00.000Z",
       "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/vietnam-s-first-licensed-crypto-exchange-to-open-jan-5"
+        },
         {
           "source": "THE BLOCK",
           "sourceId": "block",
@@ -644,13 +673,7 @@
       "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
       "date": "2026-12-28T20:56:12.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/defi/aave-approves-up-to-39-639-eth-for-ethereum-shortfall"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
@@ -710,16 +733,6 @@
       "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
       "desc": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
       "date": "2026-12-28T12:01:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
-      "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
-      "desc": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
-      "date": "2026-12-28T09:45:58.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
