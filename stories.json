@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2026-12-31T16:10:58.848Z",
+  "generatedAt": "2026-12-31T18:11:46.679Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 253,
+  "filteredOut": 256,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 4,
+  "dupsMerged": 5,
   "items": [
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+      "date": "2026-12-31T18:00:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -110,11 +121,57 @@
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
+      "title": "Virginia Declares State of Emergency Over Cyberattacks",
+      "link": "https://thedefiant.io/frontier/technology/virginia-declares-state-of-emergency-over-cyberattacks",
+      "desc": "The order authorizes up to $12 million for response and recovery. Virginia says January Temporary Assistance for Needy Families payments will go out a day late.",
+      "date": "2026-12-31T17:59:25.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+      "date": "2026-12-31T16:59:29.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Nvidia Stock Near 2024 Level as Earnings More Than Triple",
+      "link": "https://thedefiant.io/frontier/markets/nvidia-stock-near-2024-level-as-earnings-more-than-triple",
+      "desc": "The chipmaker closed Dec. 30 at about 15 times its trailing earnings, down from about 54 times on the same date two years earlier.",
+      "date": "2026-12-31T16:53:27.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Lido Proposal Would Let Committee Reassign Staked ETH",
+      "link": "https://thedefiant.io/news/defi/lido-proposal-would-let-committee-reassign-staked-eth",
+      "desc": "Curated operators could lose some or all of the stake they manage for Lido if they miss security requirements. The proposed authority would extend beyond Ethereum’s Izar upgrade.",
+      "date": "2026-12-31T16:13:18.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
       "title": "Blumenthal Presses Polymarket Over Cuba Strike Bets",
       "link": "https://thedefiant.io/news/regulation/blumenthal-presses-polymarket-over-cuba-strike-bets",
       "desc": "The senator wants to know whether the prediction market froze suspicious payouts, kept trading records and shared them with law enforcement.",
       "date": "2026-12-31T15:49:57.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE BLOCK",
+          "sourceId": "block",
+          "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -378,52 +435,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "TRON Sets Jan. 25 Deadline for Mandatory Node Upgrade",
-      "link": "https://thedefiant.io/news/blockchains/tron-sets-jan-25-deadline-for-mandatory-node-upgrade",
-      "desc": "Antisthenes changes how nodes download blocks. Stricter rules for validating signatures in blocks and closing the remaining Bancor pool operations require onchain votes.",
-      "date": "2026-12-31T08:41:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
       "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
       "date": "2026-12-31T08:38:29.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Crypto.com Warns of Possible Exchange Data Exposure",
-      "link": "https://thedefiant.io/news/security/crypto-com-warns-of-possible-exchange-data-exposure",
-      "desc": "The company says it contacted all potentially affected Exchange customers and that their funds were never at risk.",
-      "date": "2026-12-31T08:27:06.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Meteora Says Fees Put 3.9 Million Positions in Profit",
-      "link": "https://thedefiant.io/news/defi/meteora-says-fees-put-3-9-million-positions-in-profit",
-      "desc": "In a review of 16.9 million closed positions on the Solana protocol, 60.8% were profitable in dollar terms when fee income was counted, up from 37.6% without it.",
-      "date": "2026-12-31T08:10:16.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Most Major Altcoins Fell Less Than Bitcoin in Selloff",
-      "link": "https://thedefiant.io/news/markets/most-major-altcoins-fell-less-than-bitcoin-in-selloff",
-      "desc": "Bitcoin fell 21.5% in the 30 days through Dec. 22, when a broader 90-day gauge was below its altcoin-season threshold.",
-      "date": "2026-12-31T08:07:41.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -681,26 +698,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
-      "date": "2026-12-29T23:02:40.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-      "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
-      "date": "2026-12-29T22:09:54.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
@@ -737,36 +734,6 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
       "desc": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
       "date": "2026-12-29T18:54:26.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
-      "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
-      "desc": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.",
-      "date": "2026-12-29T17:30:20.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-      "desc": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
-      "date": "2026-12-29T16:34:37.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-      "desc": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
-      "date": "2026-12-29T16:17:58.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
