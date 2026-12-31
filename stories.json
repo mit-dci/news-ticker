@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T20:10:02.285Z",
+  "generatedAt": "2026-12-31T22:09:44.812Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 256,
+  "filteredOut": 261,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
@@ -48,17 +48,6 @@
       "link": "https://thedefiant.io/news/blockchains/three-drafts-for-bitcoin-s-waystone-open-for-review",
       "desc": "If activated, Waystone would make quantum-resistant signatures an option for funds sent to a new type of Bitcoin address.",
       "date": "2026-12-31T16:05:10.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Google Targets January for Android Post-Quantum Upgrade",
-      "link": "https://thedefiant.io/frontier/technology/google-targets-january-for-android-post-quantum-upgrade",
-      "desc": "The Google Play system update is planned for supported devices running Android 12 or newer. The added protection depends on the app and the server it connects to.",
-      "date": "2026-12-31T13:08:15.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -139,6 +128,46 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Coinbase’s Dec. 31 Cutoff for Costs on Your Form 1099-DA",
+      "link": "https://thedefiant.io/news/regulation/coinbase-s-dec-31-cutoff-for-costs-on-your-form-1099-da",
+      "desc": "For reportable sales of crypto transferred in, Coinbase sends the IRS the proceeds but not the purchase costs customers enter.",
+      "date": "2026-12-31T21:17:58.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Grok 5 Scores 60 Against Grok 4.7’s 34 in Independent Test",
+      "link": "https://thedefiant.io/frontier/ai/grok-5-scores-60-against-grok-4-7-s-34-in-independent-test",
+      "desc": "Grok 5’s high and max settings both scored 60. Artificial Analysis estimated a 57% lower benchmark cost per task at high than at max.",
+      "date": "2026-12-31T21:03:40.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Draft Would Route Onchain DNS Imports Directly to ENSv2",
+      "link": "https://thedefiant.io/news/infrastructure/draft-would-route-onchain-dns-imports-directly-to-ensv2",
+      "desc": "Registry operators could claim their domain endings in ENS with two DNS proofs instead of individual DAO votes, subject to a 14-day veto window.",
+      "date": "2026-12-31T20:29:30.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "What Ruby 4.1’s Memory Benchmark Means for Rails Apps",
+      "link": "https://thedefiant.io/frontier/technology/what-ruby-4-1-s-memory-benchmark-means-for-rails-apps",
+      "desc": "A Ruby 4.1 preview used about 16% less memory than Ruby 4.0 on a small Rails test app. Most of the savings came from storing code more compactly.",
+      "date": "2026-12-31T20:13:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -363,46 +392,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Arisk Links Wallet to 10 DeFi Attacks After WhaleBit Exploit",
-      "link": "https://thedefiant.io/news/hacks/arisk-links-wallet-to-10-defi-attacks-after-whalebit-exploit",
-      "desc": "The firm put five months of net inflows at about $544,000 across six blockchains, including activity it has not classified as attacks.",
-      "date": "2026-12-31T13:55:23.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Report: Ripio Intrusion Reached Internal and Cloud Systems",
-      "link": "https://thedefiant.io/news/security/report-ripio-intrusion-reached-internal-and-cloud-systems",
-      "desc": "Ripio told Argentina’s securities regulator it had not confirmed access to customer data, Clarín reported. Its CEO had said no personal data was accessed.",
-      "date": "2026-12-31T13:28:45.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Morpho’s TVL Jumps on Stable and X Layer as Total Falls",
-      "link": "https://thedefiant.io/news/defi/morpho-s-tvl-jumps-on-stable-and-x-layer-as-total-falls",
-      "desc": "The lending protocol’s dollar value locked rose 56% on X Layer in the final week of the 30-day period ending Dec. 30, while it held nearly flat on Stable.",
-      "date": "2026-12-31T13:14:38.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ethereum’s Share of USDe Falls as Circulating Supply Grows",
-      "link": "https://thedefiant.io/news/defi/ethereum-s-share-of-usde-falls-as-circulating-supply-grows",
-      "desc": "USDe circulation rose 171% on Avalanche and 339% on Base over 30 days. Lending contracts held large balances on both networks.",
-      "date": "2026-12-31T13:12:28.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
@@ -413,32 +402,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Edges Up as S&P 500 Slips, Then Jumps Overnight",
-      "link": "https://thedefiant.io/news/markets/bitcoin-edges-up-as-s-p-500-slips-then-jumps-overnight",
-      "desc": "Most of bitcoin’s 6.5% gain from Tuesday’s close came after Wednesday’s regular US stock session ended.",
-      "date": "2026-12-31T12:36:06.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
       "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
       "date": "2026-12-31T12:30:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "GitHub Says It Fixed a Security Flaw in Actions",
-      "link": "https://thedefiant.io/frontier/technology/github-says-it-fixed-a-security-flaw-in-actions",
-      "desc": "GitHub says developers who run Actions jobs on their own machines don’t need to patch those machines for this flaw.",
-      "date": "2026-12-31T12:26:45.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -459,16 +428,6 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
       "desc": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
       "date": "2026-12-31T09:13:35.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Citi and Visa Help Crypto Companies Compete for Consumer Paychecks",
-      "link": "https://www.pymnts.com/cryptocurrency/2026/citi-and-visa-help-crypto-companies-compete-for-consumer-paychecks/",
-      "desc": "One of the most valuable assets in consumer banking arrives every other Friday. It’s the paycheck. And some of the biggest names in traditional financial services are making it easier for cryptocurrency companies to capture it. Two announcements in December illustrate how banks and card networks are positioning themselves to participate in the competition for […] The post Citi and Visa Help Crypto Companies Compete for Consumer Paychecks appeared first on PYMNTS.com.",
-      "date": "2026-12-31T09:02:26.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -722,16 +681,6 @@
       "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
       "date": "2026-12-30T08:09:35.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-      "desc": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
-      "date": "2026-12-29T21:36:03.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
