@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T00:25:45.232Z",
+  "generatedAt": "2026-12-31T02:14:21.449Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 250,
+  "filteredOut": 251,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 8,
+  "dupsMerged": 6,
   "items": [
     {
       "source": "bitcoinmag",
@@ -62,6 +62,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Musk Says Grok 5 Beta Is Open to a Select Group of Users",
+      "link": "https://thedefiant.io/frontier/ai/musk-says-grok-5-beta-is-open-to-a-select-group-of-users",
+      "desc": "The test is meant to identify what still needs fixing. Grok 4.7 remains the flagship in the public API catalog.",
+      "date": "2026-12-31T01:24:50.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Italy’s Count of Cyber Incidents With Confirmed Impact Rises More Than Tenfold",
+      "link": "https://thedefiant.io/frontier/technology/italy-s-count-of-cyber-incidents-with-confirmed-impact-rises-more-than-tenfold",
+      "desc": "The government singled out banks, energy companies and telecoms as targets of concern and urged operators to update systems and test emergency plans.",
+      "date": "2026-12-31T01:09:19.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -166,35 +186,19 @@
     {
       "source": "pymnts",
       "sourceName": "PYMNTS",
-      "title": "New York Updates Stablecoin Rules Ahead of Federal GENIUS Act Implementation",
+      "title": "New York Sets New Risk Controls for Stablecoin Issuers",
       "link": "https://www.pymnts.com/cryptocurrency/2026/new-york-updates-stablecoin-rules-ahead-of-federal-genius-act-implementation/",
-      "desc": "The New York Department of Financial Services (DFS) adopted regulations that it said harmonizes its long-standing guidance on the issuance of U.S. dollar-backed stablecoins with federal requirements put in place under the GENIUS Act as well as the U.S. Department of the Treasury‘s principles for substantial similarity, DFS said in a Wednesday (Dec. 30) press […] The post New York Updates Stablecoin Rules Ahead of Federal GENIUS Act Implementation appeared first on PYMNTS.com.",
+      "desc": "The New York Department of Financial Services (DFS) adopted regulations that it said harmonizes its long-standing guidance on the issuance of U.S. dollar-backed stablecoins with federal requirements put in place under the GENIUS Act as well as the U.S. Department of the Treasury‘s principles for substantial similarity, DFS said in a Wednesday (Dec. 30) press […] The post New York Sets New Risk Controls for Stablecoin Issuers appeared first on PYMNTS.com.",
       "date": "2026-12-30T21:10:22.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/converge/regulation/new-york-adopts-stablecoin-rules-to-align-with-genius-act"
-        },
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
-        },
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
       "source": "pymnts",
       "sourceName": "PYMNTS",
-      "title": "7 Financial Firms Seek Stablecoin Licenses Before GENIUS Deadline",
+      "title": "Fidelity and SoFi Lead Stablecoin License Seekers Before GENIUS Deadline",
       "link": "https://www.pymnts.com/cryptocurrency/2026/7-financial-firms-seek-stablecoin-licenses-before-genius-deadline/",
-      "desc": "Seven companies are now seeking payment stablecoin licenses before the GENIUS Act goes into effect next month. The latest application came from Fidelity Digital Assets on Monday (Dec. 28), while SoFi and Paxos submitted their applications last week. The GENIUS Act is due to go into effect Jan. 18. Joining Paxos, Fidelity and SoFI are MoonPay, Brale, Anzen and 1Money, according to the Office of the Comptroller of […] The post 7 Financial Firms Seek Stablecoin Licenses Before GENIUS Deadline appeared first on PYMNTS.com.",
+      "desc": "Seven companies are now seeking payment stablecoin licenses before the GENIUS Act goes into effect next month. The latest application came from Fidelity Digital Assets on Monday (Dec. 28), while SoFi and Paxos submitted their applications last week. The GENIUS Act is due to go into effect Jan. 18. Joining Paxos, Fidelity and SoFI are MoonPay, Brale, Anzen and 1Money, according to the Office of the Comptroller of […] The post Fidelity and SoFi Lead Stablecoin License Seekers Before GENIUS Deadline appeared first on PYMNTS.com.",
       "date": "2026-12-30T21:00:04.000Z",
       "alsoAt": [],
       "termBoost": 0
@@ -303,6 +307,22 @@
       "desc": "Trading on the Coinbase-built network rose 17% from a year earlier, but a much steeper drop across other chains explains most of the gain in market share.",
       "date": "2026-12-30T17:32:23.000Z",
       "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+      "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+      "desc": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
+      "date": "2026-12-30T17:22:18.000Z",
+      "alsoAt": [
+        {
+          "source": "COINTELEGRAPH",
+          "sourceId": "cointelegraph",
+          "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -443,32 +463,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Pickle Tops 2 Million Daily Users in South Korea, Wiseapp Estimates",
-      "link": "https://thedefiant.io/frontier/ai/pickle-tops-2-million-daily-users-in-south-korea-wiseapp-estimates",
-      "desc": "The app, which makes calls and books appointments, drew about 2.6 times as many South Korean mobile users as Meta’s Muse on Dec. 28, Wiseapp estimates show.",
-      "date": "2026-12-30T14:50:08.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
       "desc": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data.",
       "date": "2026-12-30T14:46:11.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "ICE Plans Futures on US Jobs and Inflation Reports",
-      "link": "https://thedefiant.io/converge/tradfi-and-fintech/ice-plans-futures-on-us-jobs-and-inflation-reports",
-      "desc": "The six contracts would settle on monthly changes in prices or payrolls, or on the unemployment rate itself, rather than on a yes-or-no outcome.",
-      "date": "2026-12-30T14:42:47.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
