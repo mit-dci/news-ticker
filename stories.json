@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T18:11:32.360Z",
+  "generatedAt": "2027-01-01T20:09:54.873Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 277,
+  "filteredOut": 278,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
@@ -15,6 +15,17 @@
       "link": "https://bitcoinops.org/en/newsletters/2027/01/01/",
       "desc": "This week’s newsletter announces an Optech workshop on wallet support for a cryptography upgrade, describes a draft BIP for FROST signing fields in PSBTs, summarizes an ecash design with a unilateral exit to Bitcoin, looks at a way to protect spends from quantum computers without a soft fork, and links to a draft BIP for proving that a transaction and its witness are in a block. Also included are our regular sections summarizing proposals and discussion about changing Bitcoin’s consensus rules, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software.",
       "date": "2027-01-01T00:00:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "TON Targets March for Post-Quantum Consensus Upgrade",
+      "link": "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
+      "desc": "TON Core aims to roll out the upgrade on testnet on Feb. 28. The March 31 mainnet target depends on security and performance checks and validator approval.",
+      "date": "2027-01-01T19:14:56.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -72,6 +83,16 @@
     {
       "source": "block",
       "sourceName": "THE BLOCK",
+      "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+      "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+      "desc": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
+      "date": "2027-01-01T20:04:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
       "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
       "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
       "desc": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
@@ -79,6 +100,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Aave DAO Adopts Support Rules for Older Versions and Forks",
+      "link": "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
+      "desc": "Horizon keeps full support, while independent forks that modify Aave’s code or violate its licenses won’t get security patches from Aave DAO service providers by default.",
+      "date": "2027-01-01T19:26:14.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "decrypt",
@@ -328,9 +359,9 @@
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
-      "title": "Relay Pauses Crosschain Service Amid Suspected Exploit",
+      "title": "Relay Restores Service on Most Chains After Suspected Exploit",
       "link": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
-      "desc": "Onchain investigator ZachXBT estimated that about $10.9 million was involved. Relay gave a tentative window for service to start returning.",
+      "desc": "Onchain investigator ZachXBT estimated that about $10.9 million was involved. Relay warned users not to send funds to existing deposit addresses.",
       "date": "2027-01-01T08:59:11.000Z",
       "alsoAt": [],
       "termBoost": 0
@@ -382,16 +413,6 @@
       "link": "https://thedefiant.io/converge/regulation/ghana-sets-70-cold-storage-floor-for-crypto-custody",
       "desc": "The rules took effect Dec. 31. Firms must also hold at least as much as they owe clients, in the same crypto asset or currency.",
       "date": "2027-01-01T06:49:57.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Zcash Posts Highest Daily Close Against Bitcoin Since 2018",
-      "link": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
-      "desc": "Zcash rose about 25% in dollar terms in the final week of 2026, while bitcoin gained 0.3% over the same stretch.",
-      "date": "2027-01-01T00:41:25.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -512,36 +533,6 @@
       "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
       "date": "2026-12-30T21:46:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-      "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
-      "date": "2026-12-30T20:04:25.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-      "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
-      "date": "2026-12-30T19:38:27.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "decrypt",
-      "sourceName": "DECRYPT",
-      "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
-      "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
-      "desc": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.",
-      "date": "2026-12-30T18:46:04.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
