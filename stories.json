@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T20:09:54.873Z",
+  "generatedAt": "2027-01-01T22:08:45.750Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 278,
+  "filteredOut": 280,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 1,
+  "dupsMerged": 2,
   "items": [
     {
       "source": "bitcoinops",
@@ -79,6 +79,26 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin Falls Below $48,000 as Ether and Solana Slide",
+      "link": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
+      "desc": "Liquidation tracker Undertow reported $35.3 million in forced closures of bitcoin positions on Binance and Bybit in 15 minutes, nearly all of them bets on higher prices by dollar value.",
+      "date": "2027-01-01T21:31:24.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "China Targets Crypto Transfers Tied to Cross-Border Gambling",
+      "link": "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling",
+      "desc": "Banks and nonbank payment providers must monitor for suspicious activity tied to overseas gambling and restrict or suspend services when the risk warrants it.",
+      "date": "2027-01-01T20:21:24.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -239,7 +259,13 @@
       "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
       "date": "2027-01-01T13:33:03.000Z",
-      "alsoAt": [],
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows"
+        }
+      ],
       "termBoost": 0
     },
     {
@@ -326,17 +352,6 @@
       "termBoost": 3
     },
     {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
-      "desc": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
-      "date": "2026-12-30T22:00:42.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
@@ -383,36 +398,6 @@
       "link": "https://thedefiant.io/news/regulation/australia-s-bitcoin-tax-change-when-valuations-matter",
       "desc": "The 50% capital gains tax discount can still apply to eligible gains through June 30, 2027, even if investors sell later.",
       "date": "2027-01-01T07:07:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Crypto Tax Reporting Rules Take Effect in Hong Kong, Canada and Singapore",
-      "link": "https://thedefiant.io/converge/regulation/crypto-tax-reporting-rules-take-effect-in-hong-kong-canada-and-singapore",
-      "desc": "Covered platforms must collect tax-residency details and track transactions now. The first filings are scheduled for 2028.",
-      "date": "2027-01-01T07:04:36.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Brasil Bitcoin Pledges No Customer Losses After Breach",
-      "link": "https://thedefiant.io/news/hacks/brasil-bitcoin-pledges-no-customer-losses-after-breach",
-      "desc": "The Brazilian crypto exchange said in its Dec. 31 update that repairs had begun but gave no date for customers to regain access.",
-      "date": "2027-01-01T06:57:28.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ghana Sets 70% Cold Storage Floor for Crypto Custody",
-      "link": "https://thedefiant.io/converge/regulation/ghana-sets-70-cold-storage-floor-for-crypto-custody",
-      "desc": "The rules took effect Dec. 31. Firms must also hold at least as much as they owe clients, in the same crypto asset or currency.",
-      "date": "2027-01-01T06:49:57.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -523,16 +508,6 @@
       "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
       "date": "2026-12-31T05:09:07.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Fed officials float larger rate hikes as inflation progress stalls",
-      "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
-      "date": "2026-12-30T21:46:13.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
