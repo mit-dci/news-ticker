@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T00:29:18.949Z",
+  "generatedAt": "2027-01-01T02:14:08.375Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 260,
+  "filteredOut": 261,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 6,
+  "dupsMerged": 5,
   "items": [
     {
       "source": "block",
@@ -128,6 +128,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Zcash Posts Highest Daily Close Against Bitcoin Since 2018",
+      "link": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
+      "desc": "Zcash rose about 25% in dollar terms in the final week of 2026, while bitcoin gained 0.3% over the same stretch.",
+      "date": "2027-01-01T00:41:25.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -316,6 +326,16 @@
       "termBoost": 0
     },
     {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+      "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+      "desc": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading.",
+      "date": "2026-12-31T17:41:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
@@ -342,32 +362,6 @@
       "link": "https://thedefiant.io/news/defi/lido-proposal-would-let-committee-reassign-staked-eth",
       "desc": "Curated operators could lose some or all of the stake they manage for Lido if they miss security requirements. The proposed authority would extend beyond Ethereum’s Izar upgrade.",
       "date": "2026-12-31T16:13:18.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Blumenthal Presses Polymarket Over Cuba Strike Bets",
-      "link": "https://thedefiant.io/news/regulation/blumenthal-presses-polymarket-over-cuba-strike-bets",
-      "desc": "The senator wants to know whether the prediction market froze suspicious payouts, kept trading records and shared them with law enforcement.",
-      "date": "2026-12-31T15:49:57.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ethereum Plans to Retire Legacy 0x00 Staking Credentials",
-      "link": "https://thedefiant.io/news/blockchains/ethereum-plans-to-retire-legacy-0x00-staking-credentials",
-      "desc": "Deposits that would create new 0x00 validators won’t be recoverable once the first upgrade takes effect. Existing 0x00 validators would need a withdrawal address before Izar.",
-      "date": "2026-12-31T15:47:36.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
