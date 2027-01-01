@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T08:13:44.453Z",
+  "generatedAt": "2027-01-01T10:10:11.443Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 265,
+  "filteredOut": 267,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 2,
+  "dupsMerged": 1,
   "items": [
     {
       "source": "block",
@@ -95,6 +95,36 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
+      "link": "https://thedefiant.io/frontier/ai/anthropic-says-it-mistakenly-sent-claude-chat-titles-to-sift",
+      "desc": "Team and Enterprise users were among those affected by Claude title sharing on the web and desktop from June 2024 to December 2026.",
+      "date": "2027-01-01T09:42:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "pymnts",
+      "sourceName": "PYMNTS",
+      "title": "FinTechs Like Credit Unions More Than Their Onboarding Process",
+      "link": "https://www.pymnts.com/credit-unions/2027/fintechs-like-credit-unions-more-than-their-onboarding-process/",
+      "desc": "FinTechs that once showed little interest in selling to credit unions are now looking to the sector for growth. This shift gives credit unions a growing pool of potential technology partners as they look to expand their offerings to members. This finding comes from “Ready to Partner: How Credit Unions Can Capitalize on Growing FinTech […] The post FinTechs Like Credit Unions More Than Their Onboarding Process appeared first on PYMNTS.com.",
+      "date": "2027-01-01T09:00:18.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Relay Pauses Crosschain Service Amid Suspected Exploit",
+      "link": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
+      "desc": "Onchain investigator ZachXBT estimated that about $10.9 million was involved. Relay gave no timeline for restoring service.",
+      "date": "2027-01-01T08:59:11.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -294,42 +324,6 @@
       "link": "https://thedefiant.io/converge/regulation/coinbase-files-to-add-expiry-dates-to-stock-perps",
       "desc": "The exchange would give 58 existing contracts a December 2036 expiration, including those with open positions. The filing does not lift the court’s stay.",
       "date": "2026-12-31T19:18:05.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "pymnts",
-      "sourceName": "PYMNTS",
-      "title": "Crypto Hack Losses Tripled to Record $10 Billion in 2026",
-      "link": "https://www.pymnts.com/cryptocurrency/2026/crypto-hack-losses-tripled-to-record-10-billion-in-2026/",
-      "desc": "A surge of cyberattacks helped lead to record losses from cryptocurrency hacks in 2026. Those losses more than tripled over 2025, though the average loss per incident saw a significant decline, CNBC said in a report late Wednesday (Dec. 30). The report cited data from two sources: decentralized finance analytics and data aggregator DefiLlama and […] The post Crypto Hack Losses Tripled to Record $10 Billion in 2026 appeared first on PYMNTS.com.",
-      "date": "2026-12-31T18:58:09.000Z",
-      "alsoAt": [
-        {
-          "source": "THE BLOCK",
-          "sourceId": "block",
-          "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Pump.fun Figures Show 6.6-Fold Rise in Average Daily Perps Volume",
-      "link": "https://thedefiant.io/news/defi/pump-fun-figures-show-6-6-fold-rise-in-average-daily-perps-volume",
-      "desc": "The memecoin launchpad’s co-founder said trades routed to Hyperliquid totaled $4 billion over 35 days after an initial $1 billion over 58 days.",
-      "date": "2026-12-31T18:56:57.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin’s 30-Day Realized Volatility Hits 4-Year High: Black Almanak",
-      "link": "https://thedefiant.io/news/markets/bitcoin-s-30-day-realized-volatility-hits-4-year-high-black-almanak",
-      "desc": "The 30-day measure more than doubled from late November after Bitcoin fell about 27% over three days in early December and rebounded 8% the next day.",
-      "date": "2026-12-31T18:55:56.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -646,16 +640,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
       "date": "2026-12-30T10:25:56.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-      "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
-      "date": "2026-12-30T10:01:06.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
