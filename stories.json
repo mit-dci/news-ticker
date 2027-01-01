@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T14:10:35.455Z",
+  "generatedAt": "2027-01-01T16:10:38.301Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 270,
+  "filteredOut": 274,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
@@ -15,6 +15,17 @@
       "link": "https://bitcoinops.org/en/newsletters/2027/01/01/",
       "desc": "This week’s newsletter announces an Optech workshop on wallet support for a cryptography upgrade, describes a draft BIP for FROST signing fields in PSBTs, summarizes an ecash design with a unilateral exit to Bitcoin, looks at a way to protect spends from quantum computers without a soft fork, and links to a draft BIP for proving that a transaction and its witness are in a block. Also included are our regular sections summarizing proposals and discussion about changing Bitcoin’s consensus rules, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software.",
       "date": "2027-01-01T00:00:00.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
+    {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+      "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+      "desc": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
+      "date": "2027-01-01T16:01:04.000Z",
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
@@ -68,6 +79,36 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ethereum Mainnet’s Daily Median Fee Averaged 3.5 Cents in 2026",
+      "link": "https://thedefiant.io/news/blockchains/ethereum-mainnet-s-daily-median-fee-averaged-3-5-cents-in-2026",
+      "desc": "The fee measure fell about 89% from 2025 even as Ethereum’s base network processed 48% more transactions.",
+      "date": "2027-01-01T16:03:46.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "Prediction market mania: Where do they go from here?",
+      "link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+      "desc": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.",
+      "date": "2027-01-01T15:01:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Romania Gives ASF Crypto Licensing Powers Under MiCA",
+      "link": "https://thedefiant.io/news/regulation/romania-gives-asf-crypto-licensing-powers-under-mica",
+      "desc": "The emergency ordinance took effect Dec. 31. Some administrative sanctions and new criminal penalties take effect 30 days after publication.",
+      "date": "2027-01-01T14:59:51.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "cointelegraph",
@@ -229,7 +270,7 @@
       "sourceName": "THE DEFIANT",
       "title": "Relay Pauses Crosschain Service Amid Suspected Exploit",
       "link": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
-      "desc": "Onchain investigator ZachXBT estimated that about $10.9 million was involved. Relay gave no timeline for restoring service.",
+      "desc": "Onchain investigator ZachXBT estimated that about $10.9 million was involved. Relay gave a tentative window for service to start returning.",
       "date": "2027-01-01T08:59:11.000Z",
       "alsoAt": [],
       "termBoost": 0
@@ -325,52 +366,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "El Salvador’s Bitcoin Reserve Grew, but Daily Buys Aren’t Proven",
-      "link": "https://thedefiant.io/news/regulation/el-salvador-s-bitcoin-reserve-grew-but-daily-buys-aren-t-proven",
-      "desc": "The reported reserve rose by 89 BTC after the October IMF waiver. The fund had already documented a private donation delivered one bitcoin at a time.",
-      "date": "2026-12-31T23:39:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "China Writes the Digital Yuan Into Legal-Tender Law",
-      "link": "https://thedefiant.io/converge/regulation/china-writes-the-digital-yuan-into-legal-tender-law",
-      "desc": "The amendment, which takes effect April 1, 2027, brings the digital yuan under China’s rule against refusing renminbi payments for domestic debts, but leaves checkout requirements unspecified.",
-      "date": "2026-12-31T23:16:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
       "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
       "desc": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
       "date": "2026-12-31T22:32:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Coinbase’s Dec. 31 Cutoff for Costs on Your Form 1099-DA",
-      "link": "https://thedefiant.io/news/regulation/coinbase-s-dec-31-cutoff-for-costs-on-your-form-1099-da",
-      "desc": "For reportable sales of crypto transferred in, Coinbase sends the IRS the proceeds but not the purchase costs customers enter.",
-      "date": "2026-12-31T21:17:58.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Grok 5 Scores 60 Against Grok 4.7’s 34 in Independent Test",
-      "link": "https://thedefiant.io/frontier/ai/grok-5-scores-60-against-grok-4-7-s-34-in-independent-test",
-      "desc": "Grok 5’s high and max settings both scored 60. Artificial Analysis estimated a 57% lower benchmark cost per task at high than at max.",
-      "date": "2026-12-31T21:03:40.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -567,46 +568,6 @@
       "link": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
       "desc": "Bitcoin Magazine Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing Coinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the method since May 2025. This post Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-30T16:16:26.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
-      "date": "2026-12-30T15:59:01.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline",
-      "link": "https://bitcoinmagazine.com/news/cftc-chairman-michael-selig-vows-to-appeal",
-      "desc": "Bitcoin Magazine CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline Selig said the Commodity Futures Trading Commission was disappointed with Judge Lorna G. Schofield’s decision to suspend contract approvals covering a market with daily volume above $1 billion. This post CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-30T15:00:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
-      "desc": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data.",
-      "date": "2026-12-30T14:46:11.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
-      "link": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
-      "desc": "Bitcoin Magazine South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks South Korea's Fair Trade Commission rejected an examiner’s recommendation for conditional approval, warning that combining Naver’s payment business with Upbit could give one group control of the won stablecoin market. This post South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-30T14:25:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
