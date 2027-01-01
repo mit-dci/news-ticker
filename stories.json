@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2027-01-01T02:14:08.375Z",
+  "generatedAt": "2027-01-01T04:12:33.089Z",
   "sourceCount": 18,
-  "successCount": 17,
-  "filteredOut": 261,
+  "successCount": 16,
+  "filteredOut": 252,
   "errors": [
-    "COINDESK: COINDESK: HTTP 429"
+    "COINDESK: COINDESK: HTTP 429",
+    "COIN CENTER: COIN CENTER: HTTP 504"
   ],
-  "dupsMerged": 5,
+  "dupsMerged": 3,
   "items": [
     {
       "source": "block",
@@ -532,6 +533,16 @@
       "termBoost": 0
     },
     {
+      "source": "decrypt",
+      "sourceName": "DECRYPT",
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+      "desc": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
+      "date": "2026-12-30T16:36:58.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
@@ -548,18 +559,7 @@
       "link": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
       "desc": "Bitcoin Magazine Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing Coinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the method since May 2025. This post Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
       "date": "2026-12-30T16:16:26.000Z",
-      "alsoAt": [
-        {
-          "source": "COINTELEGRAPH",
-          "sourceId": "cointelegraph",
-          "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "source": "DECRYPT",
-          "sourceId": "decrypt",
-          "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
-        }
-      ],
+      "alsoAt": [],
       "termBoost": 0
     },
     {
