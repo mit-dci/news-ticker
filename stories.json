@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-02T06:15:27.709Z",
+  "generatedAt": "2027-01-02T08:12:13.560Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 276,
+  "filteredOut": 277,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
@@ -57,6 +57,16 @@
       ],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Arthur Hayes Says He Sold Portfolio and Will Hold T-Bills",
+      "link": "https://thedefiant.io/news/markets/arthur-hayes-says-he-sold-portfolio-and-will-hold-t-bills",
+      "desc": "The BitMEX co-founder cited uncertainty over the US-Iran war, less than three weeks after saying he was taking on more crypto risk at Maelstrom.",
+      "date": "2027-01-02T07:04:31.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "block",
@@ -185,17 +195,6 @@
       "date": "2027-01-01T20:04:02.000Z",
       "alsoAt": [],
       "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
-      "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
-      "desc": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
-      "date": "2026-12-31T07:42:59.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
     },
     {
       "source": "defiant",
@@ -330,16 +329,6 @@
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "date": "2027-01-01T13:31:03.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Ohio Signs Law to Limit Data Center Power Cost Shifts",
-      "link": "https://thedefiant.io/frontier/regulation/ohio-signs-law-to-limit-data-center-power-cost-shifts",
-      "desc": "The law signed Dec. 31 also requires certain large new data centers to use qualifying power sources to offset what they draw from the grid.",
-      "date": "2027-01-01T13:11:09.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
