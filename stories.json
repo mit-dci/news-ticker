@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T22:08:45.750Z",
+  "generatedAt": "2027-01-02T00:23:58.736Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 280,
+  "filteredOut": 275,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 2,
+  "dupsMerged": 9,
   "items": [
     {
       "source": "bitcoinops",
@@ -79,6 +79,42 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "ENSv2 Handles New .eth Registrations on Ethereum",
+      "link": "https://thedefiant.io/news/nfts-and-web3/ensv2-handles-new-eth-registrations-on-ethereum",
+      "desc": "Migration is optional for names reserved in v2. Holders can renew those names through the 28-day grace period after the reservation expires.",
+      "date": "2027-01-02T00:00:06.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Relay Bridge Estimates $12 Million Loss in Security Incident",
+      "link": "https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident",
+      "desc": "Relay paused transfers on all supported chains Friday and restored service on most by the afternoon. Binance Wallet suspended its Relay route.",
+      "date": "2027-01-01T23:41:13.000Z",
+      "alsoAt": [
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/hacks/relay-puts-losses-at-about-12-million-after-bridge-incident"
+        }
+      ],
+      "termBoost": 0
+    },
+    {
+      "source": "block",
+      "sourceName": "THE BLOCK",
+      "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+      "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+      "desc": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
+      "date": "2027-01-01T23:01:02.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -243,16 +279,6 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Core 32.2 Fixes Multisig Transaction Exports",
-      "link": "https://thedefiant.io/news/infrastructure/bitcoin-core-32-2-fixes-multisig-transaction-exports",
-      "desc": "The desktop wallet again exports transaction signing files in the older format. External signing software still needs to read the newer format.",
-      "date": "2027-01-01T13:42:44.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
@@ -319,39 +345,6 @@
       "termBoost": 0
     },
     {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
-      "link": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
-      "desc": "Bitcoin Magazine Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade Waystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-quantum upgrade remains a set of draft BIPs with no activation details. This post Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-30T22:34:33.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "bitcoinmag",
-      "sourceName": "BITCOIN MAGAZINE",
-      "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
-      "link": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
-      "desc": "Bitcoin Magazine NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s The NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin's signatures. This post NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "date": "2026-12-30T22:32:39.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
-      "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
-      "desc": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
-      "date": "2026-12-30T22:31:02.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
@@ -382,23 +375,44 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Coinbase’s Bitcoin Discount Wasn’t Unbroken at Daily Opens",
-      "link": "https://thedefiant.io/news/markets/coinbase-s-bitcoin-discount-wasn-t-unbroken-at-daily-opens",
-      "desc": "Exchange data show a 0.14% discount to Binance at the Jan. 1 open, but little difference once both prices are expressed in dollars.",
-      "date": "2027-01-01T07:27:09.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Australia’s Bitcoin Tax Change: When Valuations Matter",
-      "link": "https://thedefiant.io/news/regulation/australia-s-bitcoin-tax-change-when-valuations-matter",
-      "desc": "The 50% capital gains tax discount can still apply to eligible gains through June 30, 2027, even if investors sell later.",
-      "date": "2027-01-01T07:07:13.000Z",
-      "alsoAt": [],
+      "source": "bcannounce",
+      "sourceName": "BTC CORE ANN",
+      "title": "Bitcoin Core 30.6 released",
+      "link": "https://bitcoincore.org/en/2026/12/29/release-30.6/",
+      "desc": "Bitcoin Core version 30.6 is now available for download. See the release notes for more information about the bug fixes in this release. If you have any questions, please stop by the #bitcoin IRC chatroom (IRC, web) and we’ll do our best to help you.",
+      "date": "2026-12-29T05:00:00.000Z",
+      "alsoAt": [
+        {
+          "source": "BITCOIN CORE",
+          "sourceId": "bitcoincore",
+          "url": "https://bitcoincore.org/en/2026/12/29/release-30.6/"
+        },
+        {
+          "source": "BTC CORE ANN",
+          "sourceId": "bcannounce",
+          "url": "https://bitcoincore.org/en/2026/12/29/release-31.4/"
+        },
+        {
+          "source": "BTC CORE ANN",
+          "sourceId": "bcannounce",
+          "url": "https://bitcoincore.org/en/2026/12/29/release-32.2/"
+        },
+        {
+          "source": "THE DEFIANT",
+          "sourceId": "defiant",
+          "url": "https://thedefiant.io/news/infrastructure/bitcoin-core-32-2-fixes-multisig-transaction-exports"
+        },
+        {
+          "source": "BITCOIN CORE",
+          "sourceId": "bitcoincore",
+          "url": "https://bitcoincore.org/en/2026/12/29/release-31.4/"
+        },
+        {
+          "source": "BITCOIN CORE",
+          "sourceId": "bitcoincore",
+          "url": "https://bitcoincore.org/en/2026/12/29/release-32.2/"
+        }
+      ],
       "termBoost": 0
     },
     {
