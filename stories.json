@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2027-01-02T08:12:13.560Z",
+  "generatedAt": "2027-01-02T10:08:42.075Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 277,
+  "filteredOut": 278,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 9,
+  "dupsMerged": 8,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Espresso’s Bitcoin Quantum Test Ran Without an Upgrade",
+      "link": "https://thedefiant.io/news/security/espresso-s-bitcoin-quantum-test-ran-without-an-upgrade",
+      "desc": "The December experiment went through Bitcoin’s public network like a regular payment. The design aims to protect only coins moved into a special lock.",
+      "date": "2027-01-02T08:20:12.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "bitcoinops",
       "sourceName": "BITCOIN OPTECH",
@@ -57,6 +68,16 @@
       ],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitmax Completes Bitcoin Exit, Taking Payment in Tether",
+      "link": "https://thedefiant.io/converge/tradfi-and-fintech/bitmax-completes-bitcoin-exit-taking-payment-in-tether",
+      "desc": "The South Korean company received 25.07 million USDT. Its pre-sale valuation of the deal was about half the reported purchase cost.",
+      "date": "2027-01-02T09:32:58.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -386,11 +407,6 @@
           "url": "https://bitcoincore.org/en/2026/12/29/release-32.2/"
         },
         {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/infrastructure/bitcoin-core-32-2-fixes-multisig-transaction-exports"
-        },
-        {
           "source": "BITCOIN CORE",
           "sourceId": "bitcoincore",
           "url": "https://bitcoincore.org/en/2026/12/29/release-31.4/"
@@ -480,26 +496,6 @@
       "link": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main",
       "desc": "A tough year for the cryptocurrency highlights that it has yet to deliver on its many promises.",
       "date": "2026-12-31T10:30:00.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "block",
-      "sourceName": "THE BLOCK",
-      "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
-      "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-      "desc": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
-      "date": "2026-12-31T09:13:35.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
-      "date": "2026-12-31T08:38:29.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
