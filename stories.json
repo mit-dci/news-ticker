@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2027-01-02T12:12:33.968Z",
+  "generatedAt": "2027-01-02T14:08:42.528Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 276,
+  "filteredOut": 282,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
-  "dupsMerged": 8,
+  "dupsMerged": 6,
   "items": [
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Ethereum Raises Post-Quantum Bug Bounty Cap to $5 Million",
+      "link": "https://thedefiant.io/news/security/ethereum-raises-post-quantum-bug-bounty-cap-to-5-million",
+      "desc": "The fivefold increase applies to a narrow set of findings and ends Jan. 7 unless Ethereum’s key-registration contracts are deployed sooner.",
+      "date": "2027-01-02T13:40:42.000Z",
+      "alsoAt": [],
+      "priorityTerm": true,
+      "termBoost": 3
+    },
     {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
@@ -31,17 +42,6 @@
       "termBoost": 3
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "TON Targets March for Post-Quantum Consensus Upgrade",
-      "link": "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
-      "desc": "TON Core aims to roll out the upgrade on testnet on Feb. 28. The March 31 mainnet target depends on security and performance checks and validator approval.",
-      "date": "2027-01-01T19:14:56.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "decrypt",
       "sourceName": "DECRYPT",
       "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
@@ -59,15 +59,49 @@
       "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
       "desc": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
       "date": "2027-01-01T14:01:03.000Z",
-      "alsoAt": [
-        {
-          "source": "DECRYPT",
-          "sourceId": "decrypt",
-          "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act"
-        }
-      ],
+      "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "cointelegraph",
+      "sourceName": "COINTELEGRAPH",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "date": "2027-01-02T13:53:00.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Dyalith Reports DeepSeek Run on Volta Without CUDA Libraries",
+      "link": "https://thedefiant.io/frontier/ai/dyalith-reports-deepseek-run-on-volta-without-cuda-libraries",
+      "desc": "The four-card test rig had 640 GiB of system RAM. Dyalith’s fastest reported generation rate came from a coding run with heavily compressed weights.",
+      "date": "2027-01-02T13:23:21.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Bitcoin, Ether Erase Year-End Rally in New Year Selloff",
+      "link": "https://thedefiant.io/news/markets/bitcoin-ether-erase-year-end-rally-in-new-year-selloff",
+      "desc": "SOL also fell more than 5% on Coinbase, while XRP posted the steepest seven-day loss of the four assets.",
+      "date": "2027-01-02T13:10:31.000Z",
+      "alsoAt": [],
+      "termBoost": 0
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Zapier Urges Users to Replace Keys Pasted Into Zaps",
+      "link": "https://thedefiant.io/frontier/technology/zapier-urges-users-to-replace-keys-pasted-into-zaps",
+      "desc": "Zapier says an intruder ran queries from March 30 to July 27, 2026. The dataset included settings from paused and deleted workflows.",
+      "date": "2027-01-02T12:49:26.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -258,32 +292,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "China Targets Crypto Transfers Tied to Cross-Border Gambling",
-      "link": "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling",
-      "desc": "Banks and nonbank payment providers must monitor for suspicious activity tied to overseas gambling and restrict or suspend services when the risk warrants it.",
-      "date": "2027-01-01T20:21:24.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "block",
       "sourceName": "THE BLOCK",
       "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
       "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
       "desc": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
       "date": "2027-01-01T20:04:02.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Aave DAO Adopts Support Rules for Older Versions and Forks",
-      "link": "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
-      "desc": "Horizon keeps full support, while independent forks that modify Aave’s code or violate its licenses won’t get security patches from Aave DAO service providers by default.",
-      "date": "2027-01-01T19:26:14.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -308,42 +322,12 @@
       "termBoost": 0
     },
     {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Binance Warns of Safari Attacks on Unpatched iPhones",
-      "link": "https://thedefiant.io/news/security/binance-warns-of-safari-attacks-on-unpatched-iphones",
-      "desc": "Apple has patched the main flaw. Researchers saw the attack tool on live websites but did not confirm any theft of login sessions.",
-      "date": "2027-01-01T17:40:18.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
       "source": "cointelegraph",
       "sourceName": "COINTELEGRAPH",
       "title": "Where crypto’s biggest predictions went wrong in 2026",
       "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
       "date": "2027-01-01T17:13:39.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "NEAR Plans to Deprecate Smart Contract Crypto Functions",
-      "link": "https://thedefiant.io/news/blockchains/near-plans-to-deprecate-smart-contract-crypto-functions",
-      "desc": "The SDK patch would warn developers who use BN254 or BLS12-381 functions. NEAR did not announce a date for disabling them onchain.",
-      "date": "2027-01-01T16:57:51.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Bitcoin Mining Difficulty Posts Its First Annual Drop",
-      "link": "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-posts-its-first-annual-drop",
-      "desc": "Easier mining helps operators earn more bitcoin from the same machines, but expected dollar revenue per unit of mining power was still well below its level a year earlier.",
-      "date": "2027-01-01T16:32:55.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -364,22 +348,6 @@
       "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
       "date": "2027-01-01T13:33:03.000Z",
-      "alsoAt": [
-        {
-          "source": "THE DEFIANT",
-          "sourceId": "defiant",
-          "url": "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows"
-        }
-      ],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "date": "2027-01-01T13:31:03.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
@@ -496,26 +464,6 @@
       "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
       "desc": "Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO.",
       "date": "2026-12-31T14:37:52.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-      "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
-      "date": "2026-12-31T12:40:29.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-      "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
-      "date": "2026-12-31T12:30:00.000Z",
       "alsoAt": [],
       "termBoost": 0
     }
