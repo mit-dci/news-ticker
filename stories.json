@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-02T02:12:39.821Z",
+  "generatedAt": "2027-01-02T04:11:21.460Z",
   "sourceCount": 18,
   "successCount": 17,
-  "filteredOut": 274,
+  "filteredOut": 276,
   "errors": [
     "COINDESK: COINDESK: HTTP 429"
   ],
@@ -79,6 +79,16 @@
       "alsoAt": [],
       "priorityTerm": true,
       "termBoost": 3
+    },
+    {
+      "source": "defiant",
+      "sourceName": "THE DEFIANT",
+      "title": "Alby Says It Shut Down Systems After a Security Breach",
+      "link": "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach",
+      "desc": "The Bitcoin wallet provider said the breach affected hosted Alby Hubs. Its initial statement did not address whether users’ funds were taken.",
+      "date": "2027-01-02T04:08:44.000Z",
+      "alsoAt": [],
+      "termBoost": 0
     },
     {
       "source": "defiant",
@@ -278,17 +288,6 @@
       "termBoost": 0
     },
     {
-      "source": "cointelegraph",
-      "sourceName": "COINTELEGRAPH",
-      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "desc": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
-      "date": "2026-12-31T02:14:05.000Z",
-      "alsoAt": [],
-      "priorityTerm": true,
-      "termBoost": 3
-    },
-    {
       "source": "defiant",
       "sourceName": "THE DEFIANT",
       "title": "Polymarket Reports Deposit and Withdrawal Disruptions",
@@ -351,26 +350,6 @@
       "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "desc": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
       "date": "2027-01-01T11:43:13.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Seoul Police Probe Bithumb’s Crypto Lending, Reports Say",
-      "link": "https://thedefiant.io/news/cefi/seoul-police-probe-bithumb-s-crypto-lending-reports-say",
-      "desc": "Investigators have questioned officials from the exchange and a partner company over who actually supplied and controlled the loans, South Korean media reported.",
-      "date": "2027-01-01T10:47:08.000Z",
-      "alsoAt": [],
-      "termBoost": 0
-    },
-    {
-      "source": "defiant",
-      "sourceName": "THE DEFIANT",
-      "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
-      "link": "https://thedefiant.io/frontier/ai/anthropic-says-it-mistakenly-sent-claude-chat-titles-to-sift",
-      "desc": "Team and Enterprise users were among those affected by Claude title sharing on the web and desktop from June 2024 to December 2026.",
-      "date": "2027-01-01T09:42:21.000Z",
       "alsoAt": [],
       "termBoost": 0
     },
